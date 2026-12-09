@@ -1,2 +1,2 @@
-# Macau Taxi Helper (Native Android App)
-Offline Macau taxi location helper with 219 verified destinations in Traditional Chinese (繁體中文) + Portuguese official street/landmark names, Cantonese speech synthesis, and Samsung Galaxy Z Fold cover/inner display support.
+# Macau Taxi Helper v2.0 (Native Android App)
+Complete 260-location offline Macau taxi directory with Traditional Chinese + Portuguese.
