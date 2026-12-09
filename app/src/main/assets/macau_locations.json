@@ -1,5 +1,271 @@
 [
   {
+    "name": "Lord Stow's Bakery & Café (安德魯餅店 — Original Portuguese Egg Tarts)",
+    "zh": "安德魯餅店",
+    "pt": "Lord Stow's Bakery · Macau",
+    "sub": "6 Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Lord Stow's Bakery — Coloane Original Store (Rua do Tassara)",
+        "zh": "安德魯餅店（路環市區戴紳禮街1號總店）",
+        "pt": "1 Rua do Tassara, Coloane Village",
+        "sub": "Coloane Village · Original Bakery Since 1989",
+        "taxi": "All Taxis",
+        "note": "唔該去路環市區戴紳禮街1號安德魯餅店總店"
+      },
+      {
+        "name": "Lord Stow's Café — Coloane Village (Sit-Down Cafe)",
+        "zh": "安德魯咖啡店（路環市區屠場前地9號）",
+        "pt": "9 Largo do Matadouro, Coloane Village",
+        "sub": "Coloane Village · Sit-Down Cafe & Pastries",
+        "taxi": "All Taxis",
+        "note": "唔該去路環市區屠場前地安德魯咖啡店"
+      },
+      {
+        "name": "Lord Stow's Garden Café — Coloane Village",
+        "zh": "安德魯花園咖啡店（路環市區屠場前地）",
+        "pt": "Largo do Matadouro, Coloane Village",
+        "sub": "Coloane Village · Garden Cafe",
+        "taxi": "All Taxis",
+        "note": "唔該去路環市區安德魯花園咖啡店"
+      },
+      {
+        "name": "Lord Stow's Bakery — Taipa Village (Rua do Cunha)",
+        "zh": "安德魯餅店（氹仔官也街9號E舖）",
+        "pt": "Shop E, 9 Rua do Cunha, Taipa Village",
+        "sub": "Taipa Village · Pedestrian Food Street",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去氹仔官也街安德魯餅店"
+      },
+      {
+        "name": "Lord Stow's Bakery & Café — The Venetian Macao (Grand Canal Shoppes)",
+        "zh": "安德魯餅店及咖啡店（路氹威尼斯人大運河購物中心870號舖）",
+        "pt": "Shop 870, Grand Canal Shoppes, The Venetian Macao",
+        "sub": "Cotai · The Venetian Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹威尼斯人購物中心"
+      },
+      {
+        "name": "Lord Stow's Bakery & Café — The Londoner Macao (Shoppes at Londoner)",
+        "zh": "安德魯餅店及咖啡店（路氹倫敦人購物中心）",
+        "pt": "Shoppes at Londoner, The Londoner Macao, Cotai",
+        "sub": "Cotai · The Londoner Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹澳門倫敦人"
+      }
+    ]
+  },
+  {
+    "name": "Wong Chi Kei (黃枝記粥麵 — Wonton & Shrimp Roe Noodles)",
+    "zh": "黃枝記粥麵",
+    "pt": "Wong Chi Kei · Macau",
+    "sub": "3 Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Wong Chi Kei — Senado Square Flagship (Largo do Senado)",
+        "zh": "黃枝記粥麵（澳門議事亭前地17號總店）",
+        "pt": "17 Largo do Senado, Macau Peninsula",
+        "sub": "Macau Peninsula · Historic Flagship",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去新馬路議事亭前地黃枝記"
+      },
+      {
+        "name": "Wong Chi Kei — Rua de Cinco de Outubro (Original Historic Shop)",
+        "zh": "黃枝記粥麵（澳門十月初五日街51號）",
+        "pt": "51 Rua de Cinco de Outubro, Macau Peninsula",
+        "sub": "Macau Peninsula · Old Town",
+        "taxi": "All Taxis",
+        "note": "唔該去十月初五日街51號黃枝記"
+      },
+      {
+        "name": "Wong Chi Kei — Taipa Village (Rua do Cunha)",
+        "zh": "黃枝記粥麵（氹仔官也街）",
+        "pt": "Rua do Cunha, Vila da Taipa",
+        "sub": "Taipa Village · Food Street",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去氹仔官也街黃枝記"
+      }
+    ]
+  },
+  {
+    "name": "Koi Kei Bakery (鉅記餅家 — Almond Cakes & Souvenirs)",
+    "zh": "鉅記餅家",
+    "pt": "Koi Kei Bakery · Macau",
+    "sub": "6 Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Koi Kei Bakery — Ruins of St. Paul's (Rua de S. Paulo Flagship)",
+        "zh": "鉅記餅家（大三巴街24A-24B號興華大廈總店）",
+        "pt": "24A-24B Rua de São Paulo, Macau Peninsula",
+        "sub": "Macau Peninsula · Ruins of St. Paul's",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去大三巴街鉅記餅家"
+      },
+      {
+        "name": "Koi Kei Bakery — Senado Square (Largo do Senado)",
+        "zh": "鉅記餅家（議事亭前地7-7A號）",
+        "pt": "7-7A Largo do Senado, Macau Peninsula",
+        "sub": "Macau Peninsula · Senado Square",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去新馬路議事亭前地鉅記餅家"
+      },
+      {
+        "name": "Koi Kei Bakery — Rua da Felicidade",
+        "zh": "鉅記餅家（福隆新街70-72號）",
+        "pt": "70-72 Rua da Felicidade, Macau Peninsula",
+        "sub": "Macau Peninsula · Happiness Street",
+        "taxi": "All Taxis",
+        "note": "唔該去福隆新街鉅記餅家"
+      },
+      {
+        "name": "Koi Kei Bakery — Taipa Village (Rua do Cunha)",
+        "zh": "鉅記餅家（氹仔官也街11-13號）",
+        "pt": "11-13 Rua do Cunha, Taipa Village",
+        "sub": "Taipa Village · Pedestrian Street",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去氹仔官也街鉅記餅家"
+      },
+      {
+        "name": "Koi Kei Bakery — The Venetian Macao (Grand Canal Shoppes)",
+        "zh": "鉅記餅家（路氹威尼斯人大運河購物中心）",
+        "pt": "Grand Canal Shoppes, The Venetian Macao, Cotai",
+        "sub": "Cotai · The Venetian Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹威尼斯人購物中心"
+      },
+      {
+        "name": "Koi Kei Bakery — Macau International Airport (Departures)",
+        "zh": "鉅記餅家（澳門國際機場離境大堂）",
+        "pt": "Departures Hall, Macau International Airport",
+        "sub": "Taipa · Airport Departures",
+        "taxi": "Airport Surcharge",
+        "note": "唔該去澳門國際機場離境大堂"
+      }
+    ]
+  },
+  {
+    "name": "Choi Heong Yuen Bakery (咀香園餅家 — Charcoal Almond Cakes)",
+    "zh": "咀香園餅家",
+    "pt": "Choi Heong Yuen Bakery · Macau",
+    "sub": "4 Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Choi Heong Yuen — Avenida de Almeida Ribeiro (San Ma Lo Flagship)",
+        "zh": "咀香園餅家（澳門新馬路209號總店）",
+        "pt": "209 Avenida de Almeida Ribeiro, Macau Peninsula",
+        "sub": "Macau Peninsula · Main Avenue",
+        "taxi": "All Taxis",
+        "note": "唔該去新馬路209號咀香園餅家"
+      },
+      {
+        "name": "Choi Heong Yuen — Ruins of St. Paul's (Rua de S. Paulo)",
+        "zh": "咀香園餅家（大三巴街23號）",
+        "pt": "23 Rua de São Paulo, Macau Peninsula",
+        "sub": "Macau Peninsula · Ruins of St. Paul's",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去大三巴街咀香園餅家"
+      },
+      {
+        "name": "Choi Heong Yuen — Taipa Village (Rua do Cunha)",
+        "zh": "咀香園餅家（氹仔官也街19-21號）",
+        "pt": "19-21 Rua do Cunha, Taipa Village",
+        "sub": "Taipa Village · Food & Souvenir Street",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去氹仔官也街咀香園餅家"
+      },
+      {
+        "name": "Choi Heong Yuen — The Venetian Macao",
+        "zh": "咀香園餅家（路氹威尼斯人購物中心）",
+        "pt": "Grand Canal Shoppes, The Venetian Macao",
+        "sub": "Cotai · The Venetian Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹威尼斯人購物中心"
+      }
+    ]
+  },
+  {
+    "name": "Sei Kee Café (世記咖啡 — Claypot Coffee & Pork Chop Bun)",
+    "zh": "世記咖啡",
+    "pt": "Sei Kee Café · Macau",
+    "sub": "3 Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Sei Kee Café — Taipa Village (Largo dos Bombeiros)",
+        "zh": "世記咖啡（氹仔消防局前地1號）",
+        "pt": "1 Largo dos Bombeiros, Taipa Village",
+        "sub": "Taipa Village · Sit-Down Cafe",
+        "taxi": "All Taxis",
+        "note": "唔該去氹仔消防局前地世記咖啡"
+      },
+      {
+        "name": "Sei Kee Café — Senado Square / Palha (Takeaway)",
+        "zh": "世記咖啡（澳門賣草地里7-15號長信大廈）",
+        "pt": "7-15 Travessa da Palha, Macau Peninsula",
+        "sub": "Macau Peninsula · Near Ruins of St. Paul's",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去新馬路賣草地街附近"
+      },
+      {
+        "name": "Sei Kee Café — Nam Van / Praia Grande",
+        "zh": "世記咖啡（南灣大馬路外賣店）",
+        "pt": "Avenida da Praia Grande, Macau Peninsula",
+        "sub": "Macau Peninsula · Central",
+        "taxi": "All Taxis",
+        "note": "唔該去南灣大馬路"
+      }
+    ]
+  },
+  {
+    "name": "Tai Lei Loi Kei (大利來記豬扒包 — Pork Chop Bun)",
+    "zh": "大利來記豬扒包",
+    "pt": "Tai Lei Loi Kei · Macau",
+    "sub": "3 Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Tai Lei Loi Kei — Taipa Village Flagship (Rua Correia da Silva)",
+        "zh": "大利來記豬扒包（氹仔告利雅施利華街35號總店）",
+        "pt": "35 Rua Correia da Silva, Taipa Village",
+        "sub": "Taipa Village · Flagship Shop",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去氹仔告利雅施利華街35號大利來記"
+      },
+      {
+        "name": "Tai Lei Loi Kei — The Venetian Macao (Food Court)",
+        "zh": "大利來記豬扒包（路氹威尼斯人大運河美食廣場）",
+        "pt": "Grand Canal Food Court, The Venetian Macao",
+        "sub": "Cotai · The Venetian Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹威尼斯人購物中心"
+      },
+      {
+        "name": "Tai Lei Loi Kei — Broadway Food Street (Cotai)",
+        "zh": "大利來記豬扒包（路氹百老匯美食街）",
+        "pt": "Broadway Food Street, Cotai",
+        "sub": "Cotai · Broadway Macau",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹百老匯美食街"
+      }
+    ]
+  },
+  {
     "name": "The Venetian Macao",
     "zh": "澳門威尼斯人",
     "pt": "The Venetian Macao · Estrada da Baía de Nossa Senhora da Esperança",
@@ -1341,24 +1607,6 @@
     "note": "唔該去高士德大馬路紅街市"
   },
   {
-    "name": "Lord Stow's Bakery (Coloane Original Shop)",
-    "zh": "安德魯餅店（路環市區總店）",
-    "pt": "Lord Stow's Bakery · 1 Rua do Tassara, Coloane",
-    "sub": "Coloane Village · Famous Portuguese Egg Tarts",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去路環市區安德魯餅店總店"
-  },
-  {
-    "name": "Lord Stow's Bakery (Rua do Cunha Taipa)",
-    "zh": "安德魯餅店（氹仔官也街店）",
-    "pt": "Lord Stow's Bakery · Rua do Cunha, Taipa",
-    "sub": "Taipa Village · Egg Tarts",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去氹仔官也街安德魯餅店"
-  },
-  {
     "name": "Margaret's Café e Nata (Peninsula)",
     "zh": "瑪嘉烈蛋撻店（南灣馬統領街）",
     "pt": "Margaret's Café e Nata · Rua do Comandante Mata e Oliveira",
@@ -1557,15 +1805,6 @@
     "note": "唔該去路環黑沙海灘美心亨利餐廳"
   },
   {
-    "name": "Wong Chi Kei (Senado Square / Rua do Cunha)",
-    "zh": "黃枝記粥麵（議事亭前地總店）",
-    "pt": "Wong Chi Kei · 17 Largo do Senado",
-    "sub": "Macau Peninsula · Wonton Noodles & Congee",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去議事亭前地黃枝記"
-  },
-  {
     "name": "Yee Shun Milk Company (Senado Square)",
     "zh": "義順牛奶公司（新馬路議事亭前地）",
     "pt": "Yee Shun Milk Company · 381 Avenida de Almeida Ribeiro",
@@ -1573,24 +1812,6 @@
     "cat": "Restaurants & Cafes",
     "taxi": "Nearest Drop-off",
     "note": "唔該去新馬路義順牛奶公司"
-  },
-  {
-    "name": "Leitaria I Son / Tai Lei Loi Kei (Pork Chop Bun)",
-    "zh": "大利來記豬扒包（氹仔告利雅施利華街）",
-    "pt": "Tai Lei Loi Kei · 35 Rua Correia da Silva, Taipa",
-    "sub": "Taipa Village · Famous Pork Chop Bun",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去氹仔大利來記豬扒包"
-  },
-  {
-    "name": "Sei Kee Café (Taipa / Senado Square)",
-    "zh": "世記咖啡（氹仔消防局前地 / 賣草地）",
-    "pt": "Sei Kee Café · Largo dos Bombeiros, Taipa",
-    "sub": "Taipa Village · Claypot Coffee & Pork Chop Bun",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去氹仔消防局前地世記咖啡"
   },
   {
     "name": "Seng Cheong Congee (Rua do Cunha - Crab Congee)",
@@ -2266,24 +2487,6 @@
     "cat": "Restaurants & Cafes",
     "taxi": "All Taxis",
     "note": "唔該去路環荔枝碗村漢記手打咖啡"
-  },
-  {
-    "name": "Koi Kei Bakery Flagship (Ruins of St. Paul's / Senado)",
-    "zh": "鉅記餅家（大三巴 / 議事亭前地手信店）",
-    "pt": "Koi Kei Bakery · Macau",
-    "sub": "Macau Peninsula · Almond Cakes & Egg Rolls",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去議事亭前地鉅記餅家"
-  },
-  {
-    "name": "Choi Heong Yuen Bakery (Av. Almeida Ribeiro)",
-    "zh": "咀香園餅家（新馬路總店）",
-    "pt": "Choi Heong Yuen Bakery · 209 Avenida de Almeida Ribeiro",
-    "sub": "Macau Peninsula · Charcoal Almond Cakes",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去新馬路咀香園餅家"
   },
   {
     "name": "Macau Tower Bus & Taxi Interchange",
