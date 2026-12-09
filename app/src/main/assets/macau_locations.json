@@ -1,5 +1,277 @@
 [
   {
+    "name": "Five Guys Macau (Burgers & Fries)",
+    "zh": "Five Guys 漢堡店",
+    "pt": "Five Guys · Macau",
+    "sub": "3 Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Five Guys — The Venetian Macao (Shoppes at Venetian)",
+        "zh": "Five Guys（路氹威尼斯人大運河購物中心1樓1033號舖）",
+        "pt": "Shop 1033 & 1035, Level 1, The Venetian Macao, Cotai",
+        "sub": "Cotai · The Venetian Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹威尼斯人購物中心"
+      },
+      {
+        "name": "Five Guys — Studio City Macau",
+        "zh": "Five Guys（路氹連貫公路新濠影滙）",
+        "pt": "Studio City, Estrada do Istmo, Cotai",
+        "sub": "Cotai · Studio City",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹新濠影滙"
+      },
+      {
+        "name": "Five Guys — YOHO Treasure Island Hotel (Nam Van)",
+        "zh": "Five Guys（澳門南灣亞馬喇前地金銀島名勝世界酒店LL-01）",
+        "pt": "Shop LL-01, YOHO Treasure Island, Praça Ferreira do Amaral",
+        "sub": "Macau Peninsula · Nam Van Lake",
+        "taxi": "Main Lobby",
+        "note": "唔該去澳門亞馬喇前地金銀島名勝世界酒店"
+      }
+    ]
+  },
+  {
+    "name": "Shake Shack Macau (The Londoner Macao)",
+    "zh": "Shake Shack 漢堡店（路氹澳門倫敦人購物中心2樓2200號舖）",
+    "pt": "Shop 2200, Level 2, Shoppes at Londoner, Cotai",
+    "sub": "Cotai Strip · The Londoner Macao (Only Macau Branch)",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Main Lobby",
+    "note": "唔該去路氹澳門倫敦人購物中心"
+  },
+  {
+    "name": "McDonald's Macau (麥當勞 — Major & 24hr Outlets)",
+    "zh": "麥當勞",
+    "pt": "McDonald's · Macau",
+    "sub": "9 Key Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "McDonald's — Senado Square (Largo do Senado — 24 Hours)",
+        "zh": "麥當勞（澳門議事亭前地11號信達堡地下 — 24小時）",
+        "pt": "11 Largo do Senado, Macau Peninsula",
+        "sub": "Macau Peninsula · Senado Square (24hr)",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去新馬路議事亭前地麥當勞"
+      },
+      {
+        "name": "McDonald's — Avenida 24 de Junho (Near MGM Macau & L'Arc)",
+        "zh": "麥當勞（澳門新口岸城市日大馬路近美高梅及凱旋門）",
+        "pt": "Avenida 24 de Junho, NAPE, Macau Peninsula",
+        "sub": "Macau Peninsula · NAPE Waterfront",
+        "taxi": "All Taxis",
+        "note": "唔該去新口岸城市日大馬路麥當勞"
+      },
+      {
+        "name": "McDonald's — Border Gate (Portas do Cerco)",
+        "zh": "麥當勞（澳門關閘廣場關閘邊檢大樓旁）",
+        "pt": "Praça das Portas do Cerco, Macau Peninsula",
+        "sub": "North Peninsula · Zhuhai Border Gate",
+        "taxi": "All Taxis",
+        "note": "唔該去關閘邊檢大樓"
+      },
+      {
+        "name": "McDonald's — Outer Harbour Ferry Terminal",
+        "zh": "麥當勞（澳門外港客運碼頭2樓）",
+        "pt": "2/F, Terminal Marítimo do Porto Exterior",
+        "sub": "Macau Peninsula · HK Ferry Terminal",
+        "taxi": "Pier Surcharge",
+        "note": "唔該去澳門外港客運碼頭"
+      },
+      {
+        "name": "McDonald's — Taipa Ferry Terminal (Pac On)",
+        "zh": "麥當勞（氹仔客運碼頭離境層）",
+        "pt": "Terminal Marítimo de Passageiros da Taipa",
+        "sub": "Taipa · Ferry Terminal",
+        "taxi": "Pier Surcharge",
+        "note": "唔該去氹仔客運碼頭"
+      },
+      {
+        "name": "McDonald's — Macau International Airport (Departures)",
+        "zh": "麥當勞（澳門國際機場離境大堂）",
+        "pt": "Departures Hall, Macau International Airport",
+        "sub": "Taipa · Airport Departures",
+        "taxi": "Airport Surcharge",
+        "note": "唔該去澳門國際機場離境大堂"
+      },
+      {
+        "name": "McDonald's — Taipa Flower City (Rua de Coimbra)",
+        "zh": "麥當勞（氹仔哥英布拉街花城地下）",
+        "pt": "Flower City, Rua de Coimbra, Taipa",
+        "sub": "Taipa · Central Taipa",
+        "taxi": "All Taxis",
+        "note": "唔該去氹仔哥英布拉街花城"
+      },
+      {
+        "name": "McDonald's — The Venetian Macao (Food Court)",
+        "zh": "麥當勞（路氹威尼斯人大運河美食廣場）",
+        "pt": "Grand Canal Food Court, The Venetian Macao, Cotai",
+        "sub": "Cotai · The Venetian Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹威尼斯人購物中心"
+      },
+      {
+        "name": "McDonald's — Studio City Macau",
+        "zh": "麥當勞（路氹新濠影滙）",
+        "pt": "Studio City, Estrada do Istmo, Cotai",
+        "sub": "Cotai · Studio City",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹新濠影滙"
+      }
+    ]
+  },
+  {
+    "name": "Jollibee Macau (快樂蜂)",
+    "zh": "Jollibee 快樂蜂",
+    "pt": "Jollibee · Macau",
+    "sub": "3 Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Jollibee — San Ma Lo / Senado Square (Circle Square)",
+        "zh": "Jollibee 快樂蜂（澳門新馬路61號信達廣場2樓）",
+        "pt": "2/F, Circle Square, 61 Avenida de Almeida Ribeiro",
+        "sub": "Macau Peninsula · Near Senado Square",
+        "taxi": "All Taxis",
+        "note": "唔該去新馬路61號信達廣場Jollibee"
+      },
+      {
+        "name": "Jollibee — Fai Chi Kei / Patane (Chino Plaza)",
+        "zh": "Jollibee 快樂蜂（澳門筷子基沙梨頭南街128號威翠花園地下）",
+        "pt": "Chino Plaza, 128 Rua da Bacia Sul, Macau Peninsula",
+        "sub": "Macau Peninsula · North Harbour",
+        "taxi": "All Taxis",
+        "note": "唔該去沙梨頭南街128號Jollibee"
+      },
+      {
+        "name": "Jollibee — Taipa (Flower City / Rua de Évora)",
+        "zh": "Jollibee 快樂蜂（氹仔埃武拉街花城地下）",
+        "pt": "Flower City, Rua de Évora, Taipa",
+        "sub": "Taipa · Central Taipa",
+        "taxi": "All Taxis",
+        "note": "唔該去氹仔花城Jollibee"
+      }
+    ]
+  },
+  {
+    "name": "KFC Macau (肯德基)",
+    "zh": "KFC 肯德基",
+    "pt": "KFC · Macau",
+    "sub": "4 Key Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "KFC — Ruins of St. Paul's / Travessa da Palha",
+        "zh": "KFC 肯德基（澳門賣草地街21號地下）",
+        "sub": "Macau Peninsula · Near Senado Square & Ruins of St. Paul's",
+        "pt": "21 Rua da Palha, Macau Peninsula",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去新馬路賣草地街KFC"
+      },
+      {
+        "name": "KFC — Rua do Campo (Central Peninsula)",
+        "zh": "KFC 肯德基（澳門水坑尾街）",
+        "pt": "Rua do Campo, Macau Peninsula",
+        "sub": "Macau Peninsula · Shopping Street",
+        "taxi": "All Taxis",
+        "note": "唔該去水坑尾街KFC"
+      },
+      {
+        "name": "KFC — Sands Macao (Peninsula)",
+        "zh": "KFC 肯德基（澳門蒙地卡羅前地203號澳門金沙）",
+        "pt": "Sands Macao, 203 Largo de Monte Carlo",
+        "sub": "Macau Peninsula · Sands Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去澳門金沙酒店"
+      },
+      {
+        "name": "KFC — The Venetian Macao (Grand Canal Food Court)",
+        "zh": "KFC 肯德基（路氹威尼斯人大運河美食廣場）",
+        "pt": "Grand Canal Food Court, The Venetian Macao, Cotai",
+        "sub": "Cotai · The Venetian Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹威尼斯人購物中心"
+      }
+    ]
+  },
+  {
+    "name": "Starbucks Macau (星巴克 — Key Outlets)",
+    "zh": "Starbucks 星巴克",
+    "pt": "Starbucks · Macau",
+    "sub": "7 Key Macau Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Starbucks — Senado Square (Largo do Senado)",
+        "zh": "Starbucks 星巴克（澳門議事亭前地18號）",
+        "pt": "18 Largo do Senado, Macau Peninsula",
+        "sub": "Macau Peninsula · Historic Square",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去新馬路議事亭前地星巴克"
+      },
+      {
+        "name": "Starbucks — Ruins of St. Paul's (Travessa da Paixão / S. Paulo)",
+        "zh": "Starbucks 星巴克（大三巴街）",
+        "pt": "Rua de São Paulo, Macau Peninsula",
+        "sub": "Macau Peninsula · Ruins of St. Paul's",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去大三巴街星巴克"
+      },
+      {
+        "name": "Starbucks — AIA Tower / Nam Van (Av. Comercial de Macau)",
+        "zh": "Starbucks 星巴克（澳門商業大馬路友邦廣場地下）",
+        "pt": "G/F, AIA Tower, Avenida Comercial de Macau",
+        "sub": "Macau Peninsula · Central Business District",
+        "taxi": "All Taxis",
+        "note": "唔該去澳門商業大馬路友邦廣場"
+      },
+      {
+        "name": "Starbucks — Taipa Village (Rua do Cunha)",
+        "zh": "Starbucks 星巴克（氹仔官也街）",
+        "pt": "Rua do Cunha, Vila da Taipa",
+        "sub": "Taipa Village · Food Street",
+        "taxi": "Nearest Drop-off",
+        "note": "唔該去氹仔官也街星巴克"
+      },
+      {
+        "name": "Starbucks — The Venetian Macao (Grand Canal Shoppes)",
+        "zh": "Starbucks 星巴克（路氹威尼斯人大運河購物中心）",
+        "pt": "Grand Canal Shoppes, The Venetian Macao, Cotai",
+        "sub": "Cotai · The Venetian Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹威尼斯人購物中心"
+      },
+      {
+        "name": "Starbucks — The Londoner Macao",
+        "zh": "Starbucks 星巴克（路氹澳門倫敦人購物中心）",
+        "pt": "Shoppes at Londoner, The Londoner Macao, Cotai",
+        "sub": "Cotai · The Londoner Macao",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹澳門倫敦人"
+      },
+      {
+        "name": "Starbucks — Galaxy Macau (Galaxy Promenade)",
+        "zh": "Starbucks 星巴克（路氹澳門銀河時尚匯）",
+        "pt": "Galaxy Promenade, Galaxy Macau, Cotai",
+        "sub": "Cotai · Galaxy Macau",
+        "taxi": "Main Lobby",
+        "note": "唔該去路氹澳門銀河"
+      }
+    ]
+  },
+  {
     "name": "Lord Stow's Bakery & Café (安德魯餅店 — Original Portuguese Egg Tarts)",
     "zh": "安德魯餅店",
     "pt": "Lord Stow's Bakery · Macau",
