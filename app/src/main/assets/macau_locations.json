@@ -1,2817 +1,2772 @@
 [
-  {
-    "name": "Five Guys Macau (Burgers & Fries)",
-    "zh": "Five Guys 漢堡店",
-    "pt": "Five Guys · Macau",
-    "sub": "3 Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "Five Guys — The Venetian Macao (Shoppes at Venetian)",
-        "zh": "Five Guys（路氹威尼斯人大運河購物中心1樓1033號舖）",
-        "pt": "Shop 1033 & 1035, Level 1, The Venetian Macao, Cotai",
-        "sub": "Cotai · The Venetian Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹威尼斯人購物中心"
-      },
-      {
-        "name": "Five Guys — Studio City Macau",
-        "zh": "Five Guys（路氹連貫公路新濠影滙）",
-        "pt": "Studio City, Estrada do Istmo, Cotai",
-        "sub": "Cotai · Studio City",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹新濠影滙"
-      },
-      {
-        "name": "Five Guys — YOHO Treasure Island Hotel (Nam Van)",
-        "zh": "Five Guys（澳門南灣亞馬喇前地金銀島名勝世界酒店LL-01）",
-        "pt": "Shop LL-01, YOHO Treasure Island, Praça Ferreira do Amaral",
-        "sub": "Macau Peninsula · Nam Van Lake",
-        "taxi": "Main Lobby",
-        "note": "唔該去澳門亞馬喇前地金銀島名勝世界酒店"
-      }
-    ]
-  },
-  {
-    "name": "Shake Shack Macau (The Londoner Macao)",
-    "zh": "Shake Shack 漢堡店（路氹澳門倫敦人購物中心2樓2200號舖）",
-    "pt": "Shop 2200, Level 2, Shoppes at Londoner, Cotai",
-    "sub": "Cotai Strip · The Londoner Macao (Only Macau Branch)",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門倫敦人購物中心"
-  },
-  {
-    "name": "McDonald's Macau (麥當勞 — Major & 24hr Outlets)",
-    "zh": "麥當勞",
-    "pt": "McDonald's · Macau",
-    "sub": "9 Key Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "McDonald's — Senado Square (Largo do Senado — 24 Hours)",
-        "zh": "麥當勞（澳門議事亭前地11號信達堡地下 — 24小時）",
-        "pt": "11 Largo do Senado, Macau Peninsula",
-        "sub": "Macau Peninsula · Senado Square (24hr)",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去新馬路議事亭前地麥當勞"
-      },
-      {
-        "name": "McDonald's — Avenida 24 de Junho (Near MGM Macau & L'Arc)",
-        "zh": "麥當勞（澳門新口岸城市日大馬路近美高梅及凱旋門）",
-        "pt": "Avenida 24 de Junho, NAPE, Macau Peninsula",
-        "sub": "Macau Peninsula · NAPE Waterfront",
-        "taxi": "All Taxis",
-        "note": "唔該去新口岸城市日大馬路麥當勞"
-      },
-      {
-        "name": "McDonald's — Border Gate (Portas do Cerco)",
-        "zh": "麥當勞（澳門關閘廣場關閘邊檢大樓旁）",
-        "pt": "Praça das Portas do Cerco, Macau Peninsula",
-        "sub": "North Peninsula · Zhuhai Border Gate",
-        "taxi": "All Taxis",
-        "note": "唔該去關閘邊檢大樓"
-      },
-      {
-        "name": "McDonald's — Outer Harbour Ferry Terminal",
-        "zh": "麥當勞（澳門外港客運碼頭2樓）",
-        "pt": "2/F, Terminal Marítimo do Porto Exterior",
-        "sub": "Macau Peninsula · HK Ferry Terminal",
-        "taxi": "Pier Surcharge",
-        "note": "唔該去澳門外港客運碼頭"
-      },
-      {
-        "name": "McDonald's — Taipa Ferry Terminal (Pac On)",
-        "zh": "麥當勞（氹仔客運碼頭離境層）",
-        "pt": "Terminal Marítimo de Passageiros da Taipa",
-        "sub": "Taipa · Ferry Terminal",
-        "taxi": "Pier Surcharge",
-        "note": "唔該去氹仔客運碼頭"
-      },
-      {
-        "name": "McDonald's — Macau International Airport (Departures)",
-        "zh": "麥當勞（澳門國際機場離境大堂）",
-        "pt": "Departures Hall, Macau International Airport",
-        "sub": "Taipa · Airport Departures",
-        "taxi": "Airport Surcharge",
-        "note": "唔該去澳門國際機場離境大堂"
-      },
-      {
-        "name": "McDonald's — Taipa Flower City (Rua de Coimbra)",
-        "zh": "麥當勞（氹仔哥英布拉街花城地下）",
-        "pt": "Flower City, Rua de Coimbra, Taipa",
-        "sub": "Taipa · Central Taipa",
-        "taxi": "All Taxis",
-        "note": "唔該去氹仔哥英布拉街花城"
-      },
-      {
-        "name": "McDonald's — The Venetian Macao (Food Court)",
-        "zh": "麥當勞（路氹威尼斯人大運河美食廣場）",
-        "pt": "Grand Canal Food Court, The Venetian Macao, Cotai",
-        "sub": "Cotai · The Venetian Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹威尼斯人購物中心"
-      },
-      {
-        "name": "McDonald's — Studio City Macau",
-        "zh": "麥當勞（路氹新濠影滙）",
-        "pt": "Studio City, Estrada do Istmo, Cotai",
-        "sub": "Cotai · Studio City",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹新濠影滙"
-      }
-    ]
-  },
-  {
-    "name": "Jollibee Macau (快樂蜂)",
-    "zh": "Jollibee 快樂蜂",
-    "pt": "Jollibee · Macau",
-    "sub": "3 Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "Jollibee — San Ma Lo / Senado Square (Circle Square)",
-        "zh": "Jollibee 快樂蜂（澳門新馬路61號信達廣場2樓）",
-        "pt": "2/F, Circle Square, 61 Avenida de Almeida Ribeiro",
-        "sub": "Macau Peninsula · Near Senado Square",
-        "taxi": "All Taxis",
-        "note": "唔該去新馬路61號信達廣場Jollibee"
-      },
-      {
-        "name": "Jollibee — Fai Chi Kei / Patane (Chino Plaza)",
-        "zh": "Jollibee 快樂蜂（澳門筷子基沙梨頭南街128號威翠花園地下）",
-        "pt": "Chino Plaza, 128 Rua da Bacia Sul, Macau Peninsula",
-        "sub": "Macau Peninsula · North Harbour",
-        "taxi": "All Taxis",
-        "note": "唔該去沙梨頭南街128號Jollibee"
-      },
-      {
-        "name": "Jollibee — Taipa (Flower City / Rua de Évora)",
-        "zh": "Jollibee 快樂蜂（氹仔埃武拉街花城地下）",
-        "pt": "Flower City, Rua de Évora, Taipa",
-        "sub": "Taipa · Central Taipa",
-        "taxi": "All Taxis",
-        "note": "唔該去氹仔花城Jollibee"
-      }
-    ]
-  },
-  {
-    "name": "KFC Macau (肯德基)",
-    "zh": "KFC 肯德基",
-    "pt": "KFC · Macau",
-    "sub": "4 Key Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "KFC — Ruins of St. Paul's / Travessa da Palha",
-        "zh": "KFC 肯德基（澳門賣草地街21號地下）",
-        "sub": "Macau Peninsula · Near Senado Square & Ruins of St. Paul's",
-        "pt": "21 Rua da Palha, Macau Peninsula",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去新馬路賣草地街KFC"
-      },
-      {
-        "name": "KFC — Rua do Campo (Central Peninsula)",
-        "zh": "KFC 肯德基（澳門水坑尾街）",
-        "pt": "Rua do Campo, Macau Peninsula",
-        "sub": "Macau Peninsula · Shopping Street",
-        "taxi": "All Taxis",
-        "note": "唔該去水坑尾街KFC"
-      },
-      {
-        "name": "KFC — Sands Macao (Peninsula)",
-        "zh": "KFC 肯德基（澳門蒙地卡羅前地203號澳門金沙）",
-        "pt": "Sands Macao, 203 Largo de Monte Carlo",
-        "sub": "Macau Peninsula · Sands Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去澳門金沙酒店"
-      },
-      {
-        "name": "KFC — The Venetian Macao (Grand Canal Food Court)",
-        "zh": "KFC 肯德基（路氹威尼斯人大運河美食廣場）",
-        "pt": "Grand Canal Food Court, The Venetian Macao, Cotai",
-        "sub": "Cotai · The Venetian Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹威尼斯人購物中心"
-      }
-    ]
-  },
-  {
-    "name": "Starbucks Macau (星巴克 — Key Outlets)",
-    "zh": "Starbucks 星巴克",
-    "pt": "Starbucks · Macau",
-    "sub": "7 Key Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "Starbucks — Senado Square (Largo do Senado)",
-        "zh": "Starbucks 星巴克（澳門議事亭前地18號）",
-        "pt": "18 Largo do Senado, Macau Peninsula",
-        "sub": "Macau Peninsula · Historic Square",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去新馬路議事亭前地星巴克"
-      },
-      {
-        "name": "Starbucks — Ruins of St. Paul's (Travessa da Paixão / S. Paulo)",
-        "zh": "Starbucks 星巴克（大三巴街）",
-        "pt": "Rua de São Paulo, Macau Peninsula",
-        "sub": "Macau Peninsula · Ruins of St. Paul's",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去大三巴街星巴克"
-      },
-      {
-        "name": "Starbucks — AIA Tower / Nam Van (Av. Comercial de Macau)",
-        "zh": "Starbucks 星巴克（澳門商業大馬路友邦廣場地下）",
-        "pt": "G/F, AIA Tower, Avenida Comercial de Macau",
-        "sub": "Macau Peninsula · Central Business District",
-        "taxi": "All Taxis",
-        "note": "唔該去澳門商業大馬路友邦廣場"
-      },
-      {
-        "name": "Starbucks — Taipa Village (Rua do Cunha)",
-        "zh": "Starbucks 星巴克（氹仔官也街）",
-        "pt": "Rua do Cunha, Vila da Taipa",
-        "sub": "Taipa Village · Food Street",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去氹仔官也街星巴克"
-      },
-      {
-        "name": "Starbucks — The Venetian Macao (Grand Canal Shoppes)",
-        "zh": "Starbucks 星巴克（路氹威尼斯人大運河購物中心）",
-        "pt": "Grand Canal Shoppes, The Venetian Macao, Cotai",
-        "sub": "Cotai · The Venetian Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹威尼斯人購物中心"
-      },
-      {
-        "name": "Starbucks — The Londoner Macao",
-        "zh": "Starbucks 星巴克（路氹澳門倫敦人購物中心）",
-        "pt": "Shoppes at Londoner, The Londoner Macao, Cotai",
-        "sub": "Cotai · The Londoner Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹澳門倫敦人"
-      },
-      {
-        "name": "Starbucks — Galaxy Macau (Galaxy Promenade)",
-        "zh": "Starbucks 星巴克（路氹澳門銀河時尚匯）",
-        "pt": "Galaxy Promenade, Galaxy Macau, Cotai",
-        "sub": "Cotai · Galaxy Macau",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹澳門銀河"
-      }
-    ]
-  },
-  {
-    "name": "Lord Stow's Bakery & Café (安德魯餅店 — Original Portuguese Egg Tarts)",
-    "zh": "安德魯餅店",
-    "pt": "Lord Stow's Bakery · Macau",
-    "sub": "6 Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "Lord Stow's Bakery — Coloane Original Store (Rua do Tassara)",
-        "zh": "安德魯餅店（路環市區戴紳禮街1號總店）",
-        "pt": "1 Rua do Tassara, Coloane Village",
-        "sub": "Coloane Village · Original Bakery Since 1989",
-        "taxi": "All Taxis",
-        "note": "唔該去路環市區戴紳禮街1號安德魯餅店總店"
-      },
-      {
-        "name": "Lord Stow's Café — Coloane Village (Sit-Down Cafe)",
-        "zh": "安德魯咖啡店（路環市區屠場前地9號）",
-        "pt": "9 Largo do Matadouro, Coloane Village",
-        "sub": "Coloane Village · Sit-Down Cafe & Pastries",
-        "taxi": "All Taxis",
-        "note": "唔該去路環市區屠場前地安德魯咖啡店"
-      },
-      {
-        "name": "Lord Stow's Garden Café — Coloane Village",
-        "zh": "安德魯花園咖啡店（路環市區屠場前地）",
-        "pt": "Largo do Matadouro, Coloane Village",
-        "sub": "Coloane Village · Garden Cafe",
-        "taxi": "All Taxis",
-        "note": "唔該去路環市區安德魯花園咖啡店"
-      },
-      {
-        "name": "Lord Stow's Bakery — Taipa Village (Rua do Cunha)",
-        "zh": "安德魯餅店（氹仔官也街9號E舖）",
-        "pt": "Shop E, 9 Rua do Cunha, Taipa Village",
-        "sub": "Taipa Village · Pedestrian Food Street",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去氹仔官也街安德魯餅店"
-      },
-      {
-        "name": "Lord Stow's Bakery & Café — The Venetian Macao (Grand Canal Shoppes)",
-        "zh": "安德魯餅店及咖啡店（路氹威尼斯人大運河購物中心870號舖）",
-        "pt": "Shop 870, Grand Canal Shoppes, The Venetian Macao",
-        "sub": "Cotai · The Venetian Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹威尼斯人購物中心"
-      },
-      {
-        "name": "Lord Stow's Bakery & Café — The Londoner Macao (Shoppes at Londoner)",
-        "zh": "安德魯餅店及咖啡店（路氹倫敦人購物中心）",
-        "pt": "Shoppes at Londoner, The Londoner Macao, Cotai",
-        "sub": "Cotai · The Londoner Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹澳門倫敦人"
-      }
-    ]
-  },
-  {
-    "name": "Wong Chi Kei (黃枝記粥麵 — Wonton & Shrimp Roe Noodles)",
-    "zh": "黃枝記粥麵",
-    "pt": "Wong Chi Kei · Macau",
-    "sub": "3 Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "Wong Chi Kei — Senado Square Flagship (Largo do Senado)",
-        "zh": "黃枝記粥麵（澳門議事亭前地17號總店）",
-        "pt": "17 Largo do Senado, Macau Peninsula",
-        "sub": "Macau Peninsula · Historic Flagship",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去新馬路議事亭前地黃枝記"
-      },
-      {
-        "name": "Wong Chi Kei — Rua de Cinco de Outubro (Original Historic Shop)",
-        "zh": "黃枝記粥麵（澳門十月初五日街51號）",
-        "pt": "51 Rua de Cinco de Outubro, Macau Peninsula",
-        "sub": "Macau Peninsula · Old Town",
-        "taxi": "All Taxis",
-        "note": "唔該去十月初五日街51號黃枝記"
-      },
-      {
-        "name": "Wong Chi Kei — Taipa Village (Rua do Cunha)",
-        "zh": "黃枝記粥麵（氹仔官也街）",
-        "pt": "Rua do Cunha, Vila da Taipa",
-        "sub": "Taipa Village · Food Street",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去氹仔官也街黃枝記"
-      }
-    ]
-  },
-  {
-    "name": "Koi Kei Bakery (鉅記餅家 — Almond Cakes & Souvenirs)",
-    "zh": "鉅記餅家",
-    "pt": "Koi Kei Bakery · Macau",
-    "sub": "6 Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "Koi Kei Bakery — Ruins of St. Paul's (Rua de S. Paulo Flagship)",
-        "zh": "鉅記餅家（大三巴街24A-24B號興華大廈總店）",
-        "pt": "24A-24B Rua de São Paulo, Macau Peninsula",
-        "sub": "Macau Peninsula · Ruins of St. Paul's",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去大三巴街鉅記餅家"
-      },
-      {
-        "name": "Koi Kei Bakery — Senado Square (Largo do Senado)",
-        "zh": "鉅記餅家（議事亭前地7-7A號）",
-        "pt": "7-7A Largo do Senado, Macau Peninsula",
-        "sub": "Macau Peninsula · Senado Square",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去新馬路議事亭前地鉅記餅家"
-      },
-      {
-        "name": "Koi Kei Bakery — Rua da Felicidade",
-        "zh": "鉅記餅家（福隆新街70-72號）",
-        "pt": "70-72 Rua da Felicidade, Macau Peninsula",
-        "sub": "Macau Peninsula · Happiness Street",
-        "taxi": "All Taxis",
-        "note": "唔該去福隆新街鉅記餅家"
-      },
-      {
-        "name": "Koi Kei Bakery — Taipa Village (Rua do Cunha)",
-        "zh": "鉅記餅家（氹仔官也街11-13號）",
-        "pt": "11-13 Rua do Cunha, Taipa Village",
-        "sub": "Taipa Village · Pedestrian Street",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去氹仔官也街鉅記餅家"
-      },
-      {
-        "name": "Koi Kei Bakery — The Venetian Macao (Grand Canal Shoppes)",
-        "zh": "鉅記餅家（路氹威尼斯人大運河購物中心）",
-        "pt": "Grand Canal Shoppes, The Venetian Macao, Cotai",
-        "sub": "Cotai · The Venetian Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹威尼斯人購物中心"
-      },
-      {
-        "name": "Koi Kei Bakery — Macau International Airport (Departures)",
-        "zh": "鉅記餅家（澳門國際機場離境大堂）",
-        "pt": "Departures Hall, Macau International Airport",
-        "sub": "Taipa · Airport Departures",
-        "taxi": "Airport Surcharge",
-        "note": "唔該去澳門國際機場離境大堂"
-      }
-    ]
-  },
-  {
-    "name": "Choi Heong Yuen Bakery (咀香園餅家 — Charcoal Almond Cakes)",
-    "zh": "咀香園餅家",
-    "pt": "Choi Heong Yuen Bakery · Macau",
-    "sub": "4 Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "Choi Heong Yuen — Avenida de Almeida Ribeiro (San Ma Lo Flagship)",
-        "zh": "咀香園餅家（澳門新馬路209號總店）",
-        "pt": "209 Avenida de Almeida Ribeiro, Macau Peninsula",
-        "sub": "Macau Peninsula · Main Avenue",
-        "taxi": "All Taxis",
-        "note": "唔該去新馬路209號咀香園餅家"
-      },
-      {
-        "name": "Choi Heong Yuen — Ruins of St. Paul's (Rua de S. Paulo)",
-        "zh": "咀香園餅家（大三巴街23號）",
-        "pt": "23 Rua de São Paulo, Macau Peninsula",
-        "sub": "Macau Peninsula · Ruins of St. Paul's",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去大三巴街咀香園餅家"
-      },
-      {
-        "name": "Choi Heong Yuen — Taipa Village (Rua do Cunha)",
-        "zh": "咀香園餅家（氹仔官也街19-21號）",
-        "pt": "19-21 Rua do Cunha, Taipa Village",
-        "sub": "Taipa Village · Food & Souvenir Street",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去氹仔官也街咀香園餅家"
-      },
-      {
-        "name": "Choi Heong Yuen — The Venetian Macao",
-        "zh": "咀香園餅家（路氹威尼斯人購物中心）",
-        "pt": "Grand Canal Shoppes, The Venetian Macao",
-        "sub": "Cotai · The Venetian Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹威尼斯人購物中心"
-      }
-    ]
-  },
-  {
-    "name": "Sei Kee Café (世記咖啡 — Claypot Coffee & Pork Chop Bun)",
-    "zh": "世記咖啡",
-    "pt": "Sei Kee Café · Macau",
-    "sub": "3 Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "Sei Kee Café — Taipa Village (Largo dos Bombeiros)",
-        "zh": "世記咖啡（氹仔消防局前地1號）",
-        "pt": "1 Largo dos Bombeiros, Taipa Village",
-        "sub": "Taipa Village · Sit-Down Cafe",
-        "taxi": "All Taxis",
-        "note": "唔該去氹仔消防局前地世記咖啡"
-      },
-      {
-        "name": "Sei Kee Café — Senado Square / Palha (Takeaway)",
-        "zh": "世記咖啡（澳門賣草地里7-15號長信大廈）",
-        "pt": "7-15 Travessa da Palha, Macau Peninsula",
-        "sub": "Macau Peninsula · Near Ruins of St. Paul's",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去新馬路賣草地街附近"
-      },
-      {
-        "name": "Sei Kee Café — Nam Van / Praia Grande",
-        "zh": "世記咖啡（南灣大馬路外賣店）",
-        "pt": "Avenida da Praia Grande, Macau Peninsula",
-        "sub": "Macau Peninsula · Central",
-        "taxi": "All Taxis",
-        "note": "唔該去南灣大馬路"
-      }
-    ]
-  },
-  {
-    "name": "Tai Lei Loi Kei (大利來記豬扒包 — Pork Chop Bun)",
-    "zh": "大利來記豬扒包",
-    "pt": "Tai Lei Loi Kei · Macau",
-    "sub": "3 Macau Outlets · Tap to Choose Branch",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "請先選擇分店",
-    "outlets": [
-      {
-        "name": "Tai Lei Loi Kei — Taipa Village Flagship (Rua Correia da Silva)",
-        "zh": "大利來記豬扒包（氹仔告利雅施利華街35號總店）",
-        "pt": "35 Rua Correia da Silva, Taipa Village",
-        "sub": "Taipa Village · Flagship Shop",
-        "taxi": "Nearest Drop-off",
-        "note": "唔該去氹仔告利雅施利華街35號大利來記"
-      },
-      {
-        "name": "Tai Lei Loi Kei — The Venetian Macao (Food Court)",
-        "zh": "大利來記豬扒包（路氹威尼斯人大運河美食廣場）",
-        "pt": "Grand Canal Food Court, The Venetian Macao",
-        "sub": "Cotai · The Venetian Macao",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹威尼斯人購物中心"
-      },
-      {
-        "name": "Tai Lei Loi Kei — Broadway Food Street (Cotai)",
-        "zh": "大利來記豬扒包（路氹百老匯美食街）",
-        "pt": "Broadway Food Street, Cotai",
-        "sub": "Cotai · Broadway Macau",
-        "taxi": "Main Lobby",
-        "note": "唔該去路氹百老匯美食街"
-      }
-    ]
-  },
-  {
-    "name": "The Venetian Macao",
-    "zh": "澳門威尼斯人",
-    "pt": "The Venetian Macao · Estrada da Baía de Nossa Senhora da Esperança",
-    "sub": "Cotai Strip · Resort & Casino",
-    "cat": "Hotels & Resorts",
-    "taxi": "West / Main Lobby",
-    "note": "唔該去路氹威尼斯人西翼大堂（的士站）"
-  },
-  {
-    "name": "The Parisian Macao",
-    "zh": "澳門巴黎人",
-    "pt": "The Parisian Macao · Estrada do Istmo",
-    "sub": "Cotai Strip · Eiffel Tower Resort",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門巴黎人正門大堂"
-  },
-  {
-    "name": "The Londoner Macao",
-    "zh": "澳門倫敦人",
-    "pt": "The Londoner Macao · Estrada do Istmo",
-    "sub": "Cotai Strip · Resort",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門倫敦人正門大堂"
-  },
-  {
-    "name": "The Londoner Court",
-    "zh": "倫敦人御園",
-    "pt": "Londoner Court · Cotai",
-    "sub": "Cotai Strip · All-Suite Luxury",
-    "cat": "Hotels & Resorts",
-    "taxi": "VIP / Main Lobby",
-    "note": "唔該去路氹倫敦人御園大堂"
-  },
-  {
-    "name": "Conrad Macao (The Londoner)",
-    "zh": "澳門康萊德酒店（倫敦人）",
-    "sub": "Cotai Strip · The Londoner",
-    "pt": "Conrad Macao · Estrada do Istmo",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹倫敦人康萊德酒店大堂"
-  },
-  {
-    "name": "Sheraton Grand Macao (The Londoner)",
-    "zh": "澳門喜來登大酒店（倫敦人）",
-    "pt": "Sheraton Grand Macao · Estrada do Istmo",
-    "sub": "Cotai Strip · The Londoner",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹倫敦人喜來登酒店大堂"
-  },
-  {
-    "name": "The St. Regis Macao (The Londoner)",
-    "zh": "澳門瑞吉酒店（倫敦人）",
-    "pt": "The St. Regis Macao · Estrada do Istmo",
-    "sub": "Cotai Strip · The Londoner",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹倫敦人瑞吉酒店大堂"
-  },
-  {
-    "name": "Four Seasons Hotel Macao (Cotai Strip)",
-    "zh": "澳門四季酒店（路氹）",
-    "pt": "Four Seasons Hotel Macao · Estrada da Baía de N. S. da Esperança",
-    "sub": "Cotai Strip · Plaza Macao",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹四季酒店正門大堂"
-  },
-  {
-    "name": "The Grand Suites at Four Seasons",
-    "zh": "澳門四季名薈",
-    "pt": "The Grand Suites at Four Seasons · Cotai",
-    "sub": "Cotai Strip · Luxury Suites",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹四季名薈入口"
-  },
-  {
-    "name": "Galaxy Macau (Main / Diamond Lobby)",
-    "zh": "澳門銀河（鑽石大堂 / 水晶大堂）",
-    "pt": "Galaxy Macau · Estrada da Baía de Nossa Senhora da Esperança",
-    "sub": "Cotai · Integrated Resort",
-    "cat": "Hotels & Resorts",
-    "taxi": "Diamond / Crystal Lobby",
-    "note": "唔該去路氹澳門銀河鑽石大堂的士站"
-  },
-  {
-    "name": "The Ritz-Carlton, Macau (Galaxy)",
-    "zh": "澳門麗思卡爾頓酒店（銀河）",
-    "pt": "The Ritz-Carlton, Macau · Galaxy Macau",
-    "sub": "Cotai · Galaxy Macau",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門銀河麗思卡爾頓酒店"
-  },
-  {
-    "name": "JW Marriott Hotel Macau (Galaxy)",
-    "zh": "澳門JW萬豪酒店（銀河）",
-    "pt": "JW Marriott Hotel Macau · Galaxy Macau",
-    "sub": "Cotai · Galaxy Macau",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門銀河JW萬豪酒店"
-  },
-  {
-    "name": "Banyan Tree Macau (Galaxy)",
-    "zh": "澳門悅榕庄（銀河）",
-    "pt": "Banyan Tree Macau · Galaxy Macau",
-    "sub": "Cotai · Galaxy Macau",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門銀河悅榕庄"
-  },
-  {
-    "name": "Hotel Okura Macau (Galaxy)",
-    "zh": "澳門大倉酒店（銀河）",
-    "pt": "Hotel Okura Macau · Galaxy Macau",
-    "sub": "Cotai · Galaxy Macau",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門銀河大倉酒店"
-  },
-  {
-    "name": "Broadway Hotel Macau (Broadway Food Street)",
-    "zh": "澳門百老匯酒店（百老匯美食街）",
-    "pt": "Broadway Macau · Avenida Marginal Flor de Lótus",
-    "sub": "Cotai · Next to Galaxy",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門百老匯酒店大堂"
-  },
-  {
-    "name": "Raffles at Galaxy Macau",
-    "zh": "澳門銀河萊佛士",
-    "pt": "Raffles at Galaxy Macau · Cotai",
-    "sub": "Cotai · Galaxy Macau",
-    "cat": "Hotels & Resorts",
-    "taxi": "VIP / Main Lobby",
-    "note": "唔該去路氹澳門銀河萊佛士酒店"
-  },
-  {
-    "name": "Andaz Macau (Galaxy International Convention Center)",
-    "zh": "澳門安達仕酒店（銀河國際會議中心）",
-    "pt": "Andaz Macau · Cotai",
-    "sub": "Cotai · GICC / Galaxy",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹銀河國際會議中心安達仕酒店"
-  },
-  {
-    "name": "City of Dreams (Main Entrance)",
-    "zh": "新濠天地（主入口）",
-    "pt": "City of Dreams · Estrada do Istmo",
-    "sub": "Cotai · Integrated Resort",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠天地正門的士站"
-  },
-  {
-    "name": "Morpheus (City of Dreams)",
-    "zh": "摩珀斯酒店（新濠天地）",
-    "pt": "Morpheus · City of Dreams, Cotai",
-    "sub": "Cotai · Zaha Hadid Landmark",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠天地摩珀斯酒店大堂"
-  },
-  {
-    "name": "Nüwa Macau (City of Dreams)",
-    "zh": "頤居酒店（新濠天地）",
-    "pt": "Nüwa Macau · City of Dreams, Cotai",
-    "sub": "Cotai · City of Dreams",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠天地頤居酒店"
-  },
-  {
-    "name": "Grand Hyatt Macau (City of Dreams)",
-    "zh": "澳門君悅酒店（新濠天地）",
-    "pt": "Grand Hyatt Macau · Estrada do Istmo",
-    "sub": "Cotai · City of Dreams",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠天地澳門君悅酒店"
-  },
-  {
-    "name": "The Countdown Hotel / Libertine (City of Dreams)",
-    "zh": "迎尚酒店（新濠天地）",
-    "pt": "City of Dreams · Cotai",
-    "sub": "Cotai · City of Dreams",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠天地迎尚酒店"
-  },
-  {
-    "name": "Studio City Macau",
-    "zh": "新濠影滙",
-    "pt": "Studio City · Estrada do Istmo",
-    "sub": "Cotai · Figure-8 Ferris Wheel",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠影滙正門的士站"
-  },
-  {
-    "name": "W Macau - Studio City",
-    "zh": "澳門新濠影滙W酒店",
-    "pt": "W Macau - Studio City · Estrada do Istmo",
-    "sub": "Cotai · Studio City",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠影滙W酒店大堂"
-  },
-  {
-    "name": "Epic Tower - Studio City",
-    "zh": "新濠影滙映星滙",
-    "pt": "Epic Tower · Studio City, Cotai",
-    "sub": "Cotai · Studio City",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠影滙映星滙"
-  },
-  {
-    "name": "Wynn Palace (Cotai)",
-    "zh": "永利皇宮（路氹）",
-    "pt": "Wynn Palace · Avenida da Nave Desportiva",
-    "sub": "Cotai · SkyCab & Fountain Resort",
-    "cat": "Hotels & Resorts",
-    "taxi": "North / South Lobby",
-    "note": "唔該去路氹永利皇宮南門或北門的士站"
-  },
-  {
-    "name": "MGM Cotai",
-    "zh": "美獅美高梅（路氹）",
-    "pt": "MGM Cotai · Avenida da Nave Desportiva",
-    "sub": "Cotai · Resort & Spectacle",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹美獅美高梅正門大堂"
-  },
-  {
-    "name": "Emerald Tower / Skylofts at MGM Cotai",
-    "zh": "美獅美高梅雍華府",
-    "pt": "MGM Cotai · Cotai",
-    "sub": "Cotai · Luxury Suites",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹美獅美高梅雍華府"
-  },
-  {
-    "name": "Grand Lisboa Palace Resort Macau",
-    "zh": "澳門上葡京綜合度假村",
-    "pt": "Grand Lisboa Palace · Rua do Tiro",
-    "sub": "Cotai · Integrated Resort",
-    "cat": "Hotels & Resorts",
-    "taxi": "West / East Lobby",
-    "note": "唔該去路氹澳門上葡京正門的士站"
-  },
-  {
-    "name": "THE KARL LAGERFELD Macau (Grand Lisboa Palace)",
-    "zh": "澳門卡爾拉格斐奢華酒店大樓（上葡京）",
-    "pt": "THE KARL LAGERFELD · Rua do Tiro, Cotai",
-    "sub": "Cotai · Grand Lisboa Palace",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹上葡京卡爾拉格斐酒店"
-  },
-  {
-    "name": "Palazzo Versace Macau (Grand Lisboa Palace)",
-    "zh": "澳門范思哲豪華酒店大樓（上葡京）",
-    "pt": "Palazzo Versace Macau · Rua do Tiro, Cotai",
-    "sub": "Cotai · Grand Lisboa Palace",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹上葡京范思哲酒店"
-  },
-  {
-    "name": "Lisboeta Macau & Maison L'OCCITANE",
-    "zh": "澳門葡京人 / 歐舒丹酒店",
-    "pt": "Lisboeta Macau · Rua da Patinagem",
-    "sub": "Cotai · Next to Grand Lisboa Palace",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹溜冰路澳門葡京人"
-  },
-  {
-    "name": "LINE FRIENDS PRESENTS CASA DE AMIGO (Lisboeta)",
-    "zh": "LINE FRIENDS 澳門主題酒店（葡京人）",
-    "pt": "Lisboeta Macau · Cotai",
-    "sub": "Cotai · Theme Hotel",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門葡京人"
-  },
-  {
-    "name": "Treasure Island Resort World Hotel (Cotai / Marina)",
-    "zh": "金皇冠中國大酒店（機場對面）",
-    "sub": "Taipa · Opposite Macau Airport",
-    "pt": "Golden Crown China Hotel · Avenida Wai Long",
-    "cat": "Hotels & Resorts",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔偉龍馬路機場對面金皇冠中國大酒店"
-  },
-  {
-    "name": "Altira Macau",
-    "zh": "澳門新濠鋒酒店",
-    "pt": "Altira Macau · Avenida de Kwong Tung",
-    "sub": "Taipa · Waterfront Tower",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去氹仔廣東大馬路新濠鋒酒店"
-  },
-  {
-    "name": "Regency Art Hotel",
-    "zh": "麗景灣藝術酒店（氹仔）",
-    "sub": "Taipa · 2 Estrada Almirante Marques Esparteiro",
-    "pt": "Regency Art Hotel · Taipa",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去氹仔史伯泰海軍將軍馬路麗景灣藝術酒店"
-  },
-  {
-    "name": "Grandview Hotel Macau",
-    "zh": "君怡酒店（氹仔）",
-    "pt": "Hotel Grandview · Estrada Governador Albano de Oliveira",
-    "sub": "Taipa · Near Jockey Club",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去氹仔柯維納馬路君怡酒店"
-  },
-  {
-    "name": "Broadway / Roosevelt Macau (The Macau Roosevelt)",
-    "zh": "澳門羅斯福酒店（氹仔馬場側）",
-    "pt": "The Macau Roosevelt · Avenida Marginal Flor de Lótus",
-    "sub": "Taipa · Oceanfront",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去氹仔東亞運大馬路澳門羅斯福酒店"
-  },
-  {
-    "name": "Inn Hotel Macau",
-    "zh": "盛世酒店（氹仔）",
-    "pt": "Inn Hotel Macau · Estrada Governador Nobre de Carvalho",
-    "sub": "Taipa · Near Rua do Cunha",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去氹仔嘉樂庇總督馬路盛世酒店"
-  },
-  {
-    "name": "Grand Dragon Hotel",
-    "zh": "駿龍酒店（氹仔）",
-    "pt": "Grand Dragon Hotel · Rua de Chaves",
-    "sub": "Taipa · Central Taipa",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去氹仔沙維斯街駿龍酒店"
-  },
-  {
-    "name": "Broadway / Pousada Marina Infante",
-    "zh": "皇庭海景酒店（氹仔）",
-    "pt": "Marina Infante Hotel · Cotai / Taipa",
-    "sub": "Taipa · Waterfront",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去氹仔蓮花海濱大馬路皇庭海景酒店"
-  },
-  {
-    "name": "Grand Coloane Resort",
-    "zh": "鷺環海天度假酒店（路環黑沙）",
-    "pt": "Grand Coloane Resort · 1918 Estrada de Hac Sá",
-    "sub": "Coloane · Hac Sa Beach",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路環黑沙馬路鷺環海天度假酒店"
-  },
-  {
-    "name": "Pousada de Coloane",
-    "zh": "竹灣酒店（路環竹灣海灘）",
-    "pt": "Pousada de Coloane · Praia de Cheoc Van",
-    "sub": "Coloane · Cheoc Van Beach",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路環竹灣海灘竹灣酒店"
-  },
-  {
-    "name": "Grand Lisboa Macau",
-    "zh": "澳門新葡京酒店",
-    "pt": "Grand Lisboa · Avenida de Lisboa",
-    "sub": "Macau Peninsula · Iconic Lotus Tower",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門葡京路新葡京酒店正門"
-  },
-  {
-    "name": "Hotel Lisboa",
-    "zh": "澳門葡京酒店",
-    "pt": "Hotel Lisboa · 2-4 Avenida de Lisboa",
-    "sub": "Macau Peninsula · Classic Landmark",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門葡京路葡京酒店正門"
-  },
-  {
-    "name": "Wynn Macau & Encore (Peninsula)",
-    "zh": "澳門永利酒店 / 萬利酒店（半島）",
-    "pt": "Wynn Macau · Rua Cidade de Sintra",
-    "sub": "Macau Peninsula · NAPE Waterfront",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門仙德麗街永利酒店正門"
-  },
-  {
-    "name": "MGM Macau (Peninsula)",
-    "zh": "澳門美高梅（半島）",
-    "pt": "MGM Macau · Avenida Dr. Sun Yat Sen",
-    "sub": "Macau Peninsula · NAPE Waterfront",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門孫逸仙大馬路澳門美高梅正門"
-  },
-  {
-    "name": "Mandarin Oriental, Macau",
-    "zh": "澳門文華東方酒店",
-    "pt": "Mandarin Oriental, Macau · Avenida Dr. Sun Yat Sen",
-    "sub": "Macau Peninsula · One Central",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門孫逸仙大馬路壹號湖畔文華東方酒店"
-  },
-  {
-    "name": "StarWorld Hotel",
-    "zh": "星際酒店",
-    "pt": "StarWorld Hotel · Avenida da Amizade",
-    "sub": "Macau Peninsula · ZAPE",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門友誼大馬路星際酒店"
-  },
-  {
-    "name": "Artyzen Grand Lapa Macau",
-    "zh": "澳門雅辰酒店（金麗華）",
-    "pt": "Artyzen Grand Lapa · 956-1110 Avenida da Amizade",
-    "sub": "Macau Peninsula · Resort Hotel",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門友誼大馬路雅辰酒店"
-  },
-  {
-    "name": "Sands Macao",
-    "zh": "澳門金沙酒店",
-    "pt": "Sands Macao · 203 Largo de Monte Carlo",
-    "sub": "Macau Peninsula · Near Outer Harbour Ferry",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門蒙地卡羅前地金沙酒店"
-  },
-  {
-    "name": "Sofitel Macau at Ponte 16",
-    "zh": "澳門十六浦索菲特大酒店",
-    "pt": "Sofitel Macau at Ponte 16 · Rua das Lorchas",
-    "sub": "Macau Peninsula · Inner Harbour",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門巴素打爾古街十六浦索菲特酒店"
-  },
-  {
-    "name": "Hotel Sintra",
-    "zh": "新麗華酒店",
-    "pt": "Hotel Sintra · Avenida de Dom João IV",
-    "sub": "Macau Peninsula · Central",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門約翰四世大馬路新麗華酒店"
-  },
-  {
-    "name": "Hotel Royal Macau",
-    "zh": "皇都酒店",
-    "pt": "Hotel Royal · 2-4 Estrada da Vitória",
-    "sub": "Macau Peninsula · Guia Hill",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門得勝馬路皇都酒店"
-  },
-  {
-    "name": "Grand Emperor Hotel",
-    "zh": "英皇娛樂酒店",
-    "pt": "Grand Emperor Hotel · 288 Avenida Comercial de Macau",
-    "sub": "Macau Peninsula · Central",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門商業大馬路英皇娛樂酒店"
-  },
-  {
-    "name": "Hotel Fortuna",
-    "zh": "財神酒店",
-    "pt": "Hotel Fortuna · 63 Rua de Cantão",
-    "sub": "Macau Peninsula · ZAPE",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門廣州街財神酒店"
-  },
-  {
-    "name": "Rio Hotel",
-    "zh": "利澳酒店",
-    "pt": "Rio Hotel · Rua de Luís Gonzaga Gomes",
-    "sub": "Macau Peninsula · ZAPE",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門高美士街利澳酒店"
-  },
-  {
-    "name": "Casa Real Hotel",
-    "zh": "皇家金堡酒店",
-    "pt": "Casa Real Hotel · 1118 Avenida do Dr. Rodrigo Rodrigues",
-    "sub": "Macau Peninsula · Near Ferry Terminal",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門羅理基博士大馬路皇家金堡酒店"
-  },
-  {
-    "name": "Harbourview Hotel Macau (Fisherman's Wharf)",
-    "zh": "勵景酒店（澳門漁人碼頭）",
-    "pt": "Harbourview Hotel · Macau Fisherman's Wharf",
-    "sub": "Macau Peninsula · Fisherman's Wharf",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門漁人碼頭勵景酒店"
-  },
-  {
-    "name": "Legend Palace Hotel (Fisherman's Wharf)",
-    "zh": "勵宮酒店（澳門漁人碼頭）",
-    "pt": "Legend Palace Hotel · Macau Fisherman's Wharf",
-    "sub": "Macau Peninsula · Fisherman's Wharf",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門漁人碼頭勵宮酒店"
-  },
-  {
-    "name": "Rocks Hotel (Fisherman's Wharf)",
-    "zh": "萊斯酒店（澳門漁人碼頭）",
-    "pt": "Rocks Hotel · Macau Fisherman's Wharf",
-    "sub": "Macau Peninsula · Fisherman's Wharf",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門漁人碼頭萊斯酒店"
-  },
-  {
-    "name": "Crowne Plaza Macau",
-    "zh": "澳門皇冠假日酒店（東方明珠）",
-    "pt": "Crowne Plaza Macau · Rua da Pérola Oriental",
-    "sub": "Macau Peninsula · Pearl Horizon",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門東方明珠街皇冠假日酒店"
-  },
-  {
-    "name": "YOHO Treasure Island Hotel (Nam Van)",
-    "zh": "YOHO金銀島名勝世界酒店（南灣）",
-    "pt": "YOHO Treasure Island · Praça Ferreira do Amaral",
-    "sub": "Macau Peninsula · Nam Van Lake",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門亞馬喇前地金銀島名勝世界酒店"
-  },
-  {
-    "name": "Hotel Beverly Plaza",
-    "zh": "富豪酒店",
-    "pt": "Hotel Beverly Plaza · 70-106 Avenida do Dr. Rodrigo Rodrigues",
-    "sub": "Macau Peninsula · Central",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門羅理基博士大馬路富豪酒店"
-  },
-  {
-    "name": "Metropark Hotel Macau",
-    "zh": "澳門維景酒店",
-    "pt": "Metropark Hotel Macau · 199 Rua de Pequim",
-    "sub": "Macau Peninsula · ZAPE",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門北京街維景酒店"
-  },
-  {
-    "name": "Holiday Inn Macau",
-    "zh": "澳門假日酒店",
-    "pt": "Holiday Inn Macau · 82-86 Rua de Pequim",
-    "sub": "Macau Peninsula · ZAPE",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門北京街假日酒店"
-  },
-  {
-    "name": "Caravel Hotel",
-    "zh": "卡拉維拉酒店（十六浦旁）",
-    "pt": "Caravel Hotel · 16-20 Rua do Guimarães",
-    "sub": "Macau Peninsula · Inner Harbour",
-    "cat": "Hotels & Resorts",
-    "taxi": "Street Drop-off",
-    "note": "唔該去澳門基馬拉斯街卡拉維拉酒店"
-  },
-  {
-    "name": "Hotel Riviera Macau",
-    "zh": "濠璟酒店（西望洋山）",
-    "pt": "Hotel Riviera · 7-13 Estrada de Santa Sancha",
-    "sub": "Macau Peninsula · Penha Hill",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門西望洋馬路濠璟酒店"
-  },
-  {
-    "name": "Pousada de São Tiago",
-    "zh": "聖地牙哥古堡酒店（媽閣）",
-    "pt": "Pousada de São Tiago · Avenida da República",
-    "sub": "Macau Peninsula · Barra",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門民國大馬路聖地牙哥古堡酒店"
-  },
-  {
-    "name": "Macau International Airport (Departures)",
-    "zh": "澳門國際機場（離境大堂）",
-    "pt": "Aeroporto Internacional de Macau · Avenida Wai Long",
-    "sub": "Taipa · Airport Departures",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "Airport Surcharge",
-    "note": "唔該去澳門國際機場離境大堂落客區"
-  },
-  {
-    "name": "Macau International Airport (Arrivals)",
-    "zh": "澳門國際機場（入境大堂）",
-    "pt": "Aeroporto Internacional de Macau · Chegadas",
-    "sub": "Taipa · Airport Arrivals",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "Airport Surcharge",
-    "note": "唔該去澳門國際機場入境大堂"
-  },
-  {
-    "name": "Taipa Ferry Terminal (Pac On)",
-    "zh": "氹仔客運碼頭（北安碼頭）",
-    "pt": "Terminal Marítimo de Passageiros da Taipa",
-    "sub": "Taipa · HK / Shenzhen Ferry",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "Pier Surcharge",
-    "note": "唔該去氹仔客運碼頭落客區"
-  },
-  {
-    "name": "Outer Harbour Ferry Terminal (Macau Peninsula)",
-    "zh": "外港客運碼頭（澳門港澳碼頭）",
-    "pt": "Terminal Marítimo do Porto Exterior",
-    "sub": "Macau Peninsula · HK Ferry",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "Pier Surcharge",
-    "note": "唔該去澳門外港客運碼頭落客區"
-  },
-  {
-    "name": "Inner Harbour Ferry Terminal (Wanzai Ferry)",
-    "zh": "內港客運碼頭（往珠海灣仔）",
-    "pt": "Terminal Marítimo do Porto Interior",
-    "sub": "Macau Peninsula · Zhuhai Wanzai Ferry",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去澳門火船頭街內港客運碼頭"
-  },
-  {
-    "name": "Hong Kong-Zhuhai-Macao Bridge (Macau Frontier Post)",
-    "zh": "港珠澳大橋澳門邊檢大樓（人工島口岸）",
-    "pt": "Posto Fronteiriço de Macau da Ponte HK-Zhuhai-Macau",
-    "sub": "HZMB Artificial Island · HK / Zhuhai Port",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "Port Surcharge",
-    "note": "唔該去港珠澳大橋澳門口岸離境大堂"
-  },
-  {
-    "name": "Border Gate (Portas do Cerco / Gongbei Zhuhai)",
-    "zh": "關閘邊檢大樓（往珠海拱北口岸）",
-    "pt": "Portas do Cerco · Praça das Portas do Cerco",
-    "sub": "North Peninsula · Main Zhuhai Border",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去關閘邊檢大樓的士落客區"
-  },
-  {
-    "name": "Hengqin Port (Macau Frontier Post - 24hr Border)",
-    "zh": "橫琴口岸澳門口岸區（24小時通關）",
-    "pt": "Posto Fronteiriço Hengqin · Cotai",
-    "sub": "Cotai · 24hr Zhuhai Hengqin Border",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "Port Surcharge",
-    "note": "唔該去路氹橫琴口岸澳門口岸區"
-  },
-  {
-    "name": "Qingmao Port (24hr Pedestrian Border)",
-    "zh": "青茂口岸（24小時通關）",
-    "pt": "Posto Fronteiriço Qingmao · Ilha Verde",
-    "sub": "Ilha Verde · 24hr Zhuhai Border",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去青洲青茂口岸落客區"
-  },
-  {
-    "name": "Zhuhai-Macao Cross-Border Industrial Zone Port",
-    "zh": "珠澳跨境工業區專用口岸",
-    "pt": "Posto Fronteiriço do Parque Industrial Transfronteiriço",
-    "sub": "Ilha Verde · Border",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去青洲跨境工業區口岸"
-  },
-  {
-    "name": "Barra LRT Station (A-Ma Temple)",
-    "zh": "媽閣輕軌站",
-    "pt": "Estação de LRT da Barra",
-    "sub": "Macau Peninsula · Taipa Line Terminus",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去媽閣輕軌站"
-  },
-  {
-    "name": "Ocean LRT Station",
-    "zh": "海洋輕軌站",
-    "pt": "Estação de LRT do Oceano",
-    "sub": "Taipa · Ocean Gardens",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔海洋輕軌站"
-  },
-  {
-    "name": "Jockey Club LRT Station",
-    "zh": "馬會輕軌站",
-    "pt": "Estação de LRT do Jockey Clube",
-    "sub": "Taipa · Jockey Club",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔馬會輕軌站"
-  },
-  {
-    "name": "Stadium LRT Station (Taipa)",
-    "zh": "運動場輕軌站",
-    "pt": "Estação de LRT do Estádio",
-    "sub": "Taipa · Olympic Sports Centre",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔運動場輕軌站"
-  },
-  {
-    "name": "Pai Kok LRT Station (Taipa Village)",
-    "zh": "排角輕軌站（官也街）",
-    "pt": "Estação de LRT de Pai Kok",
-    "sub": "Taipa · Near Rua do Cunha",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔排角輕軌站"
-  },
-  {
-    "name": "Cotai West LRT Station (Venetian / Galaxy)",
-    "zh": "路氹西輕軌站",
-    "pt": "Estação de LRT de Cotai Oeste",
-    "sub": "Cotai · Venetian / Galaxy",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去路氹西輕軌站"
-  },
-  {
-    "name": "Lotus LRT Station (Studio City / Hengqin Line)",
-    "zh": "蓮花輕軌站（新濠影滙）",
-    "pt": "Estação de LRT de Lótus",
-    "sub": "Cotai · Studio City / Hengqin Transfer",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去路氹蓮花輕軌站"
-  },
-  {
-    "name": "Hengqin LRT Station (Hengqin Port)",
-    "zh": "橫琴輕軌站（橫琴口岸）",
-    "pt": "Estação de LRT de Hengqin",
-    "sub": "Cotai · Hengqin Port",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去橫琴口岸輕軌站"
-  },
-  {
-    "name": "Island Hospital LRT Station",
-    "zh": "協和醫院輕軌站（離島醫療綜合體）",
-    "pt": "Estação de LRT do Hospital das Ilhas",
-    "sub": "Cotai · Union Hospital Macau",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去路氹協和醫院輕軌站"
-  },
-  {
-    "name": "East Asian Games LRT Station (Wynn Palace / MGM)",
-    "zh": "東亞運輕軌站（永利皇宮）",
-    "pt": "Estação de LRT dos Jogos da Ásia Oriental",
-    "sub": "Cotai · Wynn Palace / MGM Cotai",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去路氹東亞運輕軌站"
-  },
-  {
-    "name": "Cotai East LRT Station (City of Dreams / Londoner)",
-    "zh": "路氹東輕軌站（新濠天地 / 倫敦人）",
-    "pt": "Estação de LRT de Cotai Leste",
-    "sub": "Cotai · City of Dreams / Londoner",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去路氹東輕軌站"
-  },
-  {
-    "name": "MUST LRT Station (Macau Univ. of Science & Tech)",
-    "zh": "科大輕軌站（澳門科技大學）",
-    "pt": "Estação de LRT da UCTM",
-    "sub": "Taipa · MUST",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔科大輕軌站"
-  },
-  {
-    "name": "Airport LRT Station",
-    "zh": "機場輕軌站",
-    "pt": "Estação de LRT do Aeroporto",
-    "sub": "Taipa · Macau Airport",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去澳門機場輕軌站"
-  },
-  {
-    "name": "Taipa Ferry Terminal LRT Station",
-    "zh": "氹仔碼頭輕軌站",
-    "pt": "Estação de LRT do Terminal Marítimo da Taipa",
-    "sub": "Taipa · Taipa Ferry Terminal",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔碼頭輕軌站"
-  },
-  {
-    "name": "Seac Pai Van LRT Station",
-    "zh": "石排灣輕軌站（大熊貓館）",
-    "pt": "Estação de LRT de Seac Pai Van",
-    "sub": "Coloane · Giant Panda Pavilion",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去路環石排灣輕軌站"
-  },
-  {
-    "name": "Ruins of St. Paul's",
-    "zh": "大三巴牌坊",
-    "pt": "Ruínas de São Paulo · Largo da Companhia de Jesus",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去大三巴牌坊最近落客點（高園街或鏡湖馬路）"
-  },
-  {
-    "name": "Senado Square (Largo do Senado)",
-    "zh": "議事亭前地（噴水池）",
-    "pt": "Largo do Senado · Avenida de Almeida Ribeiro",
-    "sub": "Macau Peninsula · Historic Centre",
-    "cat": "Attractions",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去新馬路議事亭前地噴水池"
-  },
-  {
-    "name": "Mount Fortress & Macau Museum",
-    "zh": "大炮台 / 澳門博物館",
-    "pt": "Fortaleza do Monte / Museu de Macau",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去大三巴大炮台入口"
-  },
-  {
-    "name": "A-Ma Temple (Barra Square)",
-    "zh": "媽閣廟（媽閣廟前地）",
-    "pt": "Templo de A-Má · Largo do Pagode da Barra",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去媽閣廟前地"
-  },
-  {
-    "name": "Macau Tower Convention & Entertainment Centre",
-    "zh": "澳門旅遊塔",
-    "pt": "Torre de Macau · Largo da Torre de Macau",
-    "sub": "Macau Peninsula · Skywalk & Bungee",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去澳門旅遊塔正門落客區"
-  },
-  {
-    "name": "Guia Fortress & Guia Lighthouse",
-    "zh": "東望洋炮台 / 東望洋燈塔（松山）",
-    "pt": "Fortaleza da Guia · Colina da Guia",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去松山東望洋斜巷或松山纜車站"
-  },
-  {
-    "name": "Flora Garden & Guia Cable Car",
-    "zh": "二龍喉公園（松山纜車站）",
-    "pt": "Jardim da Flora · Avenida Sidónio Pais",
-    "sub": "Macau Peninsula · Cable Car",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去士多鳥拜斯大馬路二龍喉公園"
-  },
-  {
-    "name": "Lou Lim Ieoc Garden",
-    "zh": "盧廉若公園",
-    "pt": "Jardim de Lou Lim Ieoc · Estrada de Adolfo Loureiro",
-    "sub": "Macau Peninsula · Suzhou Garden",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去羅利老馬路盧廉若公園"
-  },
-  {
-    "name": "St. Dominic's Church",
-    "zh": "玫瑰聖母堂（板樟堂）",
-    "pt": "Igreja de São Domingos · Largo de São Domingos",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去議事亭前地玫瑰堂"
-  },
-  {
-    "name": "St. Lawrence's Church",
-    "zh": "聖老楞佐堂（風順堂）",
-    "pt": "Igreja de São Lourenço · Rua de São Lourenço",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去風順堂街聖老楞佐堂"
-  },
-  {
-    "name": "Mandarin's House (Casa do Mandarim)",
-    "zh": "鄭家大屋（亞婆井前地）",
-    "pt": "Casa do Mandarim · Travessa de António da Silva",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去龍頭左巷鄭家大屋"
-  },
-  {
-    "name": "Dom Pedro V Theatre & St. Augustine's Square",
-    "zh": "崗頂劇院 / 崗頂前地",
-    "pt": "Teatro Dom Pedro V · Largo de Santo Agostinho",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去崗頂前地崗頂劇院"
-  },
-  {
-    "name": "Na Tcha Temple & Section of Old City Walls",
-    "zh": "哪吒廟 / 舊城牆遺址（大三巴旁）",
-    "pt": "Templo de Na Tcha · Calçada das Verdades",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去大三巴哪吒廟"
-  },
-  {
-    "name": "Kun Iam Ecumenical Centre (Waterfront Statue)",
-    "zh": "觀音蓮花苑（孫逸仙大馬路海濱）",
-    "pt": "Centro Ecuménico Kun Iam · Avenida Dr. Sun Yat Sen",
-    "sub": "Macau Peninsula · NAPE Waterfront",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去孫逸仙大馬路觀音像"
-  },
-  {
-    "name": "Kun Iam Tong Temple (Mong Ha)",
-    "zh": "普濟禪院（觀音堂）",
-    "pt": "Templo de Kun Iam Tong · Avenida do Coronel Mesquita",
-    "sub": "Macau Peninsula · Historic Temple",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去美副將大馬路觀音堂"
-  },
-  {
-    "name": "Lin Fong Temple",
-    "zh": "蓮峰廟（提督馬路）",
-    "pt": "Templo de Lin Fong · Avenida do Almirante Lacerda",
-    "sub": "Macau Peninsula · Historic Temple",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去提督馬路蓮峰廟"
-  },
-  {
-    "name": "Macau Science Center",
-    "zh": "澳門科學館",
-    "pt": "Centro de Ciência de Macau · Avenida Dr. Sun Yat Sen",
-    "sub": "Macau Peninsula · Waterfront Museum",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去孫逸仙大馬路澳門科學館"
-  },
-  {
-    "name": "Macao Museum of Art (MAM) & Cultural Centre",
-    "zh": "澳門藝術博物館 / 澳門文化中心",
-    "pt": "Museu de Arte de Macau · Avenida Xian Xing Hai",
-    "sub": "Macau Peninsula · NAPE",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去冼星海大馬路澳門文化中心"
-  },
-  {
-    "name": "Macau Grand Prix Museum",
-    "zh": "澳門大賽車博物館",
-    "pt": "Museu do Grande Prémio de Macau · Rua de Luís Gonzaga Gomes",
-    "sub": "Macau Peninsula · ZAPE",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去高美士街澳門大賽車博物館"
-  },
-  {
-    "name": "Macau Wine Museum",
-    "zh": "葡萄酒博物館（高美士街）",
-    "pt": "Museu do Vinho · Rua de Luís Gonzaga Gomes",
-    "sub": "Macau Peninsula · ZAPE",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去高美士街旅遊活動中心"
-  },
-  {
-    "name": "Macau Fisherman's Wharf",
-    "zh": "澳門漁人碼頭",
-    "pt": "Doca dos Pescadores de Macau · Avenida da Amizade",
-    "sub": "Macau Peninsula · Roman Amphitheatre",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去友誼大馬路澳門漁人碼頭"
-  },
-  {
-    "name": "Camões Garden & Casa Garden",
-    "zh": "白鴿巢公園 / 東方基金會會址",
-    "pt": "Jardim de Luís de Camões · Praça de Luís de Camões",
-    "sub": "Macau Peninsula · Historic Park",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去白鴿巢前地"
-  },
-  {
-    "name": "Albergue SCM (Crazy堂 / St. Lazarus Quarter)",
-    "zh": "婆仔屋文創空間（望德堂瘋堂斜巷）",
-    "sub": "Macau Peninsula · Historic Quarter",
-    "pt": "Albergue SCM · Calçada da Igreja de São Lázaro",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去瘋堂斜巷婆仔屋"
-  },
-  {
-    "name": "Taipa Houses-Museum (Carmo)",
-    "zh": "龍環葡韻住宅式博物館（氹仔）",
-    "pt": "Casas-Museu da Taipa · Avenida da Praia",
-    "sub": "Taipa · Mint-Green Portuguese Villas",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔海邊馬路龍環葡韻"
-  },
-  {
-    "name": "Our Lady of Carmel Church (Taipa)",
-    "zh": "嘉模聖母堂（氹仔）",
-    "pt": "Igreja de Nossa Senhora do Carmo · Largo do Carmo",
-    "sub": "Taipa · Above Taipa Houses",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔嘉模前地嘉模聖母堂"
-  },
-  {
-    "name": "Pak Tai Temple (Taipa)",
-    "zh": "氹仔北帝廟（嘉妹前地）",
-    "pt": "Templo de Pak Tai · Largo Camões, Taipa",
-    "sub": "Taipa · Taipa Village",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔嘉妹前地北帝廟"
-  },
-  {
-    "name": "The House of Dancing Water (City of Dreams)",
-    "zh": "水舞間劇院（新濠天地）",
-    "pt": "The House of Dancing Water · City of Dreams",
-    "sub": "Cotai · Water Show",
-    "cat": "Attractions",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠天地水舞間入口"
-  },
-  {
-    "name": "teamLab SuperNature Macao (The Venetian)",
-    "zh": "澳門 teamLab 超自然空間（威尼斯人）",
-    "pt": "teamLab SuperNature · The Venetian Macao",
-    "sub": "Cotai · Digital Art Museum",
-    "cat": "Attractions",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹威尼斯人金光會展"
-  },
-  {
-    "name": "Eiffel Tower at The Parisian Macao",
-    "zh": "澳門巴黎人鐵塔",
-    "pt": "Torre Eiffel · The Parisian Macao, Cotai",
-    "sub": "Cotai · Observation Deck",
-    "cat": "Attractions",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門巴黎人正門"
-  },
-  {
-    "name": "Golden Reel Ferris Wheel (Studio City)",
-    "zh": "影滙之星8字形摩天輪（新濠影滙）",
-    "pt": "Golden Reel · Studio City, Cotai",
-    "sub": "Cotai · Ferris Wheel",
-    "cat": "Attractions",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠影滙"
-  },
-  {
-    "name": "SkyCab Cable Car & Performance Lake (Wynn Palace)",
-    "zh": "永利皇宮觀光纜車 / 表演湖",
-    "pt": "SkyCab · Wynn Palace, Cotai",
-    "sub": "Cotai · Free Cable Car & Fountain",
-    "cat": "Attractions",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹永利皇宮纜車站"
-  },
-  {
-    "name": "Macao Giant Panda Pavilion (Seac Pai Van Park)",
-    "zh": "澳門大熊貓館（路環石排灣郊野公園）",
-    "pt": "Pavilhão do Panda Gigante · Estrada de Seac Pai Van",
-    "sub": "Coloane · Panda Zoo & Park",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去路環石排灣郊野公園大熊貓館"
-  },
-  {
-    "name": "Coloane Village & Chapel of St. Francis Xavier",
-    "zh": "路環市區 / 聖方濟各聖堂",
-    "pt": "Vila de Coloane · Largo Eduardo Marques",
-    "sub": "Coloane · Seaside Fishing Village",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去路環市區恩尼斯總統前地"
-  },
-  {
-    "name": "Tam Kung Temple (Coloane)",
-    "zh": "路環譚公廟（十月初五馬路）",
-    "pt": "Templo de Tam Kung · Avenida de Cinco de Outubro",
-    "sub": "Coloane · Historic Temple",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去路環十月初五馬路譚公廟"
-  },
-  {
-    "name": "A-Ma Cultural Village (Coloane Hilltop)",
-    "zh": "媽祖文化村（路環疊石塘山）",
-    "pt": "Aldeia Cultural de A-Má · Estrada do Alto de Coloane",
-    "sub": "Coloane · Giant Mazu Statue",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去路環石排灣媽祖文化村牌坊"
-  },
-  {
-    "name": "Hac Sa Beach (Black Sand Beach)",
-    "zh": "黑沙海灘（路環）",
-    "pt": "Praia de Hac Sá · Estrada de Hac Sá, Coloane",
-    "sub": "Coloane · Black Sand Beach",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去路環黑沙海灘停車場"
-  },
-  {
-    "name": "Cheoc Van Beach",
-    "zh": "竹灣海灘（路環）",
-    "pt": "Praia de Cheoc Van · Estrada de Cheoc Van, Coloane",
-    "sub": "Coloane · Quiet Beach",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去路環竹灣海灘"
-  },
-  {
-    "name": "Shoppes at Venetian (Grand Canal Shoppes)",
-    "zh": "威尼斯人購物中心（大運河購物中心）",
-    "pt": "Shoppes at Venetian · Cotai",
-    "sub": "Cotai · Indoor Canals & Gondolas",
-    "cat": "Malls",
+ {
+  "name": "Five Guys Macau (Burgers & Fries)",
+  "zh": "Five Guys 漢堡店",
+  "pt": "Five Guys · Macau",
+  "sub": "3 Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "Five Guys — The Venetian Macao (Shoppes at Venetian)",
+    "zh": "Five Guys（路氹威尼斯人大運河購物中心1樓1033號舖）",
+    "pt": "Shop 1033 & 1035, Level 1, The Venetian Macao, Cotai",
+    "sub": "Cotai · The Venetian Macao",
     "taxi": "Main Lobby",
     "note": "唔該去路氹威尼斯人購物中心"
-  },
-  {
-    "name": "Shoppes at Parisian",
-    "zh": "巴黎人購物中心",
-    "pt": "Shoppes at Parisian · Cotai",
-    "sub": "Cotai · The Parisian",
-    "cat": "Malls",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門巴黎人"
-  },
-  {
-    "name": "Shoppes at Londoner",
-    "zh": "倫敦人購物中心",
-    "pt": "Shoppes at Londoner · Cotai",
-    "sub": "Cotai · The Londoner",
-    "cat": "Malls",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門倫敦人"
-  },
-  {
-    "name": "Shoppes at Four Seasons (DFS T Galleria)",
-    "zh": "四季名店（DFS旗下澳門T廣場）",
-    "pt": "Shoppes at Four Seasons · Cotai",
-    "sub": "Cotai · Luxury Mall",
-    "cat": "Malls",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹四季名店正門"
-  },
-  {
-    "name": "Galaxy Promenade",
-    "zh": "銀河時尚匯購物中心",
-    "pt": "Galaxy Promenade · Galaxy Macau, Cotai",
-    "sub": "Cotai · Galaxy Macau",
-    "cat": "Malls",
-    "taxi": "Diamond / Crystal Lobby",
-    "note": "唔該去路氹澳門銀河時尚匯"
-  },
-  {
-    "name": "The Boulevard at City of Dreams",
-    "zh": "新濠大道（新濠天地）",
-    "pt": "The Boulevard · City of Dreams, Cotai",
-    "sub": "Cotai · City of Dreams",
-    "cat": "Malls",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠天地"
-  },
-  {
-    "name": "The Boulevard at Studio City",
-    "zh": "新濠影滙購物大道",
-    "pt": "Studio City · Cotai",
+   },
+   {
+    "name": "Five Guys — Studio City Macau",
+    "zh": "Five Guys（路氹連貫公路新濠影滙）",
+    "pt": "Studio City, Estrada do Istmo, Cotai",
     "sub": "Cotai · Studio City",
-    "cat": "Malls",
     "taxi": "Main Lobby",
     "note": "唔該去路氹新濠影滙"
-  },
-  {
-    "name": "Wynn Palace Esplanade",
-    "zh": "永利名店街（永利皇宮）",
-    "pt": "Wynn Palace · Cotai",
-    "sub": "Cotai · Wynn Palace",
-    "cat": "Malls",
+   },
+   {
+    "name": "Five Guys — YOHO Treasure Island Hotel (Nam Van)",
+    "zh": "Five Guys（澳門南灣亞馬喇前地金銀島名勝世界酒店LL-01）",
+    "pt": "Shop LL-01, YOHO Treasure Island, Praça Ferreira do Amaral",
+    "sub": "Macau Peninsula · Nam Van Lake",
     "taxi": "Main Lobby",
-    "note": "唔該去路氹永利皇宮"
-  },
-  {
-    "name": "ny8 New Yaohan (Grand Lisboa Palace)",
-    "zh": "新八佰伴 ny8（上葡京）",
-    "pt": "ny8 New Yaohan · Grand Lisboa Palace, Cotai",
-    "sub": "Cotai · Department Store & Supermarket",
-    "cat": "Malls",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹上葡京新八佰伴"
-  },
-  {
-    "name": "cdf Macau Grand Lisboa Palace Shop (Duty Free)",
-    "zh": "cdf 澳門上葡京店（中免免稅店）",
-    "pt": "cdf Macau · Grand Lisboa Palace, Cotai",
-    "sub": "Cotai · Duty Free Mall",
-    "cat": "Malls",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹上葡京免稅店"
-  },
-  {
-    "name": "New Yaohan Department Store (Nam Van)",
-    "zh": "新八佰伴百貨（南灣商業大馬路）",
-    "pt": "New Yaohan · Avenida Doutor Mário Soares",
-    "sub": "Macau Peninsula · Flagship Dept Store",
-    "cat": "Malls",
+    "note": "唔該去澳門亞馬喇前地金銀島名勝世界酒店"
+   }
+  ]
+ },
+ {
+  "name": "Shake Shack Macau (The Londoner Macao)",
+  "zh": "Shake Shack 漢堡店（路氹澳門倫敦人購物中心2樓2200號舖）",
+  "pt": "Shop 2200, Level 2, Shoppes at Londoner, Cotai",
+  "sub": "Cotai Strip · The Londoner Macao (Only Macau Branch)",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門倫敦人購物中心"
+ },
+ {
+  "name": "McDonald's Macau (麥當勞 — Major & 24hr Outlets)",
+  "zh": "麥當勞",
+  "pt": "McDonald's · Macau",
+  "sub": "9 Key Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "McDonald's — Senado Square (Largo do Senado — 24 Hours)",
+    "zh": "麥當勞（澳門議事亭前地11號信達堡地下 — 24小時）",
+    "pt": "11 Largo do Senado, Macau Peninsula",
+    "sub": "Macau Peninsula · Senado Square (24hr)",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去新馬路議事亭前地麥當勞"
+   },
+   {
+    "name": "McDonald's — Avenida 24 de Junho (Near MGM Macau & L'Arc)",
+    "zh": "麥當勞（澳門新口岸城市日大馬路近美高梅及凱旋門）",
+    "pt": "Avenida 24 de Junho, NAPE, Macau Peninsula",
+    "sub": "Macau Peninsula · NAPE Waterfront",
     "taxi": "All Taxis",
-    "note": "唔該去澳門商業大馬路新八佰伴"
-  },
-  {
-    "name": "One Central Macau",
-    "zh": "澳門壹號廣塲",
-    "pt": "One Central Macau · Avenida de Sagres",
-    "sub": "Macau Peninsula · Luxury Waterfront Mall",
-    "cat": "Malls",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門沙格斯大馬路壹號廣塲"
-  },
-  {
-    "name": "Wynn Esplanade (Peninsula)",
-    "zh": "永利名店街（半島永利酒店）",
-    "pt": "Wynn Macau · Rua Cidade de Sintra",
-    "sub": "Macau Peninsula · Luxury Mall",
-    "cat": "Malls",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門永利酒店名店街"
-  },
-  {
-    "name": "The Plaza Restaurant / Grand Lisboa Mall",
-    "zh": "新葡京商場",
-    "pt": "Grand Lisboa · Avenida de Lisboa",
-    "sub": "Macau Peninsula · Central",
-    "cat": "Malls",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門新葡京酒店"
-  },
-  {
-    "name": "Nova Mall (Taipa)",
-    "zh": "星皓廣場（氹仔廣東大馬路）",
-    "pt": "Nova Mall · Avenida de Kwong Tung, Taipa",
-    "sub": "Taipa · Family Mall & Supermarket",
-    "cat": "Malls",
+    "note": "唔該去新口岸城市日大馬路麥當勞"
+   },
+   {
+    "name": "McDonald's — Border Gate (Portas do Cerco)",
+    "zh": "麥當勞（澳門關閘廣場關閘邊檢大樓旁）",
+    "pt": "Praça das Portas do Cerco, Macau Peninsula",
+    "sub": "North Peninsula · Zhuhai Border Gate",
     "taxi": "All Taxis",
-    "note": "唔該去氹仔廣東大馬路星皓廣場"
-  },
-  {
-    "name": "Flower City / Chun Fok Village Shopping (Taipa)",
-    "zh": "氹仔花城商場 / 駿景酒店附近",
-    "pt": "Flower City · Rua de Coimbra, Taipa",
-    "sub": "Taipa · Local Shopping & Dining",
-    "cat": "Malls",
+    "note": "唔該去關閘邊檢大樓"
+   },
+   {
+    "name": "McDonald's — Outer Harbour Ferry Terminal",
+    "zh": "麥當勞（澳門外港客運碼頭2樓）",
+    "pt": "2/F, Terminal Marítimo do Porto Exterior",
+    "sub": "Macau Peninsula · HK Ferry Terminal",
+    "taxi": "All Taxis",
+    "note": "唔該去澳門外港客運碼頭"
+   },
+   {
+    "name": "McDonald's — Taipa Ferry Terminal (Pac On)",
+    "zh": "麥當勞（氹仔客運碼頭離境層）",
+    "pt": "Terminal Marítimo de Passageiros da Taipa",
+    "sub": "Taipa · Ferry Terminal · +MOP 8 only when you board here",
+    "taxi": "All Taxis",
+    "note": "唔該去氹仔客運碼頭"
+   },
+   {
+    "name": "McDonald's — Macau International Airport (Departures)",
+    "zh": "麥當勞（澳門國際機場離境大堂）",
+    "pt": "Departures Hall, Macau International Airport",
+    "sub": "Taipa · Airport Departures · +MOP 8 only when you board here",
+    "taxi": "All Taxis",
+    "note": "唔該去澳門國際機場離境大堂"
+   },
+   {
+    "name": "McDonald's — Taipa Flower City (Rua de Coimbra)",
+    "zh": "麥當勞（氹仔哥英布拉街花城地下）",
+    "pt": "Flower City, Rua de Coimbra, Taipa",
+    "sub": "Taipa · Central Taipa",
     "taxi": "All Taxis",
     "note": "唔該去氹仔哥英布拉街花城"
-  },
-  {
-    "name": "H853 Fun Factory (Lisboeta Macau)",
-    "zh": "H853 Fun Factory 娛樂廠（葡京人）",
-    "pt": "H853 Fun Factory · Lisboeta Macau, Cotai",
-    "sub": "Cotai · Lifestyle Mall",
-    "cat": "Malls",
+   },
+   {
+    "name": "McDonald's — The Venetian Macao (Food Court)",
+    "zh": "麥當勞（路氹威尼斯人大運河美食廣場）",
+    "pt": "Grand Canal Food Court, The Venetian Macao, Cotai",
+    "sub": "Cotai · The Venetian Macao",
     "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門葡京人H853"
-  },
-  {
-    "name": "Red Market (Mercado Vermelho)",
-    "zh": "紅街市（提督街市）",
-    "pt": "Mercado Municipal Almirante Lacerda · Avenida Horta e Costa",
-    "sub": "Macau Peninsula · Historic Market",
-    "cat": "Malls",
+    "note": "唔該去路氹威尼斯人購物中心"
+   },
+   {
+    "name": "McDonald's — Studio City Macau",
+    "zh": "麥當勞（路氹新濠影滙）",
+    "pt": "Studio City, Estrada do Istmo, Cotai",
+    "sub": "Cotai · Studio City",
+    "taxi": "Main Lobby",
+    "note": "唔該去路氹新濠影滙"
+   }
+  ]
+ },
+ {
+  "name": "Jollibee Macau (快樂蜂)",
+  "zh": "Jollibee 快樂蜂",
+  "pt": "Jollibee · Macau",
+  "sub": "3 Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "Jollibee — San Ma Lo / Senado Square (Circle Square)",
+    "zh": "Jollibee 快樂蜂（澳門新馬路61號信達廣場2樓）",
+    "pt": "2/F, Circle Square, 61 Avenida de Almeida Ribeiro",
+    "sub": "Macau Peninsula · Near Senado Square",
     "taxi": "All Taxis",
-    "note": "唔該去高士德大馬路紅街市"
-  },
-  {
-    "name": "Margaret's Café e Nata (Peninsula)",
-    "zh": "瑪嘉烈蛋撻店（南灣馬統領街）",
-    "pt": "Margaret's Café e Nata · Rua do Comandante Mata e Oliveira",
-    "sub": "Macau Peninsula · Famous Egg Tarts",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去新馬路61號信達廣場Jollibee"
+   },
+   {
+    "name": "Jollibee — Fai Chi Kei / Patane (Chino Plaza)",
+    "zh": "Jollibee 快樂蜂（澳門筷子基沙梨頭南街128號威翠花園地下）",
+    "pt": "Chino Plaza, 128 Rua da Bacia Sul, Macau Peninsula",
+    "sub": "Macau Peninsula · North Harbour",
     "taxi": "All Taxis",
-    "note": "唔該去南灣馬統領街瑪嘉烈蛋撻店"
-  },
-  {
-    "name": "Robuchon au Dôme (Grand Lisboa 43/F)",
-    "zh": "天巢法國餐廳（新葡京酒店43樓）",
-    "pt": "Robuchon au Dôme · Grand Lisboa",
-    "sub": "Macau Peninsula · 3-Michelin-Star French",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去沙梨頭南街128號Jollibee"
+   },
+   {
+    "name": "Jollibee — Taipa (Flower City / Rua de Évora)",
+    "zh": "Jollibee 快樂蜂（氹仔埃武拉街花城地下）",
+    "pt": "Flower City, Rua de Évora, Taipa",
+    "sub": "Taipa · Central Taipa",
+    "taxi": "All Taxis",
+    "note": "唔該去氹仔花城Jollibee"
+   }
+  ]
+ },
+ {
+  "name": "KFC Macau (肯德基)",
+  "zh": "KFC 肯德基",
+  "pt": "KFC · Macau",
+  "sub": "4 Key Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "KFC — Ruins of St. Paul's / Travessa da Palha",
+    "zh": "KFC 肯德基（澳門賣草地街21號地下）",
+    "sub": "Macau Peninsula · Near Senado Square & Ruins of St. Paul's",
+    "pt": "21 Rua da Palha, Macau Peninsula",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去新馬路賣草地街KFC"
+   },
+   {
+    "name": "KFC — Rua do Campo (Central Peninsula)",
+    "zh": "KFC 肯德基（澳門水坑尾街）",
+    "pt": "Rua do Campo, Macau Peninsula",
+    "sub": "Macau Peninsula · Shopping Street",
+    "taxi": "All Taxis",
+    "note": "唔該去水坑尾街KFC"
+   },
+   {
+    "name": "KFC — Sands Macao (Peninsula)",
+    "zh": "KFC 肯德基（澳門蒙地卡羅前地203號澳門金沙）",
+    "pt": "Sands Macao, 203 Largo de Monte Carlo",
+    "sub": "Macau Peninsula · Sands Macao",
     "taxi": "Main Lobby",
-    "note": "唔該去澳門新葡京酒店"
-  },
-  {
-    "name": "The Eight (Grand Lisboa)",
-    "zh": "8餐廳（新葡京酒店）",
-    "pt": "The Eight · Grand Lisboa",
-    "sub": "Macau Peninsula · Michelin Dim Sum & Cantonese",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去澳門金沙酒店"
+   },
+   {
+    "name": "KFC — The Venetian Macao (Grand Canal Food Court)",
+    "zh": "KFC 肯德基（路氹威尼斯人大運河美食廣場）",
+    "pt": "Grand Canal Food Court, The Venetian Macao, Cotai",
+    "sub": "Cotai · The Venetian Macao",
     "taxi": "Main Lobby",
-    "note": "唔該去澳門新葡京酒店"
-  },
-  {
-    "name": "Jade Dragon (City of Dreams)",
-    "zh": "譽瓏軒（新濠天地）",
-    "pt": "Jade Dragon · City of Dreams, Cotai",
-    "sub": "Cotai · 3-Michelin-Star Cantonese",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去路氹威尼斯人購物中心"
+   }
+  ]
+ },
+ {
+  "name": "Starbucks Macau (星巴克 — Key Outlets)",
+  "zh": "Starbucks 星巴克",
+  "pt": "Starbucks · Macau",
+  "sub": "7 Key Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "Starbucks — Senado Square (Largo do Senado)",
+    "zh": "Starbucks 星巴克（澳門議事亭前地18號）",
+    "pt": "18 Largo do Senado, Macau Peninsula",
+    "sub": "Macau Peninsula · Historic Square",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去新馬路議事亭前地星巴克"
+   },
+   {
+    "name": "Starbucks — Ruins of St. Paul's (Travessa da Paixão / S. Paulo)",
+    "zh": "Starbucks 星巴克（大三巴街）",
+    "pt": "Rua de São Paulo, Macau Peninsula",
+    "sub": "Macau Peninsula · Ruins of St. Paul's",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去大三巴街星巴克"
+   },
+   {
+    "name": "Starbucks — AIA Tower / Nam Van (Av. Comercial de Macau)",
+    "zh": "Starbucks 星巴克（澳門商業大馬路友邦廣場地下）",
+    "pt": "G/F, AIA Tower, Avenida Comercial de Macau",
+    "sub": "Macau Peninsula · Central Business District",
+    "taxi": "All Taxis",
+    "note": "唔該去澳門商業大馬路友邦廣場"
+   },
+   {
+    "name": "Starbucks — Taipa Village (Rua do Cunha)",
+    "zh": "Starbucks 星巴克（氹仔官也街）",
+    "pt": "Rua do Cunha, Vila da Taipa",
+    "sub": "Taipa Village · Food Street",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去氹仔官也街星巴克"
+   },
+   {
+    "name": "Starbucks — The Venetian Macao (Grand Canal Shoppes)",
+    "zh": "Starbucks 星巴克（路氹威尼斯人大運河購物中心）",
+    "pt": "Grand Canal Shoppes, The Venetian Macao, Cotai",
+    "sub": "Cotai · The Venetian Macao",
     "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠天地譽瓏軒"
-  },
-  {
-    "name": "Alain Ducasse at Morpheus",
-    "zh": "杜卡斯餐廳（新濠天地摩珀斯）",
-    "pt": "Alain Ducasse at Morpheus · Cotai",
-    "sub": "Cotai · 2-Michelin-Star French",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去路氹威尼斯人購物中心"
+   },
+   {
+    "name": "Starbucks — The Londoner Macao",
+    "zh": "Starbucks 星巴克（路氹澳門倫敦人購物中心）",
+    "pt": "Shoppes at Londoner, The Londoner Macao, Cotai",
+    "sub": "Cotai · The Londoner Macao",
     "taxi": "Main Lobby",
-    "note": "唔該去路氹摩珀斯酒店"
-  },
-  {
-    "name": "Wing Lei (Wynn Macau Peninsula)",
-    "zh": "永利軒（半島永利酒店）",
-    "pt": "Wing Lei · Wynn Macau",
-    "sub": "Macau Peninsula · Michelin Cantonese",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Main Lobby",
-    "note": "唔該去澳門永利酒店"
-  },
-  {
-    "name": "Wing Lei Palace (Wynn Palace Cotai)",
-    "zh": "永利宮（路氹永利皇宮）",
-    "pt": "Wing Lei Palace · Wynn Palace, Cotai",
-    "sub": "Cotai · Michelin Cantonese",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹永利皇宮"
-  },
-  {
-    "name": "Chef Tam's Seasons (Wynn Palace)",
-    "zh": "譚卉（路氹永利皇宮）",
-    "pt": "Chef Tam's Seasons · Wynn Palace, Cotai",
-    "sub": "Cotai · Michelin Cantonese",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹永利皇宮"
-  },
-  {
-    "name": "Zi Yat Heen (Four Seasons Macao)",
-    "zh": "紫逸軒（路氹四季酒店）",
-    "pt": "Zi Yat Heen · Four Seasons Macao, Cotai",
-    "sub": "Cotai · Michelin Cantonese",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹四季酒店"
-  },
-  {
-    "name": "Lai Heen (The Ritz-Carlton Macau)",
-    "zh": "麗軒（路氹麗思卡爾頓酒店51樓）",
-    "pt": "Lai Heen · The Ritz-Carlton, Cotai",
-    "sub": "Cotai · Michelin Cantonese",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹銀河麗思卡爾頓酒店"
-  },
-  {
-    "name": "8½ Otto e Mezzo BOMBANA (Galaxy Macau)",
-    "zh": "8½ Otto e Mezzo BOMBANA（澳門銀河）",
-    "pt": "8½ Otto e Mezzo BOMBANA · Galaxy Macau",
-    "sub": "Cotai · Michelin Italian",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去路氹澳門倫敦人"
+   },
+   {
+    "name": "Starbucks — Galaxy Macau (Galaxy Promenade)",
+    "zh": "Starbucks 星巴克（路氹澳門銀河時尚匯）",
+    "pt": "Galaxy Promenade, Galaxy Macau, Cotai",
+    "sub": "Cotai · Galaxy Macau",
     "taxi": "Main Lobby",
     "note": "唔該去路氹澳門銀河"
-  },
-  {
-    "name": "Feng Wei Ju (StarWorld Hotel)",
-    "zh": "風味居（星際酒店）",
-    "pt": "Feng Wei Ju · StarWorld Hotel",
-    "sub": "Macau Peninsula · 2-Michelin-Star Hunan/Sichuan",
-    "cat": "Restaurants & Cafes",
+   }
+  ]
+ },
+ {
+  "name": "Lord Stow's Bakery & Café (安德魯餅店 — Original Portuguese Egg Tarts)",
+  "zh": "安德魯餅店",
+  "pt": "Lord Stow's Bakery · Macau",
+  "sub": "6 Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "Lord Stow's Bakery — Coloane Original Store (Rua do Tassara)",
+    "zh": "安德魯餅店（路環市區戴紳禮街1號總店）",
+    "pt": "1 Rua do Tassara, Coloane Village",
+    "sub": "Coloane Village · Original Bakery Since 1989",
+    "taxi": "All Taxis",
+    "note": "唔該去路環市區戴紳禮街1號安德魯餅店總店"
+   },
+   {
+    "name": "Lord Stow's Café — Coloane Village (Sit-Down Cafe)",
+    "zh": "安德魯咖啡店（路環市區屠場前地9號）",
+    "pt": "9 Largo do Matadouro, Coloane Village",
+    "sub": "Coloane Village · Sit-Down Cafe & Pastries",
+    "taxi": "All Taxis",
+    "note": "唔該去路環市區屠場前地安德魯咖啡店"
+   },
+   {
+    "name": "Lord Stow's Garden Café — Coloane Village",
+    "zh": "安德魯花園咖啡店（路環市區屠場前地）",
+    "pt": "Largo do Matadouro, Coloane Village",
+    "sub": "Coloane Village · Garden Cafe",
+    "taxi": "All Taxis",
+    "note": "唔該去路環市區安德魯花園咖啡店"
+   },
+   {
+    "name": "Lord Stow's Bakery — Taipa Village (Rua do Cunha)",
+    "zh": "安德魯餅店（氹仔官也街9號E舖）",
+    "pt": "Shop E, 9 Rua do Cunha, Taipa Village",
+    "sub": "Taipa Village · Pedestrian Food Street",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去氹仔官也街安德魯餅店"
+   },
+   {
+    "name": "Lord Stow's Bakery & Café — The Venetian Macao (Grand Canal Shoppes)",
+    "zh": "安德魯餅店及咖啡店（路氹威尼斯人大運河購物中心870號舖）",
+    "pt": "Shop 870, Grand Canal Shoppes, The Venetian Macao",
+    "sub": "Cotai · The Venetian Macao",
     "taxi": "Main Lobby",
-    "note": "唔該去澳門星際酒店"
-  },
-  {
-    "name": "The Huaiyang Garden (The Londoner)",
-    "zh": "淮揚曉宴（路氹倫敦人）",
-    "pt": "The Huaiyang Garden · The Londoner, Cotai",
-    "sub": "Cotai · 2-Michelin-Star Huaiyang",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去路氹威尼斯人購物中心"
+   },
+   {
+    "name": "Lord Stow's Bakery & Café — The Londoner Macao (Shoppes at Londoner)",
+    "zh": "安德魯餅店及咖啡店（路氹倫敦人購物中心）",
+    "pt": "Shoppes at Londoner, The Londoner Macao, Cotai",
+    "sub": "Cotai · The Londoner Macao",
     "taxi": "Main Lobby",
     "note": "唔該去路氹澳門倫敦人"
-  },
-  {
-    "name": "Gordon Ramsay Pub & Grill (The Londoner)",
-    "zh": "戈登拉姆齊英式酒吧（倫敦人）",
-    "pt": "Gordon Ramsay Pub & Grill · The Londoner",
-    "sub": "Cotai · British Dining",
-    "cat": "Restaurants & Cafes",
+   }
+  ]
+ },
+ {
+  "name": "Wong Chi Kei (黃枝記粥麵 — Wonton & Shrimp Roe Noodles)",
+  "zh": "黃枝記粥麵",
+  "pt": "Wong Chi Kei · Macau",
+  "sub": "3 Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "Wong Chi Kei — Senado Square Flagship (Largo do Senado)",
+    "zh": "黃枝記粥麵（澳門議事亭前地17號總店）",
+    "pt": "17 Largo do Senado, Macau Peninsula",
+    "sub": "Macau Peninsula · Historic Flagship",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去新馬路議事亭前地黃枝記"
+   },
+   {
+    "name": "Wong Chi Kei — Rua de Cinco de Outubro (Original Historic Shop)",
+    "zh": "黃枝記粥麵（澳門十月初五日街51號）",
+    "pt": "51 Rua de Cinco de Outubro, Macau Peninsula",
+    "sub": "Macau Peninsula · Old Town",
+    "taxi": "All Taxis",
+    "note": "唔該去十月初五日街51號黃枝記"
+   },
+   {
+    "name": "Wong Chi Kei — Taipa Village (Rua do Cunha)",
+    "zh": "黃枝記粥麵（氹仔官也街）",
+    "pt": "Rua do Cunha, Vila da Taipa",
+    "sub": "Taipa Village · Food Street",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去氹仔官也街黃枝記"
+   }
+  ]
+ },
+ {
+  "name": "Koi Kei Bakery (鉅記餅家 — Almond Cakes & Souvenirs)",
+  "zh": "鉅記餅家",
+  "pt": "Koi Kei Bakery · Macau",
+  "sub": "6 Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "Koi Kei Bakery — Ruins of St. Paul's (Rua de S. Paulo Flagship)",
+    "zh": "鉅記餅家（大三巴街24A-24B號興華大廈總店）",
+    "pt": "24A-24B Rua de São Paulo, Macau Peninsula",
+    "sub": "Macau Peninsula · Ruins of St. Paul's",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去大三巴街鉅記餅家"
+   },
+   {
+    "name": "Koi Kei Bakery — Senado Square (Largo do Senado)",
+    "zh": "鉅記餅家（議事亭前地7-7A號）",
+    "pt": "7-7A Largo do Senado, Macau Peninsula",
+    "sub": "Macau Peninsula · Senado Square",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去新馬路議事亭前地鉅記餅家"
+   },
+   {
+    "name": "Koi Kei Bakery — Rua da Felicidade",
+    "zh": "鉅記餅家（福隆新街70-72號）",
+    "pt": "70-72 Rua da Felicidade, Macau Peninsula",
+    "sub": "Macau Peninsula · Happiness Street",
+    "taxi": "All Taxis",
+    "note": "唔該去福隆新街鉅記餅家"
+   },
+   {
+    "name": "Koi Kei Bakery — Taipa Village (Rua do Cunha)",
+    "zh": "鉅記餅家（氹仔官也街11-13號）",
+    "pt": "11-13 Rua do Cunha, Taipa Village",
+    "sub": "Taipa Village · Pedestrian Street",
+    "taxi": "Nearest Drop-off",
+    "note": "唔該去氹仔官也街鉅記餅家"
+   },
+   {
+    "name": "Koi Kei Bakery — The Venetian Macao (Grand Canal Shoppes)",
+    "zh": "鉅記餅家（路氹威尼斯人大運河購物中心）",
+    "pt": "Grand Canal Shoppes, The Venetian Macao, Cotai",
+    "sub": "Cotai · The Venetian Macao",
     "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門倫敦人"
-  },
-  {
-    "name": "Antonio Portuguese Restaurant (Taipa Village)",
-    "zh": "安東尼奧葡國餐廳（氹仔木鐸街）",
-    "pt": "Restaurante António · 7 Rua dos Clérigos, Taipa",
-    "sub": "Taipa Village · Michelin Portuguese",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去路氹威尼斯人購物中心"
+   },
+   {
+    "name": "Koi Kei Bakery — Macau International Airport (Departures)",
+    "zh": "鉅記餅家（澳門國際機場離境大堂）",
+    "pt": "Departures Hall, Macau International Airport",
+    "sub": "Taipa · Airport Departures · +MOP 8 only when you board here",
+    "taxi": "All Taxis",
+    "note": "唔該去澳門國際機場離境大堂"
+   }
+  ]
+ },
+ {
+  "name": "Choi Heong Yuen Bakery (咀香園餅家 — Charcoal Almond Cakes)",
+  "zh": "咀香園餅家",
+  "pt": "Choi Heong Yuen Bakery · Macau",
+  "sub": "4 Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "Choi Heong Yuen — Avenida de Almeida Ribeiro (San Ma Lo Flagship)",
+    "zh": "咀香園餅家（澳門新馬路209號總店）",
+    "pt": "209 Avenida de Almeida Ribeiro, Macau Peninsula",
+    "sub": "Macau Peninsula · Main Avenue",
+    "taxi": "All Taxis",
+    "note": "唔該去新馬路209號咀香園餅家"
+   },
+   {
+    "name": "Choi Heong Yuen — Ruins of St. Paul's (Rua de S. Paulo)",
+    "zh": "咀香園餅家（大三巴街23號）",
+    "pt": "23 Rua de São Paulo, Macau Peninsula",
+    "sub": "Macau Peninsula · Ruins of St. Paul's",
     "taxi": "Nearest Drop-off",
-    "note": "唔該去氹仔木鐸街安東尼奧餐廳"
-  },
-  {
-    "name": "O Santos Comida Portuguesa (Rua do Cunha)",
-    "zh": "山度士葡式餐廳（氹仔官也街）",
-    "pt": "O Santos · 20 Rua do Cunha, Taipa",
-    "sub": "Taipa Village · Classic Portuguese",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去大三巴街咀香園餅家"
+   },
+   {
+    "name": "Choi Heong Yuen — Taipa Village (Rua do Cunha)",
+    "zh": "咀香園餅家（氹仔官也街19-21號）",
+    "pt": "19-21 Rua do Cunha, Taipa Village",
+    "sub": "Taipa Village · Food & Souvenir Street",
     "taxi": "Nearest Drop-off",
-    "note": "唔該去氹仔官也街山度士葡國餐廳"
-  },
-  {
-    "name": "Dumpling / Cunha Bazaar / Tapas de Portugal",
-    "zh": "葡薏園（氹仔木鐸街）",
-    "pt": "Tapas de Portugal · 9 Rua dos Clérigos, Taipa",
-    "sub": "Taipa Village · Portuguese Tapas",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去氹仔官也街咀香園餅家"
+   },
+   {
+    "name": "Choi Heong Yuen — The Venetian Macao",
+    "zh": "咀香園餅家（路氹威尼斯人購物中心）",
+    "pt": "Grand Canal Shoppes, The Venetian Macao",
+    "sub": "Cotai · The Venetian Macao",
+    "taxi": "Main Lobby",
+    "note": "唔該去路氹威尼斯人購物中心"
+   }
+  ]
+ },
+ {
+  "name": "Sei Kee Café (世記咖啡 — Claypot Coffee & Pork Chop Bun)",
+  "zh": "世記咖啡",
+  "pt": "Sei Kee Café · Macau",
+  "sub": "3 Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "Sei Kee Café — Taipa Village (Largo dos Bombeiros)",
+    "zh": "世記咖啡（氹仔消防局前地1號）",
+    "pt": "1 Largo dos Bombeiros, Taipa Village",
+    "sub": "Taipa Village · Sit-Down Cafe",
+    "taxi": "All Taxis",
+    "note": "唔該去氹仔消防局前地世記咖啡"
+   },
+   {
+    "name": "Sei Kee Café — Senado Square / Palha (Takeaway)",
+    "zh": "世記咖啡（澳門賣草地里7-15號長信大廈）",
+    "pt": "7-15 Travessa da Palha, Macau Peninsula",
+    "sub": "Macau Peninsula · Near Ruins of St. Paul's",
     "taxi": "Nearest Drop-off",
-    "note": "唔該去氹仔木鐸街葡薏園"
-  },
-  {
-    "name": "ALBERGUE 1601 (St. Lazarus Quarter)",
-    "zh": "婆仔屋 1601 葡國餐廳（瘋堂斜巷）",
-    "pt": "Albergue 1601 · Calçada da Igreja de São Lázaro",
-    "sub": "Macau Peninsula · Portuguese Dining",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去新馬路賣草地街附近"
+   },
+   {
+    "name": "Sei Kee Café — Nam Van / Praia Grande",
+    "zh": "世記咖啡（南灣大馬路外賣店）",
+    "pt": "Avenida da Praia Grande, Macau Peninsula",
+    "sub": "Macau Peninsula · Central",
     "taxi": "All Taxis",
-    "note": "唔該去瘋堂斜巷婆仔屋1601"
-  },
-  {
-    "name": "Restaurante Litoral (Barra / A-Ma Temple)",
-    "zh": "海灣餐廳（媽閣河邊新街總店）",
-    "pt": "Restaurante Litoral · 261A Rua do Almirante Sérgio",
-    "sub": "Macau Peninsula · Authentic Macanese",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去河邊新街海灣餐廳"
-  },
-  {
-    "name": "Riquexó (Sidónio Pais)",
-    "zh": "利多餐室（士多鳥拜斯大馬路）",
-    "pt": "Riquexó · 69 Avenida Sidónio Pais",
-    "sub": "Macau Peninsula · Home-Style Macanese",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去士多鳥拜斯大馬路利多餐室"
-  },
-  {
-    "name": "Restaurante Fernando (Hac Sa Beach)",
-    "zh": "法蘭度餐廳（路環黑沙海灘）",
-    "pt": "Restaurante Fernando · 9 Praia de Hac Sá, Coloane",
-    "sub": "Coloane · Famous Portuguese Roast Suckling Pig",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去路環黑沙海灘法蘭度餐廳"
-  },
-  {
-    "name": "Miramar Restaurant (Hac Sa Beach)",
-    "zh": "美心亨利餐廳（路環黑沙海灘）",
-    "pt": "Restaurante Miramar · Zona Norte da Praia de Hac Sá",
-    "sub": "Coloane · Beachfront Portuguese",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去路環黑沙海灘美心亨利餐廳"
-  },
-  {
-    "name": "Yee Shun Milk Company (Senado Square)",
-    "zh": "義順牛奶公司（新馬路議事亭前地）",
-    "pt": "Yee Shun Milk Company · 381 Avenida de Almeida Ribeiro",
-    "sub": "Macau Peninsula · Double-Skin Steamed Milk",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去南灣大馬路"
+   }
+  ]
+ },
+ {
+  "name": "Tai Lei Loi Kei (大利來記豬扒包 — Pork Chop Bun)",
+  "zh": "大利來記豬扒包",
+  "pt": "Tai Lei Loi Kei · Macau",
+  "sub": "3 Macau Outlets · Tap to Choose Branch",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "請先選擇分店",
+  "outlets": [
+   {
+    "name": "Tai Lei Loi Kei — Taipa Village Flagship (Rua Correia da Silva)",
+    "zh": "大利來記豬扒包（氹仔告利雅施利華街35號總店）",
+    "pt": "35 Rua Correia da Silva, Taipa Village",
+    "sub": "Taipa Village · Flagship Shop",
     "taxi": "Nearest Drop-off",
-    "note": "唔該去新馬路義順牛奶公司"
-  },
-  {
-    "name": "Seng Cheong Congee (Rua do Cunha - Crab Congee)",
-    "zh": "誠昌飯店（氹仔官也街水蟹粥）",
-    "pt": "Seng Cheong · 28-30 Rua do Cunha, Taipa",
-    "sub": "Taipa Village · Famous Crab Congee",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去氹仔官也街誠昌飯店"
-  },
-  {
-    "name": "Lou Kau Mansion / Chan Kong Kei Roast Duck",
-    "zh": "陳光記飯店（南灣羅保博士街黑椒燒鵝）",
-    "pt": "Chan Kong Kei · 19 Rua do Dr. Pedro José Lobo",
-    "sub": "Macau Peninsula · Black Pepper Roast Duck",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去羅保博士街陳光記飯店"
-  },
-  {
-    "name": "Long Wa Tea House (Red Market)",
-    "zh": "龍華茶樓（紅街市提督市北街）",
-    "pt": "Long Wa Tea House · 3 Avenida do Almirante Lacerda",
-    "sub": "Macau Peninsula · Vintage Dim Sum",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去紅街市龍華茶樓"
-  },
-  {
-    "name": "Broadway Food Street (Cotai)",
-    "zh": "澳門百老匯美食街（路氹）",
-    "pt": "Broadway Food Street · Cotai",
-    "sub": "Cotai · 40+ Local & Asian Eateries",
-    "cat": "Restaurants & Cafes",
+    "note": "唔該去氹仔告利雅施利華街35號大利來記"
+   },
+   {
+    "name": "Tai Lei Loi Kei — The Venetian Macao (Food Court)",
+    "zh": "大利來記豬扒包（路氹威尼斯人大運河美食廣場）",
+    "pt": "Grand Canal Food Court, The Venetian Macao",
+    "sub": "Cotai · The Venetian Macao",
+    "taxi": "Main Lobby",
+    "note": "唔該去路氹威尼斯人購物中心"
+   },
+   {
+    "name": "Tai Lei Loi Kei — Broadway Food Street (Cotai)",
+    "zh": "大利來記豬扒包（路氹百老匯美食街）",
+    "pt": "Broadway Food Street, Cotai",
+    "sub": "Cotai · Broadway Macau",
     "taxi": "Main Lobby",
     "note": "唔該去路氹百老匯美食街"
-  },
-  {
-    "name": "Indian Garden Restaurant (Taipa / Peninsula)",
-    "zh": "印度園林餐廳（氹仔 / 皇朝區）",
-    "pt": "Indian Garden · Macau",
-    "sub": "Macau Peninsula · Indian & Halal Dining",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去皇朝區宋玉生廣場附近"
-  },
-  {
-    "name": "Taste of India (Macau Fisherman's Wharf)",
-    "zh": "Taste of India 印度餐廳（澳門漁人碼頭）",
-    "pt": "Taste of India · Macau Fisherman's Wharf",
-    "sub": "Macau Peninsula · Indian & Vegetarian",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去澳門漁人碼頭"
-  },
-  {
-    "name": "Golden Peacock (The Venetian Macao)",
-    "zh": "皇雀印度餐廳（澳門威尼斯人）",
-    "pt": "The Golden Peacock · The Venetian Macao",
-    "sub": "Cotai · Famous Indian Dining",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹威尼斯人皇雀印度餐廳"
-  },
-  {
-    "name": "Macau Mosque & Islamic Association (Ramal dos Mouros)",
-    "zh": "澳門清真寺（嚤囉園路）",
-    "pt": "Mesquita e Cemitério de Macau · 4 Ramal dos Mouros",
-    "sub": "Macau Peninsula · Mosque & Halal Canteen",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去嚤囉園路澳門清真寺"
-  },
-  {
-    "name": "Rua do Cunha (Taipa Food & Souvenir Street)",
-    "zh": "官也街（氹仔手信美食街）",
-    "pt": "Rua do Cunha · Vila da Taipa",
-    "sub": "Taipa Village · Pedestrian Food Street",
-    "cat": "Streets & Markets",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去氹仔官也街口落客"
-  },
-  {
-    "name": "Rua da Felicidade (Happiness Street)",
-    "zh": "福隆新街（紅窗門美食手信街）",
-    "pt": "Rua da Felicidade · Macau Peninsula",
-    "sub": "Macau Peninsula · Historic Red-Shutter Street",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去新馬路福隆新街口"
-  },
-  {
-    "name": "Avenida de Almeida Ribeiro (San Ma Lo)",
-    "zh": "亞美打利庇盧大馬路（新馬路）",
-    "pt": "Avenida de Almeida Ribeiro",
-    "sub": "Macau Peninsula · Main Historic Avenue",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去新馬路"
-  },
-  {
-    "name": "Rua de Cinco de Outubro (October Fifth Street)",
-    "zh": "十月初五日街（澳門半島懷舊街）",
-    "pt": "Rua de Cinco de Outubro",
-    "sub": "Macau Peninsula · Traditional Bakeries & Cafes",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去十月初五日街"
-  },
-  {
-    "name": "Rua do Campo & Rua de Pedro Nolasco da Silva",
-    "zh": "水坑尾街 / 白馬行",
-    "pt": "Rua do Campo",
-    "sub": "Macau Peninsula · Shopping & Sportswear Street",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去水坑尾街"
-  },
-  {
-    "name": "Avenida Horta e Costa",
-    "zh": "高士德大馬路",
-    "sub": "Macau Peninsula · Local Shopping Avenue",
-    "pt": "Avenida de Horta e Costa",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去高士德大馬路"
-  },
-  {
-    "name": "Cotai Strip (Estrada do Istmo)",
-    "zh": "路氹金光大道（連貫公路）",
-    "pt": "Estrada do Istmo · Cotai",
-    "sub": "Cotai · Mega-Resort Boulevard",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去路氹連貫公路金光大道"
-  },
-  {
-    "name": "Nam Van Lake Waterfront (Anim'Arte NAM VAN)",
-    "zh": "南灣·雅文湖畔（南灣湖景大馬路）",
-    "pt": "Anim'Arte Nam Van · Avenida Panorâmica do Lago Nam Van",
-    "sub": "Macau Peninsula · Lakeside Cafes & Pedal Boats",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去南灣湖景大馬路雅文湖畔"
-  },
-  {
-    "name": "Sai Van Lake Square",
-    "zh": "西灣湖廣場（澳門旅遊塔前地）",
-    "pt": "Praça do Lago Sai Van",
-    "sub": "Macau Peninsula · Waterfront",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去西灣湖廣場"
-  },
-  {
-    "name": "Travessa da Paixão (Love Lane)",
-    "zh": "戀愛巷（大三巴旁）",
-    "pt": "Travessa da Paixão",
-    "sub": "Macau Peninsula · Pastel Photo Alley",
-    "cat": "Streets & Markets",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去大三巴戀愛巷附近"
-  },
-  {
-    "name": "Lilau Square (Largo do Lilau)",
-    "zh": "亞婆井前地",
-    "pt": "Largo do Lilau",
-    "sub": "Macau Peninsula · UNESCO Heritage Square",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去亞婆井前地"
-  },
-  {
-    "name": "St. Augustine's Square",
-    "zh": "崗頂前地",
-    "pt": "Largo de Santo Agostinho",
-    "sub": "Macau Peninsula · UNESCO Heritage Square",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去崗頂前地"
-  },
-  {
-    "name": "Barra Square",
-    "zh": "媽閣廟前地",
-    "pt": "Largo do Pagode da Barra",
-    "sub": "Macau Peninsula · UNESCO Heritage Square",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去媽閣廟前地"
-  },
-  {
-    "name": "Praça Ferreira do Amaral (Bus Hub)",
-    "zh": "亞馬喇前地（葡京對面巴士總站）",
-    "pt": "Praça Ferreira do Amaral",
-    "sub": "Macau Peninsula · Central Transit Hub",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去亞馬喇前地"
-  },
-  {
-    "name": "Avenida da Amizade",
-    "zh": "友誼大馬路",
-    "pt": "Avenida da Amizade",
-    "sub": "Macau Peninsula · Grand Prix Circuit & Waterfront",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去友誼大馬路"
-  },
-  {
-    "name": "Taipa Flea Market (Carmo Fair / Bombeiros)",
-    "zh": "氹仔市集（消防局前地）",
-    "pt": "Largo dos Bombeiros · Taipa",
-    "sub": "Taipa Village · Weekend Craft & Food Market",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔消防局前地"
-  },
-  {
-    "name": "Conde S. Januário Hospital (Public Hospital)",
-    "zh": "仁伯爵綜合醫院（山頂醫院急症室）",
-    "pt": "Centro Hospitalar Conde de São Januário · Estrada do Visconde de S. Januário",
-    "sub": "Macau Peninsula · Main Public Hospital (A&E)",
-    "cat": "Hospitals & Emergency",
-    "taxi": "All Taxis",
-    "note": "唔該去山頂醫院急症室"
-  },
-  {
-    "name": "Kiang Wu Hospital",
-    "zh": "鏡湖醫院（連勝馬路急症室）",
-    "pt": "Hospital Kiang Wu · Estrada Coelho do Amaral",
-    "sub": "Macau Peninsula · Major Hospital (A&E)",
-    "cat": "Hospitals & Emergency",
-    "taxi": "All Taxis",
-    "note": "唔該去連勝馬路鏡湖醫院急症室"
-  },
-  {
-    "name": "Macau Union Hospital (Islands Healthcare Complex)",
-    "zh": "離島醫療綜合體北京協和醫院澳門醫學中心",
-    "pt": "Complexo de Cuidados de Saúde das Ilhas · Cotai",
-    "sub": "Cotai · Major New Hospital (A&E)",
-    "cat": "Hospitals & Emergency",
-    "taxi": "All Taxis",
-    "note": "唔該去路氹澳門協和醫院急症室"
-  },
-  {
-    "name": "MUST Hospital (University Hospital Taipa)",
-    "zh": "科大醫院（氹仔偉龍馬路）",
-    "pt": "Hospital Universitário · Avenida Wai Long, Taipa",
-    "sub": "Taipa · Near Airport & Cotai",
-    "cat": "Hospitals & Emergency",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔澳門科技大學科大醫院"
-  },
-  {
-    "name": "Taipa Health Centre (Carmo)",
-    "zh": "氹仔衛生中心（海洋花園 / 湖畔）",
-    "pt": "Centro de Saúde da Taipa",
-    "sub": "Taipa · Public Clinic",
-    "cat": "Hospitals & Emergency",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔衛生中心"
-  },
-  {
-    "name": "Coloane Health Station",
-    "zh": "路環衛生站（路環市區）",
-    "pt": "Posto de Saúde de Coloane",
-    "sub": "Coloane · Public Clinic",
-    "cat": "Hospitals & Emergency",
-    "taxi": "All Taxis",
-    "note": "唔該去路環衛生站"
-  },
-  {
-    "name": "Cotai Arena (The Venetian Macao)",
-    "zh": "威尼斯人綜藝館（金光綜藝館）",
-    "pt": "Cotai Arena · The Venetian Macao",
-    "sub": "Cotai · Concert & Sports Arena",
-    "cat": "Venues & Campuses",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹威尼斯人金光綜藝館"
-  },
-  {
-    "name": "Galaxy Arena (Galaxy Macau)",
-    "zh": "銀河綜藝館（澳門銀河）",
-    "pt": "Galaxy Arena · Galaxy Macau, Cotai",
-    "sub": "Cotai · 16,000-Seat Concert Arena",
-    "cat": "Venues & Campuses",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹銀河綜藝館入口"
-  },
-  {
-    "name": "Galaxy International Convention Center (GICC)",
-    "zh": "銀河國際會議中心",
-    "pt": "Centro Internacional de Convenções Galaxy · Cotai",
-    "sub": "Cotai · Exhibition & Convention Centre",
-    "cat": "Venues & Campuses",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹銀河國際會議中心"
-  },
-  {
-    "name": "The Londoner Arena",
-    "zh": "倫敦人綜藝館",
-    "pt": "The Londoner Arena · Cotai",
-    "sub": "Cotai · Concert & Event Venue",
-    "cat": "Venues & Campuses",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門倫敦人綜藝館"
-  },
-  {
-    "name": "Studio City Event Center",
-    "zh": "新濠影滙綜藝館",
-    "pt": "Studio City Event Center · Cotai",
-    "sub": "Cotai · Concert & Event Venue",
-    "cat": "Venues & Campuses",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠影滙綜藝館"
-  },
-  {
-    "name": "Macao East Asian Games Dome (Macau Egg)",
-    "zh": "澳門東亞運動會體育館（澳門蛋）",
-    "pt": "Nave Desportiva dos Jogos da Ásia Oriental · Cotai",
-    "sub": "Cotai · Sports Complex",
-    "cat": "Venues & Campuses",
-    "taxi": "All Taxis",
-    "note": "唔該去路氹澳門東亞運動會體育館"
-  },
-  {
-    "name": "Macau Olympic Complex (Taipa Stadium)",
-    "zh": "奧林匹克體育中心（氹仔運動場）",
-    "pt": "Complexo Olímpico de Macau · Taipa",
-    "sub": "Taipa · Stadium & Aquatic Centre",
-    "cat": "Venues & Campuses",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔奧林匹克體育中心運動場"
-  },
-  {
-    "name": "Macau Forum (ZAPE)",
-    "zh": "澳門綜藝館（畢仕達大馬路）",
-    "pt": "Fórum de Macau · Avenida Marciano Baptista",
-    "sub": "Macau Peninsula · Indoor Arena",
-    "cat": "Venues & Campuses",
-    "taxi": "All Taxis",
-    "note": "唔該去畢仕達大馬路澳門綜藝館"
-  },
-  {
-    "name": "University of Macau (Hengqin Campus)",
-    "zh": "澳門大學（橫琴校區）",
-    "pt": "Universidade de Macau · Avenida da Universidade",
-    "sub": "Hengqin Island (Macau Jurisdiction) · University",
-    "cat": "Venues & Campuses",
-    "taxi": "Tunnel Access",
-    "note": "唔該經河底隧道去澳門大學正門"
-  },
-  {
-    "name": "Macau University of Science and Technology (MUST)",
-    "zh": "澳門科技大學（氹仔偉龍馬路）",
-    "pt": "Universidade de Ciência e Tecnologia de Macau · Taipa",
-    "sub": "Taipa · University",
-    "cat": "Venues & Campuses",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔偉龍馬路澳門科技大學"
-  },
-  {
-    "name": "Macao Polytechnic University (MPU)",
-    "zh": "澳門理工大學（高美士街）",
-    "pt": "Universidade Politécnica de Macau · Rua de Luís Gonzaga Gomes",
-    "sub": "Macau Peninsula · University",
-    "cat": "Venues & Campuses",
-    "taxi": "All Taxis",
-    "note": "唔該去高美士街澳門理工大學"
-  },
-  {
-    "name": "Macao University of Tourism (UTM)",
-    "zh": "澳門旅遊大學（望廈山）",
-    "pt": "Universidade de Turismo de Macau · Colina de Mong-Há",
-    "sub": "Macau Peninsula · University",
-    "cat": "Venues & Campuses",
-    "taxi": "All Taxis",
-    "note": "唔該去望廈山澳門旅遊大學"
-  },
-  {
-    "name": "Capella at Galaxy Macau",
-    "zh": "澳門銀河嘉佩樂酒店",
-    "pt": "Capella at Galaxy Macau · Cotai",
-    "sub": "Cotai · Ultra-Luxury All-Suite Hotel",
-    "cat": "Hotels & Resorts",
-    "taxi": "VIP / Main Lobby",
-    "note": "唔該去路氹澳門銀河嘉佩樂酒店"
-  },
-  {
-    "name": "Londoner Grand, a Luxury Collection Hotel, Macao",
-    "zh": "澳門倫敦人名匯豪華精選酒店",
-    "pt": "Londoner Grand · Estrada do Istmo, Cotai",
-    "sub": "Cotai Strip · The Londoner Macao",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹倫敦人名匯豪華精選酒店"
-  },
-  {
-    "name": "REM Hotel at City of Dreams Macau",
-    "zh": "新濠天地REM酒店",
-    "pt": "REM Hotel · City of Dreams, Cotai",
-    "sub": "Cotai Strip · City of Dreams",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠天地REM酒店"
-  },
-  {
-    "name": "Hotel Central Macau (San Ma Lo)",
-    "zh": "新中央酒店（新馬路）",
-    "pt": "Hotel Central · 270 Avenida de Almeida Ribeiro",
-    "sub": "Macau Peninsula · Restored Historic Landmark",
-    "cat": "Hotels & Resorts",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去新馬路新中央酒店"
-  },
-  {
-    "name": "Waldo Hotel Macau",
-    "zh": "華都酒店（友誼大馬路）",
-    "pt": "Waldo Hotel · Avenida da Amizade",
-    "sub": "Macau Peninsula · ZAPE",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去友誼大馬路華都酒店"
-  },
-  {
-    "name": "Presidente Hotel Macau",
-    "zh": "總統酒店（友誼大馬路）",
-    "pt": "Hotel Presidente · 355 Avenida da Amizade",
-    "sub": "Macau Peninsula · Central",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去友誼大馬路總統酒店"
-  },
-  {
-    "name": "Emperor Hotel Macau (Rua de Xangai)",
-    "zh": "帝濠酒店（上海街）",
-    "pt": "Emperor Hotel · 51 Rua de Xangai",
-    "sub": "Macau Peninsula · ZAPE",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去上海街帝濠酒店"
-  },
-  {
-    "name": "Golden Dragon Hotel Macau",
-    "zh": "金龍酒店（馬六甲街）",
-    "pt": "Golden Dragon Hotel · Rua de Malaca",
-    "sub": "Macau Peninsula · Near Outer Harbour Ferry",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去馬六甲街金龍酒店"
-  },
-  {
-    "name": "Guia Hotel Macau",
-    "zh": "東望洋酒店（松山）",
-    "pt": "Hotel Guia · 1-5 Estrada do Engenheiro Trigo",
-    "sub": "Macau Peninsula · Guia Hill",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去松山東望洋酒店"
-  },
-  {
-    "name": "Fu Hua Guangdong Hotel",
-    "zh": "富華粵海酒店（高士德）",
-    "pt": "Fu Hua Guangdong Hotel · 98-102 Avenida de Horta e Costa",
-    "sub": "Macau Peninsula · Horta e Costa",
-    "cat": "Hotels & Resorts",
-    "taxi": "Main Lobby",
-    "note": "唔該去高士德大馬路富華粵海酒店"
-  },
-  {
-    "name": "Towns Well Hotel (Senado Square)",
-    "zh": "鎮興酒店（新馬路噴水池旁）",
-    "pt": "Towns Well Hotel · Travessa do Roquete",
-    "sub": "Macau Peninsula · Senado Square",
-    "cat": "Hotels & Resorts",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去新馬路議事亭前地附近"
-  },
-  {
-    "name": "Studio City Water Park",
-    "zh": "新濠影滙水上樂園",
-    "pt": "Studio City Water Park · Cotai",
-    "sub": "Cotai · Indoor & Outdoor Water Park",
-    "cat": "Attractions",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠影滙水上樂園"
-  },
-  {
-    "name": "Grand Resort Deck (Galaxy Macau)",
-    "zh": "天浪淘園（澳門銀河空中衝浪池）",
-    "pt": "Grand Resort Deck · Galaxy Macau, Cotai",
-    "sub": "Cotai · Wave Pool & Lazy River",
-    "cat": "Attractions",
-    "taxi": "Diamond / Crystal Lobby",
-    "note": "唔該去路氹澳門銀河"
-  },
-  {
-    "name": "Zipcity Macau & GoAirborne Indoor Skydiving (Lisboeta)",
-    "zh": "澳門飛索 / GoAirborne 室內跳傘（葡京人）",
-    "pt": "Lisboeta Macau · Rua da Patinagem, Cotai",
-    "sub": "Cotai · Zipline & Skydiving",
-    "cat": "Attractions",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹澳門葡京人"
-  },
-  {
-    "name": "Leal Senado Building (Municipal Affairs Bureau)",
-    "zh": "市政署大樓（議事亭前地）",
-    "pt": "Edifício do Leal Senado · Largo do Senado",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去新馬路議事亭前地市政署大樓"
-  },
-  {
-    "name": "Lou Kau Mansion",
-    "zh": "盧家大屋（大堂巷）",
-    "pt": "Casa de Lou Kau · 7 Travessa da Sé",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去新馬路大堂巷盧家大屋"
-  },
-  {
-    "name": "Cathedral of the Nativity of Our Lady (Sé)",
-    "zh": "主教座堂（大堂前地）",
-    "pt": "Igreja da Sé · Largo da Sé",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去大堂前地主教座堂"
-  },
-  {
-    "name": "St. Joseph's Seminary and Church",
-    "zh": "聖若瑟修院及聖堂",
-    "pt": "Seminário e Igreja de São José · Rua do Seminário",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去三巴仔橫街聖若瑟修院"
-  },
-  {
-    "name": "St. Anthony's Church (Santo António)",
-    "zh": "聖安多尼堂（花王堂）",
-    "pt": "Igreja de Santo António · Largo de Santo António",
-    "sub": "Macau Peninsula · UNESCO Heritage",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去花王堂前地聖安多尼堂"
-  },
-  {
-    "name": "Our Lady of Penha Chapel (Penha Hill)",
-    "zh": "西望洋聖堂（主教山小堂）",
-    "pt": "Capela de Nossa Senhora da Penha · Colina da Penha",
-    "sub": "Macau Peninsula · Hilltop Panorama",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去西望洋山主教山小堂"
-  },
-  {
-    "name": "Guia Tunnel (Pedestrian Shortcut to Guia Hill)",
-    "zh": "松山行人隧道（新口岸往二龍喉）",
-    "pt": "Túnel Pedonal da Guia · Avenida do Dr. Rodrigo Rodrigues",
-    "sub": "Macau Peninsula · Elevator to Guia",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去羅理基博士大馬路松山行人隧道口"
-  },
-  {
-    "name": "Macau Communications Museum",
-    "zh": "通訊博物館（馬交石炮台馬路）",
-    "pt": "Museu das Comunicações · Estrada de D. Maria II",
-    "sub": "Macau Peninsula · Interactive Museum",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去馬交石炮台馬路通訊博物館"
-  },
-  {
-    "name": "Taipa Village Art Space",
-    "zh": "氹仔舊城區藝術空間（木鐸街）",
-    "pt": "Taipa Village Art Space · 10 Rua dos Clérigos",
-    "sub": "Taipa Village · Gallery",
-    "cat": "Attractions",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去氹仔木鐸街"
-  },
-  {
-    "name": "Coloane Library & Waterfront Promenade",
-    "zh": "路環圖書館 / 路環海傍十月初五馬路",
-    "pt": "Biblioteca de Coloane · Avenida de Cinco de Outubro",
-    "sub": "Coloane Village · Scenic Waterfront",
-    "cat": "Attractions",
-    "taxi": "All Taxis",
-    "note": "唔該去路環十月初五馬路路環圖書館"
-  },
-  {
-    "name": "A Lorcha Portuguese Restaurant (Barra / A-Ma)",
-    "zh": "船屋葡國餐廳（媽閣河邊新街）",
-    "pt": "Restaurante A Lorcha · 289 Rua do Almirante Sérgio",
-    "sub": "Macau Peninsula · Classic Portuguese",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去河邊新街船屋葡國餐廳"
-  },
-  {
-    "name": "Clube Militar de Macau",
-    "zh": "澳門陸軍俱樂部餐廳（南灣）",
-    "pt": "Clube Militar de Macau · 975 Avenida da Praia Grande",
-    "sub": "Macau Peninsula · Historic Pink Landmark",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去南灣大馬路澳門陸軍俱樂部"
-  },
-  {
-    "name": "Restaurante Escada (Senado Square)",
-    "zh": "階梯葡國餐廳（大堂街）",
-    "pt": "Restaurante Escada · 8 Rua da Sé",
-    "sub": "Macau Peninsula · Portuguese Dining",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Nearest Drop-off",
-    "note": "唔該去新馬路大堂街階梯葡國餐廳"
-  },
-  {
-    "name": "Tou Tou Koi Seafood Restaurant",
-    "zh": "陶陶居海鮮火鍋酒家（爐石塘巷）",
-    "pt": "Tou Tou Koi · 6-8 Travessa do Mastro",
-    "sub": "Macau Peninsula · Classic Dim Sum & Seafood",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去福隆新街爐石塘巷陶陶居"
-  },
-  {
-    "name": "Sichuan Moon (Wynn Palace Cotai)",
-    "zh": "川江月（路氹永利皇宮）",
-    "pt": "Sichuan Moon · Wynn Palace, Cotai",
-    "sub": "Cotai · 2-Michelin-Star Sichuan",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹永利皇宮"
-  },
-  {
-    "name": "Mizumi (Wynn Macau / Wynn Palace)",
-    "zh": "泓日本料理（永利酒店 / 永利皇宮）",
-    "pt": "Mizumi · Wynn Macau",
-    "sub": "Cotai / Peninsula · 2-Michelin-Star Japanese",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Main Lobby",
-    "note": "唔該去永利酒店"
-  },
-  {
-    "name": "Sushi Kinetsu (City of Dreams)",
-    "zh": "鮨吉祥 宮川（新濠天地）",
-    "pt": "Sushi Kinetsu · City of Dreams, Cotai",
-    "sub": "Cotai · Michelin Omakase",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Main Lobby",
-    "note": "唔該去路氹新濠天地"
-  },
-  {
-    "name": "Cafe Nga Tim (Coloane Village)",
-    "zh": "雅憩花園餐廳（路環聖方濟各聖堂旁）",
-    "pt": "Café Nga Tim · 8 Rua Caetano, Coloane",
-    "sub": "Coloane Village · Outdoor Macanese & Seafood",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去路環市區聖方濟各聖堂雅憩花園餐廳"
-  },
-  {
-    "name": "Hon Kee Cafe (Coloane Shipyard Hand-Beaten Coffee)",
-    "zh": "漢記手打咖啡（路環荔枝碗村）",
-    "pt": "Hon Kee Café · Estrada de Lai Chi Vun, Coloane",
-    "sub": "Coloane · Famous Hand-Whisked Coffee",
-    "cat": "Restaurants & Cafes",
-    "taxi": "All Taxis",
-    "note": "唔該去路環荔枝碗村漢記手打咖啡"
-  },
-  {
-    "name": "Macau Tower Bus & Taxi Interchange",
-    "zh": "澳門旅遊塔的士站 / 巴士總站",
-    "pt": "Torre de Macau · Praça do Lago Sai Van",
-    "sub": "Macau Peninsula · South Tip",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去澳門旅遊塔的士站"
-  },
-  {
-    "name": "Ponte 16 / Inner Harbour Bus & Taxi Hub",
-    "zh": "十六浦的士站（內港巴素打爾古街）",
-    "pt": "Ponte 16 · Rua das Lorchas",
-    "sub": "Macau Peninsula · Inner Harbour",
-    "cat": "Ports, Ferries & LRT",
-    "taxi": "All Taxis",
-    "note": "唔該去內港十六浦的士站"
-  },
-  {
-    "name": "Lai Chi Vun Shipyards (Coloane)",
-    "zh": "荔枝碗船廠片區（路環）",
-    "pt": "Estaleiros Navais de Lai Chi Vun · Coloane",
-    "sub": "Coloane · Heritage Shipyards & Market",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去路環荔枝碗船廠片區"
-  },
-  {
-    "name": "San Kiu District / Rotunda de Carlos da Maia (Three Lamps)",
-    "zh": "三盞燈（嘉路米耶圓形地美食區）",
-    "pt": "Rotunda de Carlos da Maia · São Lázaro",
-    "sub": "Macau Peninsula · Burmese & Local Street Food",
-    "cat": "Streets & Markets",
-    "taxi": "All Taxis",
-    "note": "唔該去三盞燈嘉路米耶圓形地"
-  },
-  {
-    "name": "Macau Jockey Club (Taipa)",
-    "zh": "澳門賽馬會（氹仔柯維納馬路）",
-    "pt": "Jockey Clube de Macau · Taipa",
-    "sub": "Taipa · Landmark",
-    "cat": "Venues & Campuses",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔柯維納馬路澳門賽馬會"
-  },
-  {
-    "name": "Macau Roosevelt / Olympic Aquatic Centre",
-    "zh": "奧林匹克體育中心游泳館（氹仔）",
-    "pt": "Piscina Olímpica · Taipa",
-    "sub": "Taipa · Sports Venue",
-    "cat": "Venues & Campuses",
-    "taxi": "All Taxis",
-    "note": "唔該去氹仔奧林匹克體育中心游泳館"
-  }
+   }
+  ]
+ },
+ {
+  "name": "The Venetian Macao",
+  "zh": "澳門威尼斯人",
+  "pt": "The Venetian Macao · Estrada da Baía de Nossa Senhora da Esperança",
+  "sub": "Cotai Strip · Resort & Casino",
+  "cat": "Hotels & Resorts",
+  "taxi": "West / Main Lobby",
+  "note": "唔該去路氹威尼斯人西翼大堂（的士站）"
+ },
+ {
+  "name": "The Parisian Macao",
+  "zh": "澳門巴黎人",
+  "pt": "The Parisian Macao · Estrada do Istmo",
+  "sub": "Cotai Strip · Eiffel Tower Resort",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門巴黎人正門大堂"
+ },
+ {
+  "name": "The Londoner Macao",
+  "zh": "澳門倫敦人",
+  "pt": "The Londoner Macao · Estrada do Istmo",
+  "sub": "Cotai Strip · Resort",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門倫敦人正門大堂"
+ },
+ {
+  "name": "The Londoner Court",
+  "zh": "倫敦人御園",
+  "pt": "Londoner Court · Cotai",
+  "sub": "Cotai Strip · All-Suite Luxury",
+  "cat": "Hotels & Resorts",
+  "taxi": "VIP / Main Lobby",
+  "note": "唔該去路氹倫敦人御園大堂"
+ },
+ {
+  "name": "Conrad Macao (The Londoner)",
+  "zh": "澳門康萊德酒店（倫敦人）",
+  "sub": "Cotai Strip · The Londoner",
+  "pt": "Conrad Macao · Estrada do Istmo",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹倫敦人康萊德酒店大堂"
+ },
+ {
+  "name": "The St. Regis Macao (The Londoner)",
+  "zh": "澳門瑞吉酒店（倫敦人）",
+  "pt": "The St. Regis Macao · Estrada do Istmo",
+  "sub": "Cotai Strip · The Londoner",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹倫敦人瑞吉酒店大堂"
+ },
+ {
+  "name": "Four Seasons Hotel Macao (Cotai Strip)",
+  "zh": "澳門四季酒店（路氹）",
+  "pt": "Four Seasons Hotel Macao · Estrada da Baía de N. S. da Esperança",
+  "sub": "Cotai Strip · Plaza Macao",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹四季酒店正門大堂"
+ },
+ {
+  "name": "The Grand Suites at Four Seasons",
+  "zh": "澳門四季名薈",
+  "pt": "The Grand Suites at Four Seasons · Cotai",
+  "sub": "Cotai Strip · Luxury Suites",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹四季名薈入口"
+ },
+ {
+  "name": "Galaxy Macau (Main / Diamond Lobby)",
+  "zh": "澳門銀河（鑽石大堂 / 水晶大堂）",
+  "pt": "Galaxy Macau · Estrada da Baía de Nossa Senhora da Esperança",
+  "sub": "Cotai · Integrated Resort",
+  "cat": "Hotels & Resorts",
+  "taxi": "Diamond / Crystal Lobby",
+  "note": "唔該去路氹澳門銀河鑽石大堂的士站"
+ },
+ {
+  "name": "The Ritz-Carlton, Macau (Galaxy)",
+  "zh": "澳門麗思卡爾頓酒店（銀河）",
+  "pt": "The Ritz-Carlton, Macau · Galaxy Macau",
+  "sub": "Cotai · Galaxy Macau",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門銀河麗思卡爾頓酒店"
+ },
+ {
+  "name": "JW Marriott Hotel Macau (Galaxy)",
+  "zh": "澳門JW萬豪酒店（銀河）",
+  "pt": "JW Marriott Hotel Macau · Galaxy Macau",
+  "sub": "Cotai · Galaxy Macau",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門銀河JW萬豪酒店"
+ },
+ {
+  "name": "Banyan Tree Macau (Galaxy)",
+  "zh": "澳門悅榕庄（銀河）",
+  "pt": "Banyan Tree Macau · Galaxy Macau",
+  "sub": "Cotai · Galaxy Macau",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門銀河悅榕庄"
+ },
+ {
+  "name": "Hotel Okura Macau (Galaxy)",
+  "zh": "澳門大倉酒店（銀河）",
+  "pt": "Hotel Okura Macau · Galaxy Macau",
+  "sub": "Cotai · Galaxy Macau",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門銀河大倉酒店"
+ },
+ {
+  "name": "Broadway Hotel Macau (Broadway Food Street)",
+  "zh": "澳門百老匯酒店（百老匯美食街）",
+  "pt": "Broadway Macau · Avenida Marginal Flor de Lótus",
+  "sub": "Cotai · Next to Galaxy",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門百老匯酒店大堂"
+ },
+ {
+  "name": "Raffles at Galaxy Macau",
+  "zh": "澳門銀河萊佛士",
+  "pt": "Raffles at Galaxy Macau · Cotai",
+  "sub": "Cotai · Galaxy Macau",
+  "cat": "Hotels & Resorts",
+  "taxi": "VIP / Main Lobby",
+  "note": "唔該去路氹澳門銀河萊佛士酒店"
+ },
+ {
+  "name": "Andaz Macau (Galaxy International Convention Center)",
+  "zh": "澳門安達仕酒店（銀河國際會議中心）",
+  "pt": "Andaz Macau · Cotai",
+  "sub": "Cotai · GICC / Galaxy",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹銀河國際會議中心安達仕酒店"
+ },
+ {
+  "name": "City of Dreams (Main Entrance)",
+  "zh": "新濠天地（主入口）",
+  "pt": "City of Dreams · Estrada do Istmo",
+  "sub": "Cotai · Integrated Resort",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠天地正門的士站"
+ },
+ {
+  "name": "Morpheus (City of Dreams)",
+  "zh": "摩珀斯酒店（新濠天地）",
+  "pt": "Morpheus · City of Dreams, Cotai",
+  "sub": "Cotai · Zaha Hadid Landmark",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠天地摩珀斯酒店大堂"
+ },
+ {
+  "name": "Nüwa Macau (City of Dreams)",
+  "zh": "頤居酒店（新濠天地）",
+  "pt": "Nüwa Macau · City of Dreams, Cotai",
+  "sub": "Cotai · City of Dreams",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠天地頤居酒店"
+ },
+ {
+  "name": "Grand Hyatt Macau (City of Dreams)",
+  "zh": "澳門君悅酒店（新濠天地）",
+  "pt": "Grand Hyatt Macau · Estrada do Istmo",
+  "sub": "Cotai · City of Dreams",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠天地澳門君悅酒店"
+ },
+ {
+  "name": "Studio City Macau",
+  "zh": "新濠影滙",
+  "pt": "Studio City · Estrada do Istmo",
+  "sub": "Cotai · Figure-8 Ferris Wheel",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠影滙正門的士站"
+ },
+ {
+  "name": "W Macau - Studio City",
+  "zh": "澳門新濠影滙W酒店",
+  "pt": "W Macau - Studio City · Estrada do Istmo",
+  "sub": "Cotai · Studio City",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠影滙W酒店大堂"
+ },
+ {
+  "name": "Epic Tower - Studio City",
+  "zh": "新濠影滙映星滙",
+  "pt": "Epic Tower · Studio City, Cotai",
+  "sub": "Cotai · Studio City",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠影滙映星滙"
+ },
+ {
+  "name": "Wynn Palace (Cotai)",
+  "zh": "永利皇宮（路氹）",
+  "pt": "Wynn Palace · Avenida da Nave Desportiva",
+  "sub": "Cotai · SkyCab & Fountain Resort",
+  "cat": "Hotels & Resorts",
+  "taxi": "North / South Lobby",
+  "note": "唔該去路氹永利皇宮南門或北門的士站"
+ },
+ {
+  "name": "MGM Cotai",
+  "zh": "美獅美高梅（路氹）",
+  "pt": "MGM Cotai · Avenida da Nave Desportiva",
+  "sub": "Cotai · Resort & Spectacle",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹美獅美高梅正門大堂"
+ },
+ {
+  "name": "Emerald Tower / Skylofts at MGM Cotai",
+  "zh": "美獅美高梅雍華府",
+  "pt": "MGM Cotai · Cotai",
+  "sub": "Cotai · Luxury Suites",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹美獅美高梅雍華府"
+ },
+ {
+  "name": "Grand Lisboa Palace Resort Macau",
+  "zh": "澳門上葡京綜合度假村",
+  "pt": "Grand Lisboa Palace · Rua do Tiro",
+  "sub": "Cotai · Integrated Resort",
+  "cat": "Hotels & Resorts",
+  "taxi": "West / East Lobby",
+  "note": "唔該去路氹澳門上葡京正門的士站"
+ },
+ {
+  "name": "THE KARL LAGERFELD Macau (Grand Lisboa Palace)",
+  "zh": "澳門卡爾拉格斐奢華酒店大樓（上葡京）",
+  "pt": "THE KARL LAGERFELD · Rua do Tiro, Cotai",
+  "sub": "Cotai · Grand Lisboa Palace",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹上葡京卡爾拉格斐酒店"
+ },
+ {
+  "name": "Palazzo Versace Macau (Grand Lisboa Palace)",
+  "zh": "澳門范思哲豪華酒店大樓（上葡京）",
+  "pt": "Palazzo Versace Macau · Rua do Tiro, Cotai",
+  "sub": "Cotai · Grand Lisboa Palace",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹上葡京范思哲酒店"
+ },
+ {
+  "name": "Lisboeta Macau & Maison L'OCCITANE",
+  "zh": "澳門葡京人 / 歐舒丹酒店",
+  "pt": "Lisboeta Macau · Rua da Patinagem",
+  "sub": "Cotai · Next to Grand Lisboa Palace",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹溜冰路澳門葡京人"
+ },
+ {
+  "name": "LINE FRIENDS PRESENTS CASA DE AMIGO (Lisboeta)",
+  "zh": "LINE FRIENDS 澳門主題酒店（葡京人）",
+  "pt": "Lisboeta Macau · Cotai",
+  "sub": "Cotai · Theme Hotel",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門葡京人"
+ },
+ {
+  "name": "Golden Crown China Hotel",
+  "zh": "金皇冠中國大酒店（機場對面）",
+  "sub": "Taipa · Opposite Macau Airport",
+  "pt": "Golden Crown China Hotel · Avenida Wai Long",
+  "cat": "Hotels & Resorts",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔偉龍馬路機場對面金皇冠中國大酒店"
+ },
+ {
+  "name": "Altira Macau",
+  "zh": "澳門新濠鋒酒店",
+  "pt": "Altira Macau · Avenida de Kwong Tung",
+  "sub": "Taipa · Waterfront Tower",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去氹仔廣東大馬路新濠鋒酒店"
+ },
+ {
+  "name": "Regency Art Hotel",
+  "zh": "麗景灣藝術酒店（氹仔）",
+  "sub": "Taipa · 2 Estrada Almirante Marques Esparteiro",
+  "pt": "Regency Art Hotel · Taipa",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去氹仔史伯泰海軍將軍馬路麗景灣藝術酒店"
+ },
+ {
+  "name": "Grandview Hotel Macau",
+  "zh": "君怡酒店（氹仔）",
+  "pt": "Hotel Grandview · Estrada Governador Albano de Oliveira",
+  "sub": "Taipa · Near Jockey Club",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去氹仔柯維納馬路君怡酒店"
+ },
+ {
+  "name": "The Macau Roosevelt",
+  "zh": "澳門羅斯福酒店（氹仔馬場側）",
+  "pt": "The Macau Roosevelt · Avenida dos Jogos da Ásia Oriental",
+  "sub": "Taipa · Oceanfront",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去氹仔東亞運大馬路澳門羅斯福酒店"
+ },
+ {
+  "name": "Inn Hotel Macau",
+  "zh": "盛世酒店（氹仔）",
+  "pt": "Inn Hotel Macau · Estrada Governador Nobre de Carvalho",
+  "sub": "Taipa · Near Rua do Cunha",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去氹仔嘉樂庇總督馬路盛世酒店"
+ },
+ {
+  "name": "Grand Dragon Hotel",
+  "zh": "駿龍酒店（氹仔）",
+  "pt": "Grand Dragon Hotel · Rua de Chaves",
+  "sub": "Taipa · Central Taipa",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去氹仔沙維斯街駿龍酒店"
+ },
+ {
+  "name": "Pousada Marina Infante",
+  "zh": "皇庭海景酒店（氹仔）",
+  "pt": "Pousada Marina Infante · Cotai / Taipa",
+  "sub": "Taipa · Waterfront",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去氹仔蓮花海濱大馬路皇庭海景酒店"
+ },
+ {
+  "name": "Grand Coloane Resort",
+  "zh": "鷺環海天度假酒店（路環黑沙）",
+  "pt": "Grand Coloane Resort · 1918 Estrada de Hac Sá",
+  "sub": "Coloane · Hac Sa Beach",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路環黑沙馬路鷺環海天度假酒店"
+ },
+ {
+  "name": "Pousada de Coloane",
+  "zh": "竹灣酒店（路環竹灣海灘）",
+  "pt": "Pousada de Coloane · Praia de Cheoc Van",
+  "sub": "Coloane · Cheoc Van Beach",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路環竹灣海灘竹灣酒店"
+ },
+ {
+  "name": "Grand Lisboa Macau",
+  "zh": "澳門新葡京酒店",
+  "pt": "Grand Lisboa · Avenida de Lisboa",
+  "sub": "Macau Peninsula · Iconic Lotus Tower",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門葡京路新葡京酒店正門"
+ },
+ {
+  "name": "Hotel Lisboa",
+  "zh": "澳門葡京酒店",
+  "pt": "Hotel Lisboa · 2-4 Avenida de Lisboa",
+  "sub": "Macau Peninsula · Classic Landmark",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門葡京路葡京酒店正門"
+ },
+ {
+  "name": "Wynn Macau & Encore (Peninsula)",
+  "zh": "澳門永利酒店 / 萬利酒店（半島）",
+  "pt": "Wynn Macau · Rua Cidade de Sintra",
+  "sub": "Macau Peninsula · NAPE Waterfront",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門仙德麗街永利酒店正門"
+ },
+ {
+  "name": "MGM Macau (Peninsula)",
+  "zh": "澳門美高梅（半島）",
+  "pt": "MGM Macau · Avenida Dr. Sun Yat Sen",
+  "sub": "Macau Peninsula · NAPE Waterfront",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門孫逸仙大馬路澳門美高梅正門"
+ },
+ {
+  "name": "Mandarin Oriental, Macau",
+  "zh": "澳門文華東方酒店",
+  "pt": "Mandarin Oriental, Macau · Avenida Dr. Sun Yat Sen",
+  "sub": "Macau Peninsula · One Central",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門孫逸仙大馬路壹號湖畔文華東方酒店"
+ },
+ {
+  "name": "StarWorld Hotel",
+  "zh": "星際酒店",
+  "pt": "StarWorld Hotel · Avenida da Amizade",
+  "sub": "Macau Peninsula · ZAPE",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門友誼大馬路星際酒店"
+ },
+ {
+  "name": "Artyzen Grand Lapa Macau",
+  "zh": "澳門雅辰酒店（金麗華）",
+  "pt": "Artyzen Grand Lapa · 956-1110 Avenida da Amizade",
+  "sub": "Macau Peninsula · Resort Hotel",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門友誼大馬路雅辰酒店"
+ },
+ {
+  "name": "Sands Macao",
+  "zh": "澳門金沙酒店",
+  "pt": "Sands Macao · 203 Largo de Monte Carlo",
+  "sub": "Macau Peninsula · Near Outer Harbour Ferry",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門蒙地卡羅前地金沙酒店"
+ },
+ {
+  "name": "Sofitel Macau at Ponte 16",
+  "zh": "澳門十六浦索菲特大酒店",
+  "pt": "Sofitel Macau at Ponte 16 · Rua das Lorchas",
+  "sub": "Macau Peninsula · Inner Harbour",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門巴素打爾古街十六浦索菲特酒店"
+ },
+ {
+  "name": "Hotel Sintra",
+  "zh": "新麗華酒店",
+  "pt": "Hotel Sintra · Avenida de Dom João IV",
+  "sub": "Macau Peninsula · Central",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門約翰四世大馬路新麗華酒店"
+ },
+ {
+  "name": "Hotel Royal Macau",
+  "zh": "皇都酒店",
+  "pt": "Hotel Royal · 2-4 Estrada da Vitória",
+  "sub": "Macau Peninsula · Guia Hill",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門得勝馬路皇都酒店"
+ },
+ {
+  "name": "Grand Emperor Hotel",
+  "zh": "英皇娛樂酒店",
+  "pt": "Grand Emperor Hotel · 288 Avenida Comercial de Macau",
+  "sub": "Macau Peninsula · Central",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門商業大馬路英皇娛樂酒店"
+ },
+ {
+  "name": "Hotel Fortuna",
+  "zh": "財神酒店",
+  "pt": "Hotel Fortuna · 63 Rua de Cantão",
+  "sub": "Macau Peninsula · ZAPE",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門廣州街財神酒店"
+ },
+ {
+  "name": "Rio Hotel",
+  "zh": "利澳酒店",
+  "pt": "Rio Hotel · Rua de Luís Gonzaga Gomes",
+  "sub": "Macau Peninsula · ZAPE",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門高美士街利澳酒店"
+ },
+ {
+  "name": "Casa Real Hotel",
+  "zh": "皇家金堡酒店",
+  "pt": "Casa Real Hotel · 1118 Avenida do Dr. Rodrigo Rodrigues",
+  "sub": "Macau Peninsula · Near Ferry Terminal",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門羅理基博士大馬路皇家金堡酒店"
+ },
+ {
+  "name": "Harbourview Hotel Macau (Fisherman's Wharf)",
+  "zh": "勵庭海景酒店（澳門漁人碼頭）",
+  "pt": "Harbourview Hotel · Macau Fisherman's Wharf",
+  "sub": "Macau Peninsula · Fisherman's Wharf",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門漁人碼頭勵庭海景酒店"
+ },
+ {
+  "name": "Legend Palace Hotel (Fisherman's Wharf)",
+  "zh": "勵宮酒店（澳門漁人碼頭）",
+  "pt": "Legend Palace Hotel · Macau Fisherman's Wharf",
+  "sub": "Macau Peninsula · Fisherman's Wharf",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門漁人碼頭勵宮酒店"
+ },
+ {
+  "name": "Rocks Hotel (Fisherman's Wharf)",
+  "zh": "萊斯酒店（澳門漁人碼頭）",
+  "pt": "Rocks Hotel · Macau Fisherman's Wharf",
+  "sub": "Macau Peninsula · Fisherman's Wharf",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門漁人碼頭萊斯酒店"
+ },
+ {
+  "name": "Crowne Plaza Macau",
+  "zh": "澳門皇冠假日酒店（東方明珠）",
+  "pt": "Crowne Plaza Macau · Rua da Pérola Oriental",
+  "sub": "Macau Peninsula · Pearl Horizon",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門東方明珠街皇冠假日酒店"
+ },
+ {
+  "name": "YOHO Treasure Island Hotel (Nam Van)",
+  "zh": "YOHO金銀島名勝世界酒店（南灣）",
+  "pt": "YOHO Treasure Island · Praça Ferreira do Amaral",
+  "sub": "Macau Peninsula · Nam Van Lake",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門亞馬喇前地金銀島名勝世界酒店"
+ },
+ {
+  "name": "Hotel Beverly Plaza",
+  "zh": "富豪酒店",
+  "pt": "Hotel Beverly Plaza · 70-106 Avenida do Dr. Rodrigo Rodrigues",
+  "sub": "Macau Peninsula · Central",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門羅理基博士大馬路富豪酒店"
+ },
+ {
+  "name": "Metropark Hotel Macau",
+  "zh": "澳門維景酒店",
+  "pt": "Metropark Hotel Macau · 199 Rua de Pequim",
+  "sub": "Macau Peninsula · ZAPE",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門北京街維景酒店"
+ },
+ {
+  "name": "Holiday Inn Macau",
+  "zh": "澳門假日酒店",
+  "pt": "Holiday Inn Macau · 82-86 Rua de Pequim",
+  "sub": "Macau Peninsula · ZAPE",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門北京街假日酒店"
+ },
+ {
+  "name": "Caravel Hotel",
+  "zh": "卡拉維拉酒店（十六浦旁）",
+  "pt": "Caravel Hotel · 16-20 Rua do Guimarães",
+  "sub": "Macau Peninsula · Inner Harbour",
+  "cat": "Hotels & Resorts",
+  "taxi": "Street Drop-off",
+  "note": "唔該去澳門基馬拉斯街卡拉維拉酒店"
+ },
+ {
+  "name": "Hotel Riviera Macau",
+  "zh": "濠璟酒店（西望洋山）",
+  "pt": "Hotel Riviera · 7-13 Estrada de Santa Sancha",
+  "sub": "Macau Peninsula · Penha Hill",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門西望洋馬路濠璟酒店"
+ },
+ {
+  "name": "Pousada de São Tiago",
+  "zh": "聖地牙哥古堡酒店（媽閣）",
+  "pt": "Pousada de São Tiago · Avenida da República",
+  "sub": "Macau Peninsula · Barra",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門民國大馬路聖地牙哥古堡酒店"
+ },
+ {
+  "name": "Macau International Airport (Departures)",
+  "zh": "澳門國際機場（離境大堂）",
+  "pt": "Aeroporto Internacional de Macau · Avenida Wai Long",
+  "sub": "Taipa · Airport Departures · +MOP 8 only when you board here",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去澳門國際機場離境大堂落客區"
+ },
+ {
+  "name": "Macau International Airport (Arrivals)",
+  "zh": "澳門國際機場（入境大堂）",
+  "pt": "Aeroporto Internacional de Macau · Chegadas",
+  "sub": "Taipa · Airport Arrivals · +MOP 8 only when you board here",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去澳門國際機場入境大堂"
+ },
+ {
+  "name": "Taipa Ferry Terminal (Pac On)",
+  "zh": "氹仔客運碼頭（北安碼頭）",
+  "pt": "Terminal Marítimo de Passageiros da Taipa",
+  "sub": "Taipa · HK / Shenzhen Ferry · +MOP 8 only when you board here",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔客運碼頭落客區"
+ },
+ {
+  "name": "Outer Harbour Ferry Terminal (Macau Peninsula)",
+  "zh": "外港客運碼頭（澳門港澳碼頭）",
+  "pt": "Terminal Marítimo do Porto Exterior",
+  "sub": "Macau Peninsula · HK Ferry",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去澳門外港客運碼頭落客區"
+ },
+ {
+  "name": "Inner Harbour Ferry Terminal (Wanzai Ferry)",
+  "zh": "內港客運碼頭（往珠海灣仔）",
+  "pt": "Terminal Marítimo do Porto Interior",
+  "sub": "Macau Peninsula · Zhuhai Wanzai Ferry",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去澳門火船頭街內港客運碼頭"
+ },
+ {
+  "name": "Hong Kong-Zhuhai-Macao Bridge (Macau Frontier Post)",
+  "zh": "港珠澳大橋澳門邊檢大樓（人工島口岸）",
+  "pt": "Posto Fronteiriço de Macau da Ponte HK-Zhuhai-Macau",
+  "sub": "HZMB Artificial Island · HK / Zhuhai Port · +MOP 8 only when you board here",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去港珠澳大橋澳門口岸離境大堂"
+ },
+ {
+  "name": "Border Gate (Portas do Cerco / Gongbei Zhuhai)",
+  "zh": "關閘邊檢大樓（往珠海拱北口岸）",
+  "pt": "Portas do Cerco · Praça das Portas do Cerco",
+  "sub": "North Peninsula · Main Zhuhai Border",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去關閘邊檢大樓的士落客區"
+ },
+ {
+  "name": "Hengqin Port (Macau Frontier Post - 24hr Border)",
+  "zh": "橫琴口岸澳門口岸區（24小時通關）",
+  "pt": "Posto Fronteiriço Hengqin · Cotai",
+  "sub": "Cotai · 24hr Zhuhai Hengqin Border · +MOP 8 only when you board here",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去路氹橫琴口岸澳門口岸區"
+ },
+ {
+  "name": "Qingmao Port (24hr Pedestrian Border)",
+  "zh": "青茂口岸（24小時通關）",
+  "pt": "Posto Fronteiriço Qingmao · Ilha Verde",
+  "sub": "Ilha Verde · 24hr Zhuhai Border",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去青洲青茂口岸落客區"
+ },
+ {
+  "name": "Zhuhai-Macao Cross-Border Industrial Zone Port",
+  "zh": "珠澳跨境工業區專用口岸",
+  "pt": "Posto Fronteiriço do Parque Industrial Transfronteiriço",
+  "sub": "Ilha Verde · Border",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去青洲跨境工業區口岸"
+ },
+ {
+  "name": "Barra LRT Station (A-Ma Temple)",
+  "zh": "媽閣輕軌站",
+  "pt": "Estação de LRT da Barra",
+  "sub": "Macau Peninsula · Taipa Line Terminus",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去媽閣輕軌站"
+ },
+ {
+  "name": "Ocean LRT Station",
+  "zh": "海洋輕軌站",
+  "pt": "Estação de LRT do Oceano",
+  "sub": "Taipa · Ocean Gardens",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔海洋輕軌站"
+ },
+ {
+  "name": "Jockey Club LRT Station",
+  "zh": "馬會輕軌站",
+  "pt": "Estação de LRT do Jockey Clube",
+  "sub": "Taipa · Jockey Club",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔馬會輕軌站"
+ },
+ {
+  "name": "Stadium LRT Station (Taipa)",
+  "zh": "運動場輕軌站",
+  "pt": "Estação de LRT do Estádio",
+  "sub": "Taipa · Olympic Sports Centre",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔運動場輕軌站"
+ },
+ {
+  "name": "Pai Kok LRT Station (Taipa Village)",
+  "zh": "排角輕軌站（官也街）",
+  "pt": "Estação de LRT de Pai Kok",
+  "sub": "Taipa · Near Rua do Cunha",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔排角輕軌站"
+ },
+ {
+  "name": "Cotai West LRT Station (Venetian / Galaxy)",
+  "zh": "路氹西輕軌站",
+  "pt": "Estação de LRT de Cotai Oeste",
+  "sub": "Cotai · Venetian / Galaxy",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去路氹西輕軌站"
+ },
+ {
+  "name": "Lotus LRT Station (Studio City / Hengqin Line)",
+  "zh": "蓮花輕軌站（新濠影滙）",
+  "pt": "Estação de LRT de Lótus",
+  "sub": "Cotai · Studio City / Hengqin Transfer",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去路氹蓮花輕軌站"
+ },
+ {
+  "name": "Hengqin LRT Station (Hengqin Port)",
+  "zh": "橫琴輕軌站（橫琴口岸）",
+  "pt": "Estação de LRT de Hengqin",
+  "sub": "Cotai · Hengqin Port",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去橫琴口岸輕軌站"
+ },
+ {
+  "name": "Island Hospital LRT Station",
+  "zh": "協和醫院輕軌站（離島醫療綜合體）",
+  "pt": "Estação de LRT do Hospital das Ilhas",
+  "sub": "Cotai · Union Hospital Macau",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去路氹協和醫院輕軌站"
+ },
+ {
+  "name": "East Asian Games LRT Station (Wynn Palace / MGM)",
+  "zh": "東亞運輕軌站（永利皇宮）",
+  "pt": "Estação de LRT dos Jogos da Ásia Oriental",
+  "sub": "Cotai · Wynn Palace / MGM Cotai",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去路氹東亞運輕軌站"
+ },
+ {
+  "name": "Cotai East LRT Station (City of Dreams / Londoner)",
+  "zh": "路氹東輕軌站（新濠天地 / 倫敦人）",
+  "pt": "Estação de LRT de Cotai Leste",
+  "sub": "Cotai · City of Dreams / Londoner",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去路氹東輕軌站"
+ },
+ {
+  "name": "MUST LRT Station (Macau Univ. of Science & Tech)",
+  "zh": "科大輕軌站（澳門科技大學）",
+  "pt": "Estação de LRT da UCTM",
+  "sub": "Taipa · MUST",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔科大輕軌站"
+ },
+ {
+  "name": "Airport LRT Station",
+  "zh": "機場輕軌站",
+  "pt": "Estação de LRT do Aeroporto",
+  "sub": "Taipa · Macau Airport",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去澳門機場輕軌站"
+ },
+ {
+  "name": "Taipa Ferry Terminal LRT Station",
+  "zh": "氹仔碼頭輕軌站",
+  "pt": "Estação de LRT do Terminal Marítimo da Taipa",
+  "sub": "Taipa · Taipa Ferry Terminal",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔碼頭輕軌站"
+ },
+ {
+  "name": "Seac Pai Van LRT Station",
+  "zh": "石排灣輕軌站（大熊貓館）",
+  "pt": "Estação de LRT de Seac Pai Van",
+  "sub": "Coloane · Giant Panda Pavilion",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去路環石排灣輕軌站"
+ },
+ {
+  "name": "Ruins of St. Paul's",
+  "zh": "大三巴牌坊",
+  "pt": "Ruínas de São Paulo · Largo da Companhia de Jesus",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去大三巴牌坊最近落客點（高園街或鏡湖馬路）"
+ },
+ {
+  "name": "Senado Square (Largo do Senado)",
+  "zh": "議事亭前地（噴水池）",
+  "pt": "Largo do Senado · Avenida de Almeida Ribeiro",
+  "sub": "Macau Peninsula · Historic Centre",
+  "cat": "Attractions",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去新馬路議事亭前地噴水池"
+ },
+ {
+  "name": "Mount Fortress & Macau Museum",
+  "zh": "大炮台 / 澳門博物館",
+  "pt": "Fortaleza do Monte / Museu de Macau",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去大三巴大炮台入口"
+ },
+ {
+  "name": "A-Ma Temple (Barra Square)",
+  "zh": "媽閣廟（媽閣廟前地）",
+  "pt": "Templo de A-Má · Largo do Pagode da Barra",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去媽閣廟前地"
+ },
+ {
+  "name": "Macau Tower Convention & Entertainment Centre",
+  "zh": "澳門旅遊塔",
+  "pt": "Torre de Macau · Largo da Torre de Macau",
+  "sub": "Macau Peninsula · Skywalk & Bungee",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去澳門旅遊塔正門落客區"
+ },
+ {
+  "name": "Guia Fortress & Guia Lighthouse",
+  "zh": "東望洋炮台 / 東望洋燈塔（松山）",
+  "pt": "Fortaleza da Guia · Colina da Guia",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去松山東望洋斜巷或松山纜車站"
+ },
+ {
+  "name": "Flora Garden & Guia Cable Car",
+  "zh": "二龍喉公園（松山纜車站）",
+  "pt": "Jardim da Flora · Avenida Sidónio Pais",
+  "sub": "Macau Peninsula · Cable Car",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去士多鳥拜斯大馬路二龍喉公園"
+ },
+ {
+  "name": "Lou Lim Ieoc Garden",
+  "zh": "盧廉若公園",
+  "pt": "Jardim de Lou Lim Ieoc · Estrada de Adolfo Loureiro",
+  "sub": "Macau Peninsula · Suzhou Garden",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去羅利老馬路盧廉若公園"
+ },
+ {
+  "name": "St. Dominic's Church",
+  "zh": "玫瑰聖母堂（板樟堂）",
+  "pt": "Igreja de São Domingos · Largo de São Domingos",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去議事亭前地玫瑰堂"
+ },
+ {
+  "name": "St. Lawrence's Church",
+  "zh": "聖老楞佐堂（風順堂）",
+  "pt": "Igreja de São Lourenço · Rua de São Lourenço",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去風順堂街聖老楞佐堂"
+ },
+ {
+  "name": "Mandarin's House (Casa do Mandarim)",
+  "zh": "鄭家大屋（亞婆井前地）",
+  "pt": "Casa do Mandarim · Travessa de António da Silva",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去龍頭左巷鄭家大屋"
+ },
+ {
+  "name": "Dom Pedro V Theatre & St. Augustine's Square",
+  "zh": "崗頂劇院 / 崗頂前地",
+  "pt": "Teatro Dom Pedro V · Largo de Santo Agostinho",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去崗頂前地崗頂劇院"
+ },
+ {
+  "name": "Na Tcha Temple & Section of Old City Walls",
+  "zh": "哪吒廟 / 舊城牆遺址（大三巴旁）",
+  "pt": "Templo de Na Tcha · Calçada das Verdades",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去大三巴哪吒廟"
+ },
+ {
+  "name": "Kun Iam Ecumenical Centre (Waterfront Statue)",
+  "zh": "觀音蓮花苑（孫逸仙大馬路海濱）",
+  "pt": "Centro Ecuménico Kun Iam · Avenida Dr. Sun Yat Sen",
+  "sub": "Macau Peninsula · NAPE Waterfront",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去孫逸仙大馬路觀音像"
+ },
+ {
+  "name": "Kun Iam Tong Temple (Mong Ha)",
+  "zh": "普濟禪院（觀音堂）",
+  "pt": "Templo de Kun Iam Tong · Avenida do Coronel Mesquita",
+  "sub": "Macau Peninsula · Historic Temple",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去美副將大馬路觀音堂"
+ },
+ {
+  "name": "Lin Fong Temple",
+  "zh": "蓮峰廟（提督馬路）",
+  "pt": "Templo de Lin Fong · Avenida do Almirante Lacerda",
+  "sub": "Macau Peninsula · Historic Temple",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去提督馬路蓮峰廟"
+ },
+ {
+  "name": "Macau Science Center",
+  "zh": "澳門科學館",
+  "pt": "Centro de Ciência de Macau · Avenida Dr. Sun Yat Sen",
+  "sub": "Macau Peninsula · Waterfront Museum",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去孫逸仙大馬路澳門科學館"
+ },
+ {
+  "name": "Macao Museum of Art (MAM) & Cultural Centre",
+  "zh": "澳門藝術博物館 / 澳門文化中心",
+  "pt": "Museu de Arte de Macau · Avenida Xian Xing Hai",
+  "sub": "Macau Peninsula · NAPE",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去冼星海大馬路澳門文化中心"
+ },
+ {
+  "name": "Macau Grand Prix Museum",
+  "zh": "澳門大賽車博物館",
+  "pt": "Museu do Grande Prémio de Macau · Rua de Luís Gonzaga Gomes",
+  "sub": "Macau Peninsula · ZAPE",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去高美士街澳門大賽車博物館"
+ },
+ {
+  "name": "Macau Fisherman's Wharf",
+  "zh": "澳門漁人碼頭",
+  "pt": "Doca dos Pescadores de Macau · Avenida da Amizade",
+  "sub": "Macau Peninsula · Roman Amphitheatre",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去友誼大馬路澳門漁人碼頭"
+ },
+ {
+  "name": "Camões Garden & Casa Garden",
+  "zh": "白鴿巢公園 / 東方基金會會址",
+  "pt": "Jardim de Luís de Camões · Praça de Luís de Camões",
+  "sub": "Macau Peninsula · Historic Park",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去白鴿巢前地"
+ },
+ {
+  "name": "Albergue SCM (St. Lazarus Quarter)",
+  "zh": "婆仔屋文創空間（望德堂瘋堂斜巷）",
+  "sub": "Macau Peninsula · Historic Quarter",
+  "pt": "Albergue SCM · Calçada da Igreja de São Lázaro",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去瘋堂斜巷婆仔屋"
+ },
+ {
+  "name": "Taipa Houses-Museum (Carmo)",
+  "zh": "龍環葡韻住宅式博物館（氹仔）",
+  "pt": "Casas-Museu da Taipa · Avenida da Praia",
+  "sub": "Taipa · Mint-Green Portuguese Villas",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔海邊馬路龍環葡韻"
+ },
+ {
+  "name": "Our Lady of Carmel Church (Taipa)",
+  "zh": "嘉模聖母堂（氹仔）",
+  "pt": "Igreja de Nossa Senhora do Carmo · Largo do Carmo",
+  "sub": "Taipa · Above Taipa Houses",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔嘉模前地嘉模聖母堂"
+ },
+ {
+  "name": "Pak Tai Temple (Taipa)",
+  "zh": "氹仔北帝廟（嘉妹前地）",
+  "pt": "Templo de Pak Tai · Largo Camões, Taipa",
+  "sub": "Taipa · Taipa Village",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔嘉妹前地北帝廟"
+ },
+ {
+  "name": "The House of Dancing Water (City of Dreams)",
+  "zh": "水舞間劇院（新濠天地）",
+  "pt": "The House of Dancing Water · City of Dreams",
+  "sub": "Cotai · Water Show",
+  "cat": "Attractions",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠天地水舞間入口"
+ },
+ {
+  "name": "teamLab SuperNature Macao (The Venetian)",
+  "zh": "澳門 teamLab 超自然空間（威尼斯人）",
+  "pt": "teamLab SuperNature · The Venetian Macao",
+  "sub": "Cotai · Digital Art Museum",
+  "cat": "Attractions",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹威尼斯人金光會展"
+ },
+ {
+  "name": "Eiffel Tower at The Parisian Macao",
+  "zh": "澳門巴黎人鐵塔",
+  "pt": "Torre Eiffel · The Parisian Macao, Cotai",
+  "sub": "Cotai · Observation Deck",
+  "cat": "Attractions",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門巴黎人正門"
+ },
+ {
+  "name": "Golden Reel Ferris Wheel (Studio City)",
+  "zh": "影滙之星8字形摩天輪（新濠影滙）",
+  "pt": "Golden Reel · Studio City, Cotai",
+  "sub": "Cotai · Ferris Wheel",
+  "cat": "Attractions",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠影滙"
+ },
+ {
+  "name": "SkyCab Cable Car & Performance Lake (Wynn Palace)",
+  "zh": "永利皇宮觀光纜車 / 表演湖",
+  "pt": "SkyCab · Wynn Palace, Cotai",
+  "sub": "Cotai · Free Cable Car & Fountain",
+  "cat": "Attractions",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹永利皇宮纜車站"
+ },
+ {
+  "name": "Macao Giant Panda Pavilion (Seac Pai Van Park)",
+  "zh": "澳門大熊貓館（路環石排灣郊野公園）",
+  "pt": "Pavilhão do Panda Gigante · Estrada de Seac Pai Van",
+  "sub": "Coloane · Panda Zoo & Park",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去路環石排灣郊野公園大熊貓館"
+ },
+ {
+  "name": "Coloane Village & Chapel of St. Francis Xavier",
+  "zh": "路環市區 / 聖方濟各聖堂",
+  "pt": "Vila de Coloane · Largo Eduardo Marques",
+  "sub": "Coloane · Seaside Fishing Village",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去路環市區恩尼斯總統前地"
+ },
+ {
+  "name": "Tam Kung Temple (Coloane)",
+  "zh": "路環譚公廟（十月初五馬路）",
+  "pt": "Templo de Tam Kung · Avenida de Cinco de Outubro",
+  "sub": "Coloane · Historic Temple",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去路環十月初五馬路譚公廟"
+ },
+ {
+  "name": "A-Ma Cultural Village (Coloane Hilltop)",
+  "zh": "媽祖文化村（路環疊石塘山）",
+  "pt": "Aldeia Cultural de A-Má · Estrada do Alto de Coloane",
+  "sub": "Coloane · Giant Mazu Statue",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去路環石排灣媽祖文化村牌坊"
+ },
+ {
+  "name": "Hac Sa Beach (Black Sand Beach)",
+  "zh": "黑沙海灘（路環）",
+  "pt": "Praia de Hac Sá · Estrada de Hac Sá, Coloane",
+  "sub": "Coloane · Black Sand Beach",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去路環黑沙海灘停車場"
+ },
+ {
+  "name": "Cheoc Van Beach",
+  "zh": "竹灣海灘（路環）",
+  "pt": "Praia de Cheoc Van · Estrada de Cheoc Van, Coloane",
+  "sub": "Coloane · Quiet Beach",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去路環竹灣海灘"
+ },
+ {
+  "name": "Shoppes at Venetian (Grand Canal Shoppes)",
+  "zh": "威尼斯人購物中心（大運河購物中心）",
+  "pt": "Shoppes at Venetian · Cotai",
+  "sub": "Cotai · Indoor Canals & Gondolas",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹威尼斯人購物中心"
+ },
+ {
+  "name": "Shoppes at Parisian",
+  "zh": "巴黎人購物中心",
+  "pt": "Shoppes at Parisian · Cotai",
+  "sub": "Cotai · The Parisian",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門巴黎人"
+ },
+ {
+  "name": "Shoppes at Londoner",
+  "zh": "倫敦人購物中心",
+  "pt": "Shoppes at Londoner · Cotai",
+  "sub": "Cotai · The Londoner",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門倫敦人"
+ },
+ {
+  "name": "Shoppes at Four Seasons (DFS T Galleria)",
+  "zh": "四季名店（DFS旗下澳門T廣場）",
+  "pt": "Shoppes at Four Seasons · Cotai",
+  "sub": "Cotai · Luxury Mall",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹四季名店正門"
+ },
+ {
+  "name": "Galaxy Promenade",
+  "zh": "銀河時尚匯購物中心",
+  "pt": "Galaxy Promenade · Galaxy Macau, Cotai",
+  "sub": "Cotai · Galaxy Macau",
+  "cat": "Malls",
+  "taxi": "Diamond / Crystal Lobby",
+  "note": "唔該去路氹澳門銀河時尚匯"
+ },
+ {
+  "name": "The Boulevard at City of Dreams",
+  "zh": "新濠大道（新濠天地）",
+  "pt": "The Boulevard · City of Dreams, Cotai",
+  "sub": "Cotai · City of Dreams",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠天地"
+ },
+ {
+  "name": "The Boulevard at Studio City",
+  "zh": "新濠影滙購物大道",
+  "pt": "Studio City · Cotai",
+  "sub": "Cotai · Studio City",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠影滙"
+ },
+ {
+  "name": "Wynn Palace Esplanade",
+  "zh": "永利名店街（永利皇宮）",
+  "pt": "Wynn Palace · Cotai",
+  "sub": "Cotai · Wynn Palace",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹永利皇宮"
+ },
+ {
+  "name": "ny8 New Yaohan (Grand Lisboa Palace)",
+  "zh": "新八佰伴 ny8（上葡京）",
+  "pt": "ny8 New Yaohan · Grand Lisboa Palace, Cotai",
+  "sub": "Cotai · Department Store & Supermarket",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹上葡京新八佰伴"
+ },
+ {
+  "name": "cdf Macau Grand Lisboa Palace Shop (Duty Free)",
+  "zh": "cdf 澳門上葡京店（中免免稅店）",
+  "pt": "cdf Macau · Grand Lisboa Palace, Cotai",
+  "sub": "Cotai · Duty Free Mall",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹上葡京免稅店"
+ },
+ {
+  "name": "New Yaohan Department Store (Nam Van)",
+  "zh": "新八佰伴百貨（南灣商業大馬路）",
+  "pt": "New Yaohan · Avenida Doutor Mário Soares",
+  "sub": "Macau Peninsula · Flagship Dept Store",
+  "cat": "Malls",
+  "taxi": "All Taxis",
+  "note": "唔該去澳門商業大馬路新八佰伴"
+ },
+ {
+  "name": "One Central Macau",
+  "zh": "澳門壹號廣塲",
+  "pt": "One Central Macau · Avenida de Sagres",
+  "sub": "Macau Peninsula · Luxury Waterfront Mall",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門沙格斯大馬路壹號廣塲"
+ },
+ {
+  "name": "Wynn Esplanade (Peninsula)",
+  "zh": "永利名店街（半島永利酒店）",
+  "pt": "Wynn Macau · Rua Cidade de Sintra",
+  "sub": "Macau Peninsula · Luxury Mall",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門永利酒店名店街"
+ },
+ {
+  "name": "Grand Lisboa Mall",
+  "zh": "新葡京商場",
+  "pt": "Grand Lisboa · Avenida de Lisboa",
+  "sub": "Macau Peninsula · Central",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門新葡京酒店"
+ },
+ {
+  "name": "Nova Mall (Taipa)",
+  "zh": "星皓廣場（氹仔廣東大馬路）",
+  "pt": "Nova Mall · Avenida de Kwong Tung, Taipa",
+  "sub": "Taipa · Family Mall & Supermarket",
+  "cat": "Malls",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔廣東大馬路星皓廣場"
+ },
+ {
+  "name": "Flower City (Taipa)",
+  "zh": "氹仔花城（哥英布拉街）",
+  "pt": "Flower City · Rua de Coimbra, Taipa",
+  "sub": "Taipa · Local Shopping & Dining",
+  "cat": "Malls",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔哥英布拉街花城"
+ },
+ {
+  "name": "H853 Fun Factory (Lisboeta Macau)",
+  "zh": "H853 Fun Factory 娛樂廠（葡京人）",
+  "pt": "H853 Fun Factory · Lisboeta Macau, Cotai",
+  "sub": "Cotai · Lifestyle Mall",
+  "cat": "Malls",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門葡京人H853"
+ },
+ {
+  "name": "Red Market (Mercado Vermelho)",
+  "zh": "紅街市（提督街市）",
+  "pt": "Mercado Municipal Almirante Lacerda · Avenida Horta e Costa",
+  "sub": "Macau Peninsula · Historic Market",
+  "cat": "Malls",
+  "taxi": "All Taxis",
+  "note": "唔該去高士德大馬路紅街市"
+ },
+ {
+  "name": "Margaret's Café e Nata (Peninsula)",
+  "zh": "瑪嘉烈蛋撻店（南灣馬統領街）",
+  "pt": "Margaret's Café e Nata · Rua do Comandante Mata e Oliveira",
+  "sub": "Macau Peninsula · Famous Egg Tarts",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去南灣馬統領街瑪嘉烈蛋撻店"
+ },
+ {
+  "name": "Robuchon au Dôme (Grand Lisboa 43/F)",
+  "zh": "天巢法國餐廳（新葡京酒店43樓）",
+  "pt": "Robuchon au Dôme · Grand Lisboa",
+  "sub": "Macau Peninsula · 3-Michelin-Star French",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門新葡京酒店"
+ },
+ {
+  "name": "The Eight (Grand Lisboa)",
+  "zh": "8餐廳（新葡京酒店）",
+  "pt": "The Eight · Grand Lisboa",
+  "sub": "Macau Peninsula · Michelin Dim Sum & Cantonese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門新葡京酒店"
+ },
+ {
+  "name": "Jade Dragon (City of Dreams)",
+  "zh": "譽瓏軒（新濠天地）",
+  "pt": "Jade Dragon · City of Dreams, Cotai",
+  "sub": "Cotai · 3-Michelin-Star Cantonese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠天地譽瓏軒"
+ },
+ {
+  "name": "Alain Ducasse at Morpheus",
+  "zh": "杜卡斯餐廳（新濠天地摩珀斯）",
+  "pt": "Alain Ducasse at Morpheus · Cotai",
+  "sub": "Cotai · 2-Michelin-Star French",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹摩珀斯酒店"
+ },
+ {
+  "name": "Wing Lei (Wynn Macau Peninsula)",
+  "zh": "永利軒（半島永利酒店）",
+  "pt": "Wing Lei · Wynn Macau",
+  "sub": "Macau Peninsula · Michelin Cantonese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門永利酒店"
+ },
+ {
+  "name": "Wing Lei Palace (Wynn Palace Cotai)",
+  "zh": "永利宮（路氹永利皇宮）",
+  "pt": "Wing Lei Palace · Wynn Palace, Cotai",
+  "sub": "Cotai · Michelin Cantonese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹永利皇宮"
+ },
+ {
+  "name": "Chef Tam's Seasons (Wynn Palace)",
+  "zh": "譚卉（路氹永利皇宮）",
+  "pt": "Chef Tam's Seasons · Wynn Palace, Cotai",
+  "sub": "Cotai · Michelin Cantonese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹永利皇宮"
+ },
+ {
+  "name": "Zi Yat Heen (Four Seasons Macao)",
+  "zh": "紫逸軒（路氹四季酒店）",
+  "pt": "Zi Yat Heen · Four Seasons Macao, Cotai",
+  "sub": "Cotai · Michelin Cantonese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹四季酒店"
+ },
+ {
+  "name": "Lai Heen (The Ritz-Carlton Macau)",
+  "zh": "麗軒（路氹麗思卡爾頓酒店51樓）",
+  "pt": "Lai Heen · The Ritz-Carlton, Cotai",
+  "sub": "Cotai · Michelin Cantonese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹銀河麗思卡爾頓酒店"
+ },
+ {
+  "name": "8½ Otto e Mezzo BOMBANA (Galaxy Macau)",
+  "zh": "8½ Otto e Mezzo BOMBANA（澳門銀河）",
+  "pt": "8½ Otto e Mezzo BOMBANA · Galaxy Macau",
+  "sub": "Cotai · Michelin Italian",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門銀河"
+ },
+ {
+  "name": "Feng Wei Ju (StarWorld Hotel)",
+  "zh": "風味居（星際酒店）",
+  "pt": "Feng Wei Ju · StarWorld Hotel",
+  "sub": "Macau Peninsula · 2-Michelin-Star Hunan/Sichuan",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去澳門星際酒店"
+ },
+ {
+  "name": "The Huaiyang Garden (The Londoner)",
+  "zh": "淮揚曉宴（路氹倫敦人）",
+  "pt": "The Huaiyang Garden · The Londoner, Cotai",
+  "sub": "Cotai · 2-Michelin-Star Huaiyang",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門倫敦人"
+ },
+ {
+  "name": "Gordon Ramsay Pub & Grill (The Londoner)",
+  "zh": "戈登拉姆齊英式酒吧（倫敦人）",
+  "pt": "Gordon Ramsay Pub & Grill · The Londoner",
+  "sub": "Cotai · British Dining",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門倫敦人"
+ },
+ {
+  "name": "Antonio Portuguese Restaurant (Taipa Village)",
+  "zh": "安東尼奧葡國餐廳（氹仔木鐸街）",
+  "pt": "Restaurante António · 7 Rua dos Clérigos, Taipa",
+  "sub": "Taipa Village · Michelin Portuguese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去氹仔木鐸街安東尼奧餐廳"
+ },
+ {
+  "name": "O Santos Comida Portuguesa (Rua do Cunha)",
+  "zh": "山度士葡式餐廳（氹仔官也街）",
+  "pt": "O Santos · 20 Rua do Cunha, Taipa",
+  "sub": "Taipa Village · Classic Portuguese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去氹仔官也街山度士葡國餐廳"
+ },
+ {
+  "name": "Tapas de Portugal",
+  "zh": "葡薏園（氹仔木鐸街）",
+  "pt": "Tapas de Portugal · 9 Rua dos Clérigos, Taipa",
+  "sub": "Taipa Village · Portuguese Tapas",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去氹仔木鐸街葡薏園"
+ },
+ {
+  "name": "ALBERGUE 1601 (St. Lazarus Quarter)",
+  "zh": "婆仔屋 1601 葡國餐廳（瘋堂斜巷）",
+  "pt": "Albergue 1601 · Calçada da Igreja de São Lázaro",
+  "sub": "Macau Peninsula · Portuguese Dining",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去瘋堂斜巷婆仔屋1601"
+ },
+ {
+  "name": "Restaurante Litoral (Barra / A-Ma Temple)",
+  "zh": "海灣餐廳（媽閣河邊新街總店）",
+  "pt": "Restaurante Litoral · 261A Rua do Almirante Sérgio",
+  "sub": "Macau Peninsula · Authentic Macanese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去河邊新街海灣餐廳"
+ },
+ {
+  "name": "Riquexó (Sidónio Pais)",
+  "zh": "利多餐室（士多鳥拜斯大馬路）",
+  "pt": "Riquexó · 69 Avenida Sidónio Pais",
+  "sub": "Macau Peninsula · Home-Style Macanese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去士多鳥拜斯大馬路利多餐室"
+ },
+ {
+  "name": "Restaurante Fernando (Hac Sa Beach)",
+  "zh": "法蘭度餐廳（路環黑沙海灘）",
+  "pt": "Restaurante Fernando · 9 Praia de Hac Sá, Coloane",
+  "sub": "Coloane · Famous Portuguese Roast Suckling Pig",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去路環黑沙海灘法蘭度餐廳"
+ },
+ {
+  "name": "Miramar Restaurant (Hac Sa Beach)",
+  "zh": "美麗華餐廳（路環黑沙海灘）",
+  "pt": "Restaurante Miramar · Zona Norte da Praia de Hac Sá",
+  "sub": "Coloane · Beachfront Portuguese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去路環黑沙海灘美麗華餐廳"
+ },
+ {
+  "name": "Yee Shun Milk Company (Senado Square)",
+  "zh": "義順牛奶公司（新馬路議事亭前地）",
+  "pt": "Yee Shun Milk Company · 381 Avenida de Almeida Ribeiro",
+  "sub": "Macau Peninsula · Double-Skin Steamed Milk",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去新馬路義順牛奶公司"
+ },
+ {
+  "name": "Seng Cheong Congee (Rua do Cunha - Crab Congee)",
+  "zh": "誠昌飯店（氹仔官也街水蟹粥）",
+  "pt": "Seng Cheong · 28-30 Rua do Cunha, Taipa",
+  "sub": "Taipa Village · Famous Crab Congee",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去氹仔官也街誠昌飯店"
+ },
+ {
+  "name": "Chan Kong Kei Roast Duck",
+  "zh": "陳光記飯店（南灣羅保博士街黑椒燒鵝）",
+  "pt": "Chan Kong Kei · 19 Rua do Dr. Pedro José Lobo",
+  "sub": "Macau Peninsula · Black Pepper Roast Duck",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去羅保博士街陳光記飯店"
+ },
+ {
+  "name": "Long Wa Tea House (Red Market)",
+  "zh": "龍華茶樓（紅街市提督市北街）",
+  "pt": "Long Wa Tea House · 3 Avenida do Almirante Lacerda",
+  "sub": "Macau Peninsula · Vintage Dim Sum",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去紅街市龍華茶樓"
+ },
+ {
+  "name": "Broadway Food Street (Cotai)",
+  "zh": "澳門百老匯美食街（路氹）",
+  "pt": "Broadway Food Street · Cotai",
+  "sub": "Cotai · 40+ Local & Asian Eateries",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹百老匯美食街"
+ },
+ {
+  "name": "Indian Garden Restaurant (Taipa)",
+  "zh": "印度園林餐廳（氹仔濠景花園27座）",
+  "pt": "Indian Garden · Rua de Seng Tou, Nova Taipa Garden, Bloco 27",
+  "sub": "Taipa · Indian & Halal · Block 27, Nova Taipa Garden",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔濠景花園27座印度園林餐廳"
+ },
+ {
+  "name": "Woodlands Indian Vegetarian (Macau)",
+  "zh": "活蘭印度素食（新口岸巴黎街117號）",
+  "pt": "Woodlands · 117 Rua de Paris, Tai Fung Plaza",
+  "sub": "Macau Peninsula · Indian Vegetarian · NAPE",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去新口岸巴黎街117號活蘭印度素食"
+ },
+ {
+  "name": "Golden Peacock (The Venetian Macao)",
+  "zh": "皇雀印度餐廳（澳門威尼斯人）",
+  "pt": "The Golden Peacock · The Venetian Macao",
+  "sub": "Cotai · Famous Indian Dining",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹威尼斯人皇雀印度餐廳"
+ },
+ {
+  "name": "Macau Mosque & Islamic Association (Ramal dos Mouros)",
+  "zh": "澳門清真寺（嚤囉園路）",
+  "pt": "Mesquita e Cemitério de Macau · 4 Ramal dos Mouros",
+  "sub": "Macau Peninsula · Mosque & Halal Canteen",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去嚤囉園路澳門清真寺"
+ },
+ {
+  "name": "Rua do Cunha (Taipa Food & Souvenir Street)",
+  "zh": "官也街（氹仔手信美食街）",
+  "pt": "Rua do Cunha · Vila da Taipa",
+  "sub": "Taipa Village · Pedestrian Food Street",
+  "cat": "Streets & Markets",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去氹仔官也街口落客"
+ },
+ {
+  "name": "Rua da Felicidade (Happiness Street)",
+  "zh": "福隆新街（紅窗門美食手信街）",
+  "pt": "Rua da Felicidade · Macau Peninsula",
+  "sub": "Macau Peninsula · Historic Red-Shutter Street",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去新馬路福隆新街口"
+ },
+ {
+  "name": "Avenida de Almeida Ribeiro (San Ma Lo)",
+  "zh": "亞美打利庇盧大馬路（新馬路）",
+  "pt": "Avenida de Almeida Ribeiro",
+  "sub": "Macau Peninsula · Main Historic Avenue",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去新馬路"
+ },
+ {
+  "name": "Rua de Cinco de Outubro (October Fifth Street)",
+  "zh": "十月初五日街（澳門半島懷舊街）",
+  "pt": "Rua de Cinco de Outubro",
+  "sub": "Macau Peninsula · Traditional Bakeries & Cafes",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去十月初五日街"
+ },
+ {
+  "name": "Rua do Campo & Rua de Pedro Nolasco da Silva",
+  "zh": "水坑尾街 / 白馬行",
+  "pt": "Rua do Campo",
+  "sub": "Macau Peninsula · Shopping & Sportswear Street",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去水坑尾街"
+ },
+ {
+  "name": "Avenida Horta e Costa",
+  "zh": "高士德大馬路",
+  "sub": "Macau Peninsula · Local Shopping Avenue",
+  "pt": "Avenida de Horta e Costa",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去高士德大馬路"
+ },
+ {
+  "name": "Cotai Strip (Estrada do Istmo)",
+  "zh": "路氹金光大道（連貫公路）",
+  "pt": "Estrada do Istmo · Cotai",
+  "sub": "Cotai · Mega-Resort Boulevard",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去路氹連貫公路金光大道"
+ },
+ {
+  "name": "Nam Van Lake Waterfront (Anim'Arte NAM VAN)",
+  "zh": "南灣·雅文湖畔（南灣湖景大馬路）",
+  "pt": "Anim'Arte Nam Van · Avenida Panorâmica do Lago Nam Van",
+  "sub": "Macau Peninsula · Lakeside Cafes & Pedal Boats",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去南灣湖景大馬路雅文湖畔"
+ },
+ {
+  "name": "Sai Van Lake Square",
+  "zh": "西灣湖廣場（澳門旅遊塔前地）",
+  "pt": "Praça do Lago Sai Van",
+  "sub": "Macau Peninsula · Waterfront",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去西灣湖廣場"
+ },
+ {
+  "name": "Travessa da Paixão (Love Lane)",
+  "zh": "戀愛巷（大三巴旁）",
+  "pt": "Travessa da Paixão",
+  "sub": "Macau Peninsula · Pastel Photo Alley",
+  "cat": "Streets & Markets",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去大三巴戀愛巷附近"
+ },
+ {
+  "name": "Lilau Square (Largo do Lilau)",
+  "zh": "亞婆井前地",
+  "pt": "Largo do Lilau",
+  "sub": "Macau Peninsula · UNESCO Heritage Square",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去亞婆井前地"
+ },
+ {
+  "name": "St. Augustine's Square",
+  "zh": "崗頂前地",
+  "pt": "Largo de Santo Agostinho",
+  "sub": "Macau Peninsula · UNESCO Heritage Square",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去崗頂前地"
+ },
+ {
+  "name": "Barra Square",
+  "zh": "媽閣廟前地",
+  "pt": "Largo do Pagode da Barra",
+  "sub": "Macau Peninsula · UNESCO Heritage Square",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去媽閣廟前地"
+ },
+ {
+  "name": "Praça Ferreira do Amaral (Bus Hub)",
+  "zh": "亞馬喇前地（葡京對面巴士總站）",
+  "pt": "Praça Ferreira do Amaral",
+  "sub": "Macau Peninsula · Central Transit Hub",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去亞馬喇前地"
+ },
+ {
+  "name": "Avenida da Amizade",
+  "zh": "友誼大馬路",
+  "pt": "Avenida da Amizade",
+  "sub": "Macau Peninsula · Grand Prix Circuit & Waterfront",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去友誼大馬路"
+ },
+ {
+  "name": "Taipa Flea Market (Carmo Fair / Bombeiros)",
+  "zh": "氹仔市集（消防局前地）",
+  "pt": "Largo dos Bombeiros · Taipa",
+  "sub": "Taipa Village · Weekend Craft & Food Market",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔消防局前地"
+ },
+ {
+  "name": "Conde S. Januário Hospital (Public Hospital)",
+  "zh": "仁伯爵綜合醫院（山頂醫院急症室）",
+  "pt": "Centro Hospitalar Conde de São Januário · Estrada do Visconde de S. Januário",
+  "sub": "Macau Peninsula · Main Public Hospital (A&E)",
+  "cat": "Hospitals & Emergency",
+  "taxi": "All Taxis",
+  "note": "唔該去山頂醫院急症室"
+ },
+ {
+  "name": "Kiang Wu Hospital",
+  "zh": "鏡湖醫院（連勝馬路急症室）",
+  "pt": "Hospital Kiang Wu · Estrada Coelho do Amaral",
+  "sub": "Macau Peninsula · Major Hospital (A&E)",
+  "cat": "Hospitals & Emergency",
+  "taxi": "All Taxis",
+  "note": "唔該去連勝馬路鏡湖醫院急症室"
+ },
+ {
+  "name": "Macau Union Hospital (Islands Healthcare Complex)",
+  "zh": "離島醫療綜合體北京協和醫院澳門醫學中心",
+  "pt": "Complexo de Cuidados de Saúde das Ilhas · Cotai",
+  "sub": "Cotai · Major New Hospital (A&E)",
+  "cat": "Hospitals & Emergency",
+  "taxi": "All Taxis",
+  "note": "唔該去路氹澳門協和醫院急症室"
+ },
+ {
+  "name": "MUST Hospital (University Hospital Taipa)",
+  "zh": "科大醫院（氹仔偉龍馬路）",
+  "pt": "Hospital Universitário · Avenida Wai Long, Taipa",
+  "sub": "Taipa · Near Airport & Cotai",
+  "cat": "Hospitals & Emergency",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔澳門科技大學科大醫院"
+ },
+ {
+  "name": "Taipa Health Centre (Carmo)",
+  "zh": "氹仔衛生中心（海洋花園 / 湖畔）",
+  "pt": "Centro de Saúde da Taipa",
+  "sub": "Taipa · Public Clinic",
+  "cat": "Hospitals & Emergency",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔衛生中心"
+ },
+ {
+  "name": "Coloane Health Station",
+  "zh": "路環衛生站（路環市區）",
+  "pt": "Posto de Saúde de Coloane",
+  "sub": "Coloane · Public Clinic",
+  "cat": "Hospitals & Emergency",
+  "taxi": "All Taxis",
+  "note": "唔該去路環衛生站"
+ },
+ {
+  "name": "Cotai Arena (The Venetian Macao)",
+  "zh": "威尼斯人綜藝館（金光綜藝館）",
+  "pt": "Cotai Arena · The Venetian Macao",
+  "sub": "Cotai · Concert & Sports Arena",
+  "cat": "Venues & Campuses",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹威尼斯人金光綜藝館"
+ },
+ {
+  "name": "Galaxy Arena (Galaxy Macau)",
+  "zh": "銀河綜藝館（澳門銀河）",
+  "pt": "Galaxy Arena · Galaxy Macau, Cotai",
+  "sub": "Cotai · 16,000-Seat Concert Arena",
+  "cat": "Venues & Campuses",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹銀河綜藝館入口"
+ },
+ {
+  "name": "Galaxy International Convention Center (GICC)",
+  "zh": "銀河國際會議中心",
+  "pt": "Centro Internacional de Convenções Galaxy · Cotai",
+  "sub": "Cotai · Exhibition & Convention Centre",
+  "cat": "Venues & Campuses",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹銀河國際會議中心"
+ },
+ {
+  "name": "The Londoner Arena",
+  "zh": "倫敦人綜藝館",
+  "pt": "The Londoner Arena · Cotai",
+  "sub": "Cotai · Concert & Event Venue",
+  "cat": "Venues & Campuses",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門倫敦人綜藝館"
+ },
+ {
+  "name": "Studio City Event Center",
+  "zh": "新濠影滙綜藝館",
+  "pt": "Studio City Event Center · Cotai",
+  "sub": "Cotai · Concert & Event Venue",
+  "cat": "Venues & Campuses",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠影滙綜藝館"
+ },
+ {
+  "name": "Macao East Asian Games Dome (Macau Egg)",
+  "zh": "澳門東亞運動會體育館（澳門蛋）",
+  "pt": "Nave Desportiva dos Jogos da Ásia Oriental · Cotai",
+  "sub": "Cotai · Sports Complex",
+  "cat": "Venues & Campuses",
+  "taxi": "All Taxis",
+  "note": "唔該去路氹澳門東亞運動會體育館"
+ },
+ {
+  "name": "Macau Olympic Complex (Taipa Stadium)",
+  "zh": "奧林匹克體育中心（氹仔運動場）",
+  "pt": "Complexo Olímpico de Macau · Taipa",
+  "sub": "Taipa · Stadium & Aquatic Centre",
+  "cat": "Venues & Campuses",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔奧林匹克體育中心運動場"
+ },
+ {
+  "name": "Macau Forum (ZAPE)",
+  "zh": "澳門綜藝館（畢仕達大馬路）",
+  "pt": "Fórum de Macau · Avenida Marciano Baptista",
+  "sub": "Macau Peninsula · Indoor Arena",
+  "cat": "Venues & Campuses",
+  "taxi": "All Taxis",
+  "note": "唔該去畢仕達大馬路澳門綜藝館"
+ },
+ {
+  "name": "University of Macau (Hengqin Campus)",
+  "zh": "澳門大學（橫琴校區）",
+  "pt": "Universidade de Macau · Avenida da Universidade",
+  "sub": "Hengqin Island (Macau Jurisdiction) · University",
+  "cat": "Venues & Campuses",
+  "taxi": "Tunnel Access",
+  "note": "唔該經河底隧道去澳門大學正門"
+ },
+ {
+  "name": "Macau University of Science and Technology (MUST)",
+  "zh": "澳門科技大學（氹仔偉龍馬路）",
+  "pt": "Universidade de Ciência e Tecnologia de Macau · Taipa",
+  "sub": "Taipa · University",
+  "cat": "Venues & Campuses",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔偉龍馬路澳門科技大學"
+ },
+ {
+  "name": "Macao Polytechnic University (MPU)",
+  "zh": "澳門理工大學（高美士街）",
+  "pt": "Universidade Politécnica de Macau · Rua de Luís Gonzaga Gomes",
+  "sub": "Macau Peninsula · University",
+  "cat": "Venues & Campuses",
+  "taxi": "All Taxis",
+  "note": "唔該去高美士街澳門理工大學"
+ },
+ {
+  "name": "Macao University of Tourism (UTM)",
+  "zh": "澳門旅遊大學（望廈山）",
+  "pt": "Universidade de Turismo de Macau · Colina de Mong-Há",
+  "sub": "Macau Peninsula · University",
+  "cat": "Venues & Campuses",
+  "taxi": "All Taxis",
+  "note": "唔該去望廈山澳門旅遊大學"
+ },
+ {
+  "name": "Capella at Galaxy Macau",
+  "zh": "澳門銀河嘉佩樂酒店",
+  "pt": "Capella at Galaxy Macau · Cotai",
+  "sub": "Cotai · Ultra-Luxury All-Suite Hotel",
+  "cat": "Hotels & Resorts",
+  "taxi": "VIP / Main Lobby",
+  "note": "唔該去路氹澳門銀河嘉佩樂酒店"
+ },
+ {
+  "name": "Londoner Grand (formerly Sheraton Grand Macao)",
+  "zh": "澳門倫敦人名匯豪華精選酒店",
+  "pt": "Londoner Grand · Estrada do Istmo, Cotai",
+  "sub": "Cotai Strip · The Londoner Macao",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹倫敦人名匯豪華精選酒店"
+ },
+ {
+  "name": "REM at City of Dreams (formerly The Countdown Hotel)",
+  "zh": "新濠天地REM酒店",
+  "pt": "REM Hotel · City of Dreams, Cotai",
+  "sub": "Cotai Strip · City of Dreams",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠天地REM酒店"
+ },
+ {
+  "name": "Hotel Central Macau (San Ma Lo)",
+  "zh": "新中央酒店（新馬路）",
+  "pt": "Hotel Central · 270 Avenida de Almeida Ribeiro",
+  "sub": "Macau Peninsula · Restored Historic Landmark",
+  "cat": "Hotels & Resorts",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去新馬路新中央酒店"
+ },
+ {
+  "name": "Waldo Hotel Macau",
+  "zh": "華都酒店（友誼大馬路）",
+  "pt": "Waldo Hotel · Avenida da Amizade",
+  "sub": "Macau Peninsula · ZAPE",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去友誼大馬路華都酒店"
+ },
+ {
+  "name": "Presidente Hotel Macau",
+  "zh": "總統酒店（友誼大馬路）",
+  "pt": "Hotel Presidente · 355 Avenida da Amizade",
+  "sub": "Macau Peninsula · Central",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去友誼大馬路總統酒店"
+ },
+ {
+  "name": "Emperor Hotel Macau (Rua de Xangai)",
+  "zh": "帝濠酒店（上海街）",
+  "pt": "Emperor Hotel · 51 Rua de Xangai",
+  "sub": "Macau Peninsula · ZAPE",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去上海街帝濠酒店"
+ },
+ {
+  "name": "Golden Dragon Hotel Macau",
+  "zh": "金龍酒店（馬六甲街）",
+  "pt": "Golden Dragon Hotel · Rua de Malaca",
+  "sub": "Macau Peninsula · Near Outer Harbour Ferry",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去馬六甲街金龍酒店"
+ },
+ {
+  "name": "Guia Hotel Macau",
+  "zh": "東望洋酒店（松山）",
+  "pt": "Hotel Guia · 1-5 Estrada do Engenheiro Trigo",
+  "sub": "Macau Peninsula · Guia Hill",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去松山東望洋酒店"
+ },
+ {
+  "name": "Fu Hua Guangdong Hotel",
+  "zh": "富華粵海酒店（高士德）",
+  "pt": "Fu Hua Guangdong Hotel · 98-102 Avenida de Horta e Costa",
+  "sub": "Macau Peninsula · Horta e Costa",
+  "cat": "Hotels & Resorts",
+  "taxi": "Main Lobby",
+  "note": "唔該去高士德大馬路富華粵海酒店"
+ },
+ {
+  "name": "Towns Well Hotel (Senado Square)",
+  "zh": "鎮興酒店（新馬路噴水池旁）",
+  "pt": "Towns Well Hotel · Travessa do Roquete",
+  "sub": "Macau Peninsula · Senado Square",
+  "cat": "Hotels & Resorts",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去新馬路議事亭前地附近"
+ },
+ {
+  "name": "Studio City Water Park",
+  "zh": "新濠影滙水上樂園",
+  "pt": "Studio City Water Park · Cotai",
+  "sub": "Cotai · Indoor & Outdoor Water Park",
+  "cat": "Attractions",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠影滙水上樂園"
+ },
+ {
+  "name": "Grand Resort Deck (Galaxy Macau)",
+  "zh": "天浪淘園（澳門銀河空中衝浪池）",
+  "pt": "Grand Resort Deck · Galaxy Macau, Cotai",
+  "sub": "Cotai · Wave Pool & Lazy River",
+  "cat": "Attractions",
+  "taxi": "Diamond / Crystal Lobby",
+  "note": "唔該去路氹澳門銀河"
+ },
+ {
+  "name": "Zipcity Macau & GoAirborne Indoor Skydiving (Lisboeta)",
+  "zh": "澳門飛索 / GoAirborne 室內跳傘（葡京人）",
+  "pt": "Lisboeta Macau · Rua da Patinagem, Cotai",
+  "sub": "Cotai · Zipline & Skydiving",
+  "cat": "Attractions",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹澳門葡京人"
+ },
+ {
+  "name": "Leal Senado Building (Municipal Affairs Bureau)",
+  "zh": "市政署大樓（議事亭前地）",
+  "pt": "Edifício do Leal Senado · Largo do Senado",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去新馬路議事亭前地市政署大樓"
+ },
+ {
+  "name": "Lou Kau Mansion",
+  "zh": "盧家大屋（大堂巷）",
+  "pt": "Casa de Lou Kau · 7 Travessa da Sé",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去新馬路大堂巷盧家大屋"
+ },
+ {
+  "name": "Cathedral of the Nativity of Our Lady (Sé)",
+  "zh": "主教座堂（大堂前地）",
+  "pt": "Igreja da Sé · Largo da Sé",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去大堂前地主教座堂"
+ },
+ {
+  "name": "St. Joseph's Seminary and Church",
+  "zh": "聖若瑟修院及聖堂",
+  "pt": "Seminário e Igreja de São José · Rua do Seminário",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去三巴仔橫街聖若瑟修院"
+ },
+ {
+  "name": "St. Anthony's Church (Santo António)",
+  "zh": "聖安多尼堂（花王堂）",
+  "pt": "Igreja de Santo António · Largo de Santo António",
+  "sub": "Macau Peninsula · UNESCO Heritage",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去花王堂前地聖安多尼堂"
+ },
+ {
+  "name": "Our Lady of Penha Chapel (Penha Hill)",
+  "zh": "西望洋聖堂（主教山小堂）",
+  "pt": "Capela de Nossa Senhora da Penha · Colina da Penha",
+  "sub": "Macau Peninsula · Hilltop Panorama",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去西望洋山主教山小堂"
+ },
+ {
+  "name": "Guia Tunnel (Pedestrian Shortcut to Guia Hill)",
+  "zh": "松山行人隧道（新口岸往二龍喉）",
+  "pt": "Túnel Pedonal da Guia · Avenida do Dr. Rodrigo Rodrigues",
+  "sub": "Macau Peninsula · Elevator to Guia",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去羅理基博士大馬路松山行人隧道口"
+ },
+ {
+  "name": "Macau Communications Museum",
+  "zh": "通訊博物館（馬交石炮台馬路）",
+  "pt": "Museu das Comunicações · Estrada de D. Maria II",
+  "sub": "Macau Peninsula · Interactive Museum",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去馬交石炮台馬路通訊博物館"
+ },
+ {
+  "name": "Taipa Village Art Space",
+  "zh": "氹仔舊城區藝術空間（木鐸街）",
+  "pt": "Taipa Village Art Space · 10 Rua dos Clérigos",
+  "sub": "Taipa Village · Gallery",
+  "cat": "Attractions",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去氹仔木鐸街"
+ },
+ {
+  "name": "Coloane Library & Waterfront Promenade",
+  "zh": "路環圖書館 / 路環海傍十月初五馬路",
+  "pt": "Biblioteca de Coloane · Avenida de Cinco de Outubro",
+  "sub": "Coloane Village · Scenic Waterfront",
+  "cat": "Attractions",
+  "taxi": "All Taxis",
+  "note": "唔該去路環十月初五馬路路環圖書館"
+ },
+ {
+  "name": "A Lorcha Portuguese Restaurant (Barra / A-Ma)",
+  "zh": "船屋葡國餐廳（媽閣河邊新街）",
+  "pt": "Restaurante A Lorcha · 289 Rua do Almirante Sérgio",
+  "sub": "Macau Peninsula · Classic Portuguese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去河邊新街船屋葡國餐廳"
+ },
+ {
+  "name": "Clube Militar de Macau",
+  "zh": "澳門陸軍俱樂部餐廳（南灣）",
+  "pt": "Clube Militar de Macau · 975 Avenida da Praia Grande",
+  "sub": "Macau Peninsula · Historic Pink Landmark",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去南灣大馬路澳門陸軍俱樂部"
+ },
+ {
+  "name": "Restaurante Escada (Senado Square)",
+  "zh": "階梯葡國餐廳（大堂街）",
+  "pt": "Restaurante Escada · 8 Rua da Sé",
+  "sub": "Macau Peninsula · Portuguese Dining",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Nearest Drop-off",
+  "note": "唔該去新馬路大堂街階梯葡國餐廳"
+ },
+ {
+  "name": "Tou Tou Koi Seafood Restaurant",
+  "zh": "陶陶居海鮮火鍋酒家（爐石塘巷）",
+  "pt": "Tou Tou Koi · 6-8 Travessa do Mastro",
+  "sub": "Macau Peninsula · Classic Dim Sum & Seafood",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去福隆新街爐石塘巷陶陶居"
+ },
+ {
+  "name": "Mizumi (Wynn Macau / Wynn Palace)",
+  "zh": "泓日本料理（永利酒店 / 永利皇宮）",
+  "pt": "Mizumi · Wynn Macau",
+  "sub": "Cotai / Peninsula · 2-Michelin-Star Japanese",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去永利酒店"
+ },
+ {
+  "name": "Sushi Kinetsu (City of Dreams)",
+  "zh": "鮨金悅（新濠天地頤居酒店1樓）",
+  "pt": "Sushi Kinetsu · City of Dreams, Cotai",
+  "sub": "Cotai · Michelin Omakase · Level 1, Nüwa",
+  "cat": "Restaurants & Cafes",
+  "taxi": "Main Lobby",
+  "note": "唔該去路氹新濠天地頤居酒店"
+ },
+ {
+  "name": "Cafe Nga Tim (Coloane Village)",
+  "zh": "雅憩花園餐廳（路環聖方濟各聖堂旁）",
+  "pt": "Café Nga Tim · 8 Rua Caetano, Coloane",
+  "sub": "Coloane Village · Outdoor Macanese & Seafood",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去路環市區聖方濟各聖堂雅憩花園餐廳"
+ },
+ {
+  "name": "Hon Kee Cafe (Coloane Shipyard Hand-Beaten Coffee)",
+  "zh": "漢記手打咖啡（路環荔枝碗村）",
+  "pt": "Hon Kee Café · Estrada de Lai Chi Vun, Coloane",
+  "sub": "Coloane · Famous Hand-Whisked Coffee",
+  "cat": "Restaurants & Cafes",
+  "taxi": "All Taxis",
+  "note": "唔該去路環荔枝碗村漢記手打咖啡"
+ },
+ {
+  "name": "Macau Tower Bus & Taxi Interchange",
+  "zh": "澳門旅遊塔的士站 / 巴士總站",
+  "pt": "Torre de Macau · Praça do Lago Sai Van",
+  "sub": "Macau Peninsula · South Tip",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去澳門旅遊塔的士站"
+ },
+ {
+  "name": "Ponte 16 / Inner Harbour Bus & Taxi Hub",
+  "zh": "十六浦的士站（內港巴素打爾古街）",
+  "pt": "Ponte 16 · Rua das Lorchas",
+  "sub": "Macau Peninsula · Inner Harbour",
+  "cat": "Ports, Ferries & LRT",
+  "taxi": "All Taxis",
+  "note": "唔該去內港十六浦的士站"
+ },
+ {
+  "name": "Lai Chi Vun Shipyards (Coloane)",
+  "zh": "荔枝碗船廠片區（路環）",
+  "pt": "Estaleiros Navais de Lai Chi Vun · Coloane",
+  "sub": "Coloane · Heritage Shipyards & Market",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去路環荔枝碗船廠片區"
+ },
+ {
+  "name": "San Kiu District / Rotunda de Carlos da Maia (Three Lamps)",
+  "zh": "三盞燈（嘉路米耶圓形地美食區）",
+  "pt": "Rotunda de Carlos da Maia · São Lázaro",
+  "sub": "Macau Peninsula · Burmese & Local Street Food",
+  "cat": "Streets & Markets",
+  "taxi": "All Taxis",
+  "note": "唔該去三盞燈嘉路米耶圓形地"
+ },
+ {
+  "name": "Olympic Aquatic Centre (Taipa)",
+  "zh": "奧林匹克體育中心游泳館（氹仔）",
+  "pt": "Piscina Olímpica · Taipa",
+  "sub": "Taipa · Sports Venue",
+  "cat": "Venues & Campuses",
+  "taxi": "All Taxis",
+  "note": "唔該去氹仔奧林匹克體育中心游泳館"
+ }
 ]
